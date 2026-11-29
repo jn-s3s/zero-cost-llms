@@ -1,10 +1,10 @@
 {
   "schemaVersion": 3,
   "status": "success",
-  "updatedAt": "2026-11-28T07:29:07.803305+00:00",
+  "updatedAt": "2026-11-29T07:01:34.690535+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
-  "generationId": "c56f3dd2826f459e91a1014014425287",
+  "generationId": "0f1ef5d9ff9e4cbbb99a06579c658d22",
   "policyVersion": "coding-recommendation-v1",
   "tierInterpretation": "Provisional source-relative recommendation, not calibrated coding ability or task-success percentage",
   "summary": {
@@ -34,7 +34,7 @@
       "sourceId": "livebench",
       "benchmark": "LiveBench",
       "status": "success",
-      "updatedAt": "2026-11-28T07:29:10.030256+00:00",
+      "updatedAt": "2026-11-29T07:01:36.709576+00:00",
       "lastFailedAt": null,
       "hasSnapshot": true,
       "revision": "19e766a5de4de07d672ed5bf9f0a69ceed1d39bf",
@@ -46,7 +46,7 @@
       "sourceId": "evalplus",
       "benchmark": "EvalPlus",
       "status": "success",
-      "updatedAt": "2026-11-28T07:29:08.436613+00:00",
+      "updatedAt": "2026-11-29T07:01:35.107121+00:00",
       "lastFailedAt": null,
       "hasSnapshot": true,
       "revision": "87418456d3a8c2bc6265f24ff91d2dd0e7993f4b",
@@ -58,7 +58,7 @@
       "sourceId": "aider_polyglot",
       "benchmark": "Aider",
       "status": "success",
-      "updatedAt": "2026-11-28T07:29:08.296706+00:00",
+      "updatedAt": "2026-11-29T07:01:35.128337+00:00",
       "lastFailedAt": null,
       "hasSnapshot": true,
       "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
@@ -70,7 +70,7 @@
       "sourceId": "bigcodebench",
       "benchmark": "BigCodeBench",
       "status": "success",
-      "updatedAt": "2026-11-28T07:29:08.880608+00:00",
+      "updatedAt": "2026-11-29T07:01:35.786281+00:00",
       "lastFailedAt": "2026-11-09T02:26:13.948387+00:00",
       "hasSnapshot": true,
       "revision": "08ceb6b15ecd9c0f7c82932e4e248208ffeeb9b4",
@@ -82,7 +82,7 @@
       "sourceId": "aider_python",
       "benchmark": "Aider",
       "status": "success",
-      "updatedAt": "2026-11-28T07:29:08.544276+00:00",
+      "updatedAt": "2026-11-29T07:01:35.391761+00:00",
       "lastFailedAt": null,
       "hasSnapshot": true,
       "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
@@ -1117,14 +1117,14 @@
       "provisional": false
     },
     {
-      "modelId": "catalogue:meta/muse-glimmer-30b",
-      "name": "Muse Glimmer 30B",
+      "modelId": "catalogue:mistral-Nemo-Instruct-2407",
+      "name": "Mistral Nemo Instruct 2407",
       "eligibility": "uncertain",
       "identityStatus": "established",
       "providers": [
         {
-          "providerId": "requesty",
-          "modelId": "nvidia/muse-glimmer-30b"
+          "providerId": "llm7",
+          "modelId": "mistral-Nemo-Instruct-2407"
         }
       ],
       "generationDebugging": [],
@@ -3532,6 +3532,6 @@
   ],
   "auditRef": {
     "path": "coding-audit.json",
-    "generationId": "c56f3dd2826f459e91a1014014425287"
+    "generationId": "0f1ef5d9ff9e4cbbb99a06579c658d22"
   }
 }
