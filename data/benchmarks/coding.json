@@ -1,22 +1,22 @@
 {
   "schemaVersion": 3,
   "status": "success",
-  "updatedAt": "2026-11-29T07:01:34.690535+00:00",
+  "updatedAt": "2026-11-30T07:49:49.407498+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
-  "generationId": "0f1ef5d9ff9e4cbbb99a06579c658d22",
+  "generationId": "bf2146963275449087d3a778d31b7484",
   "policyVersion": "coding-recommendation-v1",
   "tierInterpretation": "Provisional source-relative recommendation, not calibrated coding ability or task-success percentage",
   "summary": {
-    "activeOfferings": 208,
-    "eligibleOfferings": 70,
+    "activeOfferings": 207,
+    "eligibleOfferings": 69,
     "excludedOfferings": 43,
     "uncertainOfferings": 95,
-    "models": 148,
+    "models": 147,
     "modelsWithGenerationEvidence": 8,
     "modelsWithEditingEvidence": 6,
     "ratedModels": 7,
-    "unratedModels": 141,
+    "unratedModels": 140,
     "tierCounts": {
       "S+": 0,
       "S": 0,
@@ -26,51 +26,51 @@
       "B+": 3,
       "B": 0,
       "C": 3,
-      "Unrated": 141
+      "Unrated": 140
     }
   },
   "sourceStates": [
     {
       "sourceId": "livebench",
       "benchmark": "LiveBench",
-      "status": "success",
+      "status": "failed",
       "updatedAt": "2026-11-29T07:01:36.709576+00:00",
-      "lastFailedAt": null,
+      "lastFailedAt": "2026-11-30T07:49:49.522010+00:00",
       "hasSnapshot": true,
       "revision": "19e766a5de4de07d672ed5bf9f0a69ceed1d39bf",
       "origin": "cache",
-      "refreshStatus": "success",
+      "refreshStatus": "failed",
       "refreshPersisted": true
     },
     {
       "sourceId": "evalplus",
       "benchmark": "EvalPlus",
-      "status": "success",
+      "status": "failed",
       "updatedAt": "2026-11-29T07:01:35.107121+00:00",
-      "lastFailedAt": null,
+      "lastFailedAt": "2026-11-30T07:49:49.516742+00:00",
       "hasSnapshot": true,
       "revision": "87418456d3a8c2bc6265f24ff91d2dd0e7993f4b",
       "origin": "cache",
-      "refreshStatus": "success",
+      "refreshStatus": "failed",
       "refreshPersisted": true
     },
     {
       "sourceId": "aider_polyglot",
       "benchmark": "Aider",
-      "status": "success",
+      "status": "failed",
       "updatedAt": "2026-11-29T07:01:35.128337+00:00",
-      "lastFailedAt": null,
+      "lastFailedAt": "2026-11-30T07:49:49.532979+00:00",
       "hasSnapshot": true,
       "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
       "origin": "cache",
-      "refreshStatus": "success",
+      "refreshStatus": "failed",
       "refreshPersisted": true
     },
     {
       "sourceId": "bigcodebench",
       "benchmark": "BigCodeBench",
       "status": "success",
-      "updatedAt": "2026-11-29T07:01:35.786281+00:00",
+      "updatedAt": "2026-11-30T07:49:50.377311+00:00",
       "lastFailedAt": "2026-11-09T02:26:13.948387+00:00",
       "hasSnapshot": true,
       "revision": "08ceb6b15ecd9c0f7c82932e4e248208ffeeb9b4",
@@ -81,13 +81,13 @@
     {
       "sourceId": "aider_python",
       "benchmark": "Aider",
-      "status": "success",
+      "status": "failed",
       "updatedAt": "2026-11-29T07:01:35.391761+00:00",
-      "lastFailedAt": null,
+      "lastFailedAt": "2026-11-30T07:49:49.595517+00:00",
       "hasSnapshot": true,
       "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
       "origin": "cache",
-      "refreshStatus": "success",
+      "refreshStatus": "failed",
       "refreshPersisted": true
     }
   ],
@@ -281,7 +281,7 @@
       "tier": "A-",
       "index": 56.4,
       "basis": "both_workloads",
-      "confidence": "moderate",
+      "confidence": "limited",
       "provisional": true
     },
     {
@@ -695,7 +695,7 @@
       "tier": "C",
       "index": 22.5,
       "basis": "both_workloads",
-      "confidence": "moderate",
+      "confidence": "limited",
       "provisional": true
     },
     {
@@ -3378,25 +3378,6 @@
       "provisional": false
     },
     {
-      "modelId": "offering:pollinations:community/YoannDev90/nvidia-mistral-large-4-1t-a52b:free",
-      "name": "community/YoannDev90/nvidia-mistral-large-4-1t-a52b:free",
-      "eligibility": "eligible",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "pollinations",
-          "modelId": "community/YoannDev90/nvidia-mistral-large-4-1t-a52b:free"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
       "modelId": "offering:pollinations:community/YoannDev90/vercel-nemotron-3.5-lightning:free",
       "name": "community/YoannDev90/vercel-nemotron-3.5-lightning:free",
       "eligibility": "eligible",
@@ -3532,6 +3513,6 @@
   ],
   "auditRef": {
     "path": "coding-audit.json",
-    "generationId": "0f1ef5d9ff9e4cbbb99a06579c658d22"
+    "generationId": "bf2146963275449087d3a778d31b7484"
   }
 }
