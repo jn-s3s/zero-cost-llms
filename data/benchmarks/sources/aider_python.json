@@ -2,14 +2,14 @@
     "schemaVersion": 2,
     "sourceId": "aider_python",
     "benchmark": "Aider",
-    "status": "failed",
-    "updatedAt": "2026-11-29T07:01:35.391761+00:00",
+    "status": "success",
+    "updatedAt": "2026-12-01T15:44:51.678604+00:00",
     "lastFailedAt": "2026-11-30T07:49:49.595517+00:00",
     "lastFailedMessage": "HTTPError: HTTP Error 403: rate limit exceeded",
     "snapshot": {
         "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
         "sourceUrl": "https://raw.githubusercontent.com/Aider-AI/aider/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml",
-        "capturedAt": "2026-11-29T07:01:35.386981+00:00",
+        "capturedAt": "2026-12-01T15:44:51.674466+00:00",
         "contentHash": "4c437c9e22c7fff8b0d61cb8fd4bf9bdf44370783ac9b00a840a80c81319d36e",
         "contentHashDefinition": "SHA-256 of raw artifact bodies concatenated in artifacts order",
         "artifacts": [

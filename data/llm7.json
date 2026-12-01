@@ -1,14 +1,14 @@
 {
   "status": "success",
   "count": 3,
-  "updatedAt": "2026-11-30T07:49:47.830856+00:00",
+  "updatedAt": "2026-12-01T15:44:49.304499+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
     {
       "id": "codestral-latest",
       "object": "model",
-      "created": 1796018684,
+      "created": 1796133946,
       "owned_by": "",
       "model_type": "chat",
       "schema_endpoints": [
@@ -51,10 +51,10 @@
         "requires_reference_image": false,
         "atlascloud_routes": []
       },
-      "availability_last_hour_percent": 99.04,
+      "availability_last_hour_percent": 100.0,
       "availability": {
-        "old": 98.82,
-        "mid": 98.36,
+        "old": 100.0,
+        "mid": 100.0,
         "recent": 100.0
       },
       "benchmarks": null,
@@ -63,14 +63,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:12.754811+00:00",
-      "lastSeen": "2026-11-30T07:49:47.830856+00:00",
+      "lastSeen": "2026-12-01T15:44:49.304499+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "gpt-oss:20b",
       "object": "model",
-      "created": 1796020387,
+      "created": 1796135965,
       "owned_by": "",
       "model_type": "chat",
       "schema_endpoints": [
@@ -113,10 +113,10 @@
         "requires_reference_image": false,
         "atlascloud_routes": []
       },
-      "availability_last_hour_percent": 98.51,
+      "availability_last_hour_percent": 100.0,
       "availability": {
         "old": 100.0,
-        "mid": 95.83,
+        "mid": 100.0,
         "recent": 100.0
       },
       "benchmarks": null,
@@ -125,14 +125,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:12.754811+00:00",
-      "lastSeen": "2026-11-30T07:49:47.830856+00:00",
+      "lastSeen": "2026-12-01T15:44:49.304499+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "mistral-Nemo-Instruct-2407",
       "object": "model",
-      "created": 1796021237,
+      "created": 1796135704,
       "owned_by": "",
       "model_type": "chat",
       "schema_endpoints": [
@@ -175,10 +175,10 @@
         "requires_reference_image": false,
         "atlascloud_routes": []
       },
-      "availability_last_hour_percent": 99.56,
+      "availability_last_hour_percent": 100.0,
       "availability": {
-        "old": 99.4,
-        "mid": 99.45,
+        "old": 100.0,
+        "mid": 100.0,
         "recent": 100.0
       },
       "benchmarks": null,
@@ -187,7 +187,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:12.754811+00:00",
-      "lastSeen": "2026-11-30T07:49:47.830856+00:00",
+      "lastSeen": "2026-12-01T15:44:49.304499+00:00",
       "removedDate": null,
       "status": null
     },
