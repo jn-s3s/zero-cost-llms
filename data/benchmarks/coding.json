@@ -1,22 +1,22 @@
 {
   "schemaVersion": 3,
   "status": "success",
-  "updatedAt": "2026-12-01T15:44:51.158450+00:00",
+  "updatedAt": "2026-12-02T21:18:27.155350+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
-  "generationId": "553c58467970469386d0cff86f56b3ab",
+  "generationId": "bcd5ffb9254047f29da522720afab4fa",
   "policyVersion": "coding-recommendation-v1",
   "tierInterpretation": "Provisional source-relative recommendation, not calibrated coding ability or task-success percentage",
   "summary": {
-    "activeOfferings": 210,
-    "eligibleOfferings": 71,
+    "activeOfferings": 203,
+    "eligibleOfferings": 67,
     "excludedOfferings": 43,
-    "uncertainOfferings": 96,
-    "models": 150,
+    "uncertainOfferings": 93,
+    "models": 143,
     "modelsWithGenerationEvidence": 8,
     "modelsWithEditingEvidence": 6,
     "ratedModels": 7,
-    "unratedModels": 143,
+    "unratedModels": 136,
     "tierCounts": {
       "S+": 0,
       "S": 0,
@@ -26,7 +26,7 @@
       "B+": 3,
       "B": 0,
       "C": 3,
-      "Unrated": 143
+      "Unrated": 136
     }
   },
   "sourceStates": [
@@ -34,7 +34,7 @@
       "sourceId": "livebench",
       "benchmark": "LiveBench",
       "status": "success",
-      "updatedAt": "2026-12-01T15:44:52.459596+00:00",
+      "updatedAt": "2026-12-02T21:18:29.016910+00:00",
       "lastFailedAt": "2026-11-30T07:49:49.522010+00:00",
       "hasSnapshot": true,
       "revision": "19e766a5de4de07d672ed5bf9f0a69ceed1d39bf",
@@ -46,7 +46,7 @@
       "sourceId": "evalplus",
       "benchmark": "EvalPlus",
       "status": "success",
-      "updatedAt": "2026-12-01T15:44:52.041870+00:00",
+      "updatedAt": "2026-12-02T21:18:28.238835+00:00",
       "lastFailedAt": "2026-11-30T07:49:49.516742+00:00",
       "hasSnapshot": true,
       "revision": "87418456d3a8c2bc6265f24ff91d2dd0e7993f4b",
@@ -58,7 +58,7 @@
       "sourceId": "aider_polyglot",
       "benchmark": "Aider",
       "status": "success",
-      "updatedAt": "2026-12-01T15:44:51.570032+00:00",
+      "updatedAt": "2026-12-02T21:18:27.866073+00:00",
       "lastFailedAt": "2026-11-30T07:49:49.532979+00:00",
       "hasSnapshot": true,
       "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
@@ -70,7 +70,7 @@
       "sourceId": "bigcodebench",
       "benchmark": "BigCodeBench",
       "status": "success",
-      "updatedAt": "2026-12-01T15:44:51.860967+00:00",
+      "updatedAt": "2026-12-02T21:18:28.091923+00:00",
       "lastFailedAt": "2026-11-09T02:26:13.948387+00:00",
       "hasSnapshot": true,
       "revision": "08ceb6b15ecd9c0f7c82932e4e248208ffeeb9b4",
@@ -82,7 +82,7 @@
       "sourceId": "aider_python",
       "benchmark": "Aider",
       "status": "success",
-      "updatedAt": "2026-12-01T15:44:51.678604+00:00",
+      "updatedAt": "2026-12-02T21:18:28.303575+00:00",
       "lastFailedAt": "2026-11-30T07:49:49.595517+00:00",
       "hasSnapshot": true,
       "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
@@ -1782,25 +1782,6 @@
       "provisional": false
     },
     {
-      "modelId": "offering:cline:particle-ai/particle-1:free",
-      "name": "particle-ai/particle-1:free",
-      "eligibility": "uncertain",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "cline",
-          "modelId": "particle-ai/particle-1:free"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
       "modelId": "offering:cline:recursive/flint-v1.0:free",
       "name": "recursive/flint-v1.0:free",
       "eligibility": "uncertain",
@@ -2409,25 +2390,6 @@
       "provisional": false
     },
     {
-      "modelId": "offering:kilo:particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "eligibility": "eligible",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "kilo",
-          "modelId": "particle-ai/particle-1:free"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
       "modelId": "offering:kilo:recursive/flint-v1.0:free",
       "name": "Recursive: Flint (free)",
       "eligibility": "eligible",
@@ -2436,25 +2398,6 @@
         {
           "providerId": "kilo",
           "modelId": "recursive/flint-v1.0:free"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
-      "modelId": "offering:kilo:reflection/beam-free",
-      "name": "Reflection: Beam 1.0 (Free)",
-      "eligibility": "eligible",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "kilo",
-          "modelId": "reflection/beam-free"
         }
       ],
       "generationDebugging": [],
@@ -2550,25 +2493,6 @@
         {
           "providerId": "mistral",
           "modelId": "codestral-2508"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
-      "modelId": "offering:mistral:glm-5-2",
-      "name": "glm-5-2",
-      "eligibility": "uncertain",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "mistral",
-          "modelId": "glm-5-2"
         }
       ],
       "generationDebugging": [],
@@ -3093,25 +3017,6 @@
       "provisional": false
     },
     {
-      "modelId": "offering:opencode-zen:beam-free",
-      "name": "Beam Free",
-      "eligibility": "eligible",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "opencode-zen",
-          "modelId": "beam-free"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
       "modelId": "offering:opencode-zen:deepseek-v4.1-flash-free",
       "name": "DeepSeek V4.1 Flash Free",
       "eligibility": "eligible",
@@ -3340,25 +3245,6 @@
       "provisional": false
     },
     {
-      "modelId": "offering:openrouter:particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "eligibility": "eligible",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "openrouter",
-          "modelId": "particle-ai/particle-1:free"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
       "modelId": "offering:openrouter:recursive/flint-v1.0:free",
       "name": "Recursive: Flint (free)",
       "eligibility": "eligible",
@@ -3492,25 +3378,6 @@
       "provisional": false
     },
     {
-      "modelId": "offering:routeway:minimax-m3.1-flash:free",
-      "name": "MiniMax: MiniMax M3.1 Flash (Free)",
-      "eligibility": "uncertain",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "routeway",
-          "modelId": "minimax-m3.1-flash:free"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
       "modelId": "offering:zai:GLM-4.5-Flash",
       "name": "GLM-4.5-Flash",
       "eligibility": "uncertain",
@@ -3570,6 +3437,6 @@
   ],
   "auditRef": {
     "path": "coding-audit.json",
-    "generationId": "553c58467970469386d0cff86f56b3ab"
+    "generationId": "bcd5ffb9254047f29da522720afab4fa"
   }
 }

@@ -1,14 +1,14 @@
 {
   "status": "success",
-  "count": 10,
-  "updatedAt": "2026-12-01T15:44:48.094458+00:00",
+  "count": 9,
+  "updatedAt": "2026-12-02T21:18:24.265328+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
     {
       "id": "mimo-v2.6-flash-free",
       "object": "model",
-      "created": 1796139888,
+      "created": 1796246304,
       "owned_by": "opencode",
       "name": "MiMo-V2.6-Flash Free",
       "canonical_id": "xiaomi/mimo-v2.6-flash",
@@ -98,14 +98,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:11.756466+00:00",
-      "lastSeen": "2026-12-01T15:44:48.094458+00:00",
+      "lastSeen": "2026-12-02T21:18:24.265328+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "deepseek-v4.1-flash-free",
       "object": "model",
-      "created": 1796139888,
+      "created": 1796246304,
       "owned_by": "opencode",
       "name": "DeepSeek V4.1 Flash Free",
       "canonical_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -195,14 +195,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-16T04:15:49.866960+00:00",
-      "lastSeen": "2026-12-01T15:44:48.094458+00:00",
+      "lastSeen": "2026-12-02T21:18:24.265328+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "iceman-free",
       "object": "model",
-      "created": 1796139888,
+      "created": 1796246304,
       "owned_by": "opencode",
       "name": "Iceman Free",
       "type": "chat",
@@ -266,7 +266,504 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-07T05:42:44.562202+00:00",
-      "lastSeen": "2026-12-01T15:44:48.094458+00:00",
+      "lastSeen": "2026-12-02T21:18:24.265328+00:00",
+      "removedDate": null,
+      "status": null
+    },
+    {
+      "id": "flint-40b-free",
+      "object": "model",
+      "created": 1796246304,
+      "owned_by": "opencode",
+      "name": "Flint 40B Free",
+      "canonical_id": "recursive/flint",
+      "type": "chat",
+      "description": "Open-weight mixture-of-experts model with about 2.5B active parameters for local coding agents",
+      "family": "flint-free",
+      "open_weights": true,
+      "knowledge": "2026-06",
+      "release_date": "2026-10-21",
+      "last_updated": "2026-10-21",
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true,
+          "effort": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        },
+        "structured_output": true,
+        "temperature": true,
+        "top_p": true,
+        "top_k": true,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "limit": {
+        "context": 262144,
+        "output": 65536
+      },
+      "cost": {
+        "text": {
+          "input": {
+            "price": 0,
+            "cache": {
+              "read": 0
+            }
+          },
+          "output": {
+            "price": 0
+          }
+        }
+      },
+      "api": {
+        "chat-completions": {
+          "base_url": "https://opencode.ai/inference/openai/v1",
+          "sdk": {
+            "aisdk": "@ai-sdk/openai-compatible",
+            "opencodeai": "@opencode/ai/providers/openai-compatible"
+          },
+          "compatibility": {
+            "reasoning_field": "reasoning_content"
+          },
+          "capabilities": {
+            "tools": {
+              "updates": []
+            }
+          }
+        }
+      },
+      "recommended_api": "chat-completions",
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-10-22T04:24:39.817399+00:00",
+      "lastSeen": "2026-12-02T21:18:24.265328+00:00",
+      "removedDate": null,
+      "status": null
+    },
+    {
+      "id": "nemotron-3.5-super-vl-free",
+      "object": "model",
+      "created": 1796246304,
+      "owned_by": "opencode",
+      "name": "Nemotron 3.5 Super VL Free",
+      "canonical_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "type": "chat",
+      "description": "NVIDIA vision-language reasoning model for text, image, and video understanding and agentic tool use",
+      "family": "nemotron-super-free",
+      "open_weights": true,
+      "release_date": "2026-10-15",
+      "last_updated": "2026-10-15",
+      "modalities": {
+        "input": [
+          "text",
+          "image/jpeg",
+          "image/png"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true,
+          "effort": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ]
+        },
+        "temperature": true,
+        "top_p": true,
+        "top_k": true,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 131072
+      },
+      "cost": {
+        "text": {
+          "input": {
+            "price": 0,
+            "cache": {
+              "read": 0
+            }
+          },
+          "output": {
+            "price": 0
+          }
+        }
+      },
+      "api": {
+        "chat-completions": {
+          "base_url": "https://opencode.ai/inference/openai/v1",
+          "sdk": {
+            "aisdk": "@ai-sdk/openai-compatible",
+            "opencodeai": "@opencode/ai/providers/openai-compatible"
+          },
+          "compatibility": {
+            "reasoning_field": "reasoning_content"
+          },
+          "capabilities": {
+            "tools": {
+              "updates": []
+            }
+          }
+        }
+      },
+      "recommended_api": "chat-completions",
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-10-16T04:15:49.866960+00:00",
+      "lastSeen": "2026-12-02T21:18:24.265328+00:00",
+      "removedDate": null,
+      "status": null
+    },
+    {
+      "id": "jev-1.13-free",
+      "object": "model",
+      "created": 1796246304,
+      "owned_by": "opencode",
+      "name": "Jev 1.13 Free",
+      "type": "decision",
+      "canonical_id": "typesafe/jev-1.13.0",
+      "description": "System One model for fast, typed probabilistic decisions over text or structured state",
+      "family": "jev-free",
+      "open_weights": false,
+      "release_date": "2026-09-15",
+      "last_updated": "2026-09-15",
+      "modalities": {
+        "input": [
+          "text",
+          "image/png",
+          "image/jpeg"
+        ],
+        "output": [
+          "decision"
+        ]
+      },
+      "capabilities": {
+        "tools": {
+          "supported": false
+        },
+        "reasoning": {
+          "supported": false
+        },
+        "structured_output": true,
+        "temperature": false,
+        "top_p": false,
+        "top_k": false,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "limit": {
+        "context": 64000
+      },
+      "cost": {
+        "text": {
+          "input": {
+            "price": 0
+          },
+          "output": {
+            "price": 0
+          }
+        }
+      },
+      "api": {
+        "systemone": {
+          "base_url": "https://opencode.ai/inference/systemone/v1",
+          "sdk": {
+            "aisdk": "@ai-sdk/typesafe-ai",
+            "opencodeai": "@opencode/ai/providers/opencode/decisions"
+          }
+        }
+      },
+      "recommended_api": "systemone",
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-10-01T12:22:11.756466+00:00",
+      "lastSeen": "2026-12-02T21:18:24.265328+00:00",
+      "removedDate": null,
+      "status": null
+    },
+    {
+      "id": "nemotron-3.5-lightning-free",
+      "object": "model",
+      "created": 1796246304,
+      "owned_by": "opencode",
+      "name": "Nemotron 3.5 Lightning Free",
+      "canonical_id": "nvidia/nemotron-3.5-lightning",
+      "type": "chat",
+      "description": "Fast NVIDIA Nemotron MoE for reliable agentic tasks across enterprise workloads",
+      "family": "nemotron-lightning-free",
+      "open_weights": true,
+      "knowledge": "2025-09",
+      "release_date": "2026-08-11",
+      "last_updated": "2026-08-11",
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true
+        },
+        "structured_output": true,
+        "temperature": true,
+        "top_p": true,
+        "top_k": true,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "limit": {
+        "context": 262144,
+        "output": 262144
+      },
+      "cost": {
+        "text": {
+          "input": {
+            "price": 0,
+            "cache": {
+              "read": 0
+            }
+          },
+          "output": {
+            "price": 0
+          }
+        }
+      },
+      "api": {
+        "chat-completions": {
+          "base_url": "https://opencode.ai/inference/openai/v1",
+          "sdk": {
+            "aisdk": "@ai-sdk/openai-compatible",
+            "opencodeai": "@opencode/ai/providers/openai-compatible"
+          },
+          "compatibility": {
+            "reasoning_field": "reasoning_content"
+          },
+          "capabilities": {
+            "tools": {
+              "updates": []
+            }
+          }
+        }
+      },
+      "recommended_api": "chat-completions",
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-10-01T12:22:11.756466+00:00",
+      "lastSeen": "2026-12-02T21:18:24.265328+00:00",
+      "removedDate": null,
+      "status": null
+    },
+    {
+      "id": "hy4-flash-free",
+      "object": "model",
+      "created": 1796246304,
+      "owned_by": "opencode",
+      "name": "Hy4 flash Free",
+      "canonical_id": "tencent/hy4-flash",
+      "type": "chat",
+      "description": "Tencent's lower-cost Hy4 tier for everyday agent and productivity tasks, with image understanding and a 1M-token context window.",
+      "family": "hy-flash-free",
+      "open_weights": true,
+      "release_date": "2026-11-16",
+      "last_updated": "2026-11-16",
+      "modalities": {
+        "input": [
+          "text",
+          "image/jpeg",
+          "image/png",
+          "image/webp",
+          "image/gif"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true,
+          "effort": [
+            "none",
+            "high"
+          ]
+        },
+        "temperature": true,
+        "top_p": true,
+        "top_k": true,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 983040,
+        "output": 65536
+      },
+      "cost": {
+        "text": {
+          "input": {
+            "price": 0,
+            "cache": {
+              "read": 0
+            }
+          },
+          "output": {
+            "price": 0
+          }
+        }
+      },
+      "api": {
+        "chat-completions": {
+          "base_url": "https://opencode.ai/inference/openai/v1",
+          "sdk": {
+            "aisdk": "@ai-sdk/openai-compatible",
+            "opencodeai": "@opencode/ai/providers/openai-compatible"
+          },
+          "capabilities": {
+            "tools": {
+              "updates": []
+            }
+          }
+        }
+      },
+      "recommended_api": "chat-completions",
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-11-17T07:40:43.805517+00:00",
+      "lastSeen": "2026-12-02T21:18:24.265328+00:00",
+      "removedDate": null,
+      "status": null
+    },
+    {
+      "id": "seaglass-alpha-free",
+      "object": "model",
+      "created": 1796246304,
+      "owned_by": "opencode",
+      "name": "Seaglass Alpha Free",
+      "type": "chat",
+      "description": "Stealth reasoning model, free for a limited time",
+      "open_weights": false,
+      "release_date": "2026-11-26",
+      "last_updated": "2026-11-26",
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true,
+          "effort": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        },
+        "temperature": true,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "cost": {
+        "text": {
+          "input": {
+            "price": 0,
+            "cache": {
+              "read": 0
+            }
+          },
+          "output": {
+            "price": 0
+          }
+        }
+      },
+      "api": {
+        "chat-completions": {
+          "base_url": "https://opencode.ai/inference/openai/v1",
+          "sdk": {
+            "aisdk": "@ai-sdk/openai-compatible",
+            "opencodeai": "@opencode/ai/providers/openai-compatible"
+          },
+          "compatibility": {
+            "reasoning_field": "reasoning_content"
+          },
+          "capabilities": {
+            "tools": {
+              "updates": []
+            }
+          }
+        }
+      },
+      "recommended_api": "chat-completions",
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-11-26T07:58:03.461695+00:00",
+      "lastSeen": "2026-12-02T21:18:24.265328+00:00",
       "removedDate": null,
       "status": null
     },
@@ -359,507 +856,10 @@
       "curated_benchmarks": null,
       "swe_bench_score": null,
       "swe_bench_tier": null,
-      "presence": "active",
+      "presence": "removed",
       "firstSeen": "2026-10-17T04:06:16.559454+00:00",
       "lastSeen": "2026-12-01T15:44:48.094458+00:00",
-      "removedDate": null,
-      "status": null
-    },
-    {
-      "id": "flint-40b-free",
-      "object": "model",
-      "created": 1796139888,
-      "owned_by": "opencode",
-      "name": "Flint 40B Free",
-      "canonical_id": "recursive/flint",
-      "type": "chat",
-      "description": "Open-weight mixture-of-experts model with about 2.5B active parameters for local coding agents",
-      "family": "flint-free",
-      "open_weights": true,
-      "knowledge": "2026-06",
-      "release_date": "2026-10-21",
-      "last_updated": "2026-10-21",
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "capabilities": {
-        "tools": {
-          "supported": true
-        },
-        "reasoning": {
-          "supported": true,
-          "effort": [
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ]
-        },
-        "structured_output": true,
-        "temperature": true,
-        "top_p": true,
-        "top_k": true,
-        "system_updates": false,
-        "effort_updates": false
-      },
-      "limit": {
-        "context": 262144,
-        "output": 65536
-      },
-      "cost": {
-        "text": {
-          "input": {
-            "price": 0,
-            "cache": {
-              "read": 0
-            }
-          },
-          "output": {
-            "price": 0
-          }
-        }
-      },
-      "api": {
-        "chat-completions": {
-          "base_url": "https://opencode.ai/inference/openai/v1",
-          "sdk": {
-            "aisdk": "@ai-sdk/openai-compatible",
-            "opencodeai": "@opencode/ai/providers/openai-compatible"
-          },
-          "compatibility": {
-            "reasoning_field": "reasoning_content"
-          },
-          "capabilities": {
-            "tools": {
-              "updates": []
-            }
-          }
-        }
-      },
-      "recommended_api": "chat-completions",
-      "benchmarks": null,
-      "curated_benchmarks": null,
-      "swe_bench_score": null,
-      "swe_bench_tier": null,
-      "presence": "active",
-      "firstSeen": "2026-10-22T04:24:39.817399+00:00",
-      "lastSeen": "2026-12-01T15:44:48.094458+00:00",
-      "removedDate": null,
-      "status": null
-    },
-    {
-      "id": "nemotron-3.5-super-vl-free",
-      "object": "model",
-      "created": 1796139888,
-      "owned_by": "opencode",
-      "name": "Nemotron 3.5 Super VL Free",
-      "canonical_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "type": "chat",
-      "description": "NVIDIA vision-language reasoning model for text, image, and video understanding and agentic tool use",
-      "family": "nemotron-super-free",
-      "open_weights": true,
-      "release_date": "2026-10-15",
-      "last_updated": "2026-10-15",
-      "modalities": {
-        "input": [
-          "text",
-          "image/jpeg",
-          "image/png"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "capabilities": {
-        "tools": {
-          "supported": true
-        },
-        "reasoning": {
-          "supported": true,
-          "effort": [
-            "none",
-            "minimal",
-            "low",
-            "medium",
-            "high",
-            "xhigh"
-          ]
-        },
-        "temperature": true,
-        "top_p": true,
-        "top_k": true,
-        "system_updates": false,
-        "effort_updates": false
-      },
-      "limit": {
-        "context": 1048576,
-        "input": 1048576,
-        "output": 131072
-      },
-      "cost": {
-        "text": {
-          "input": {
-            "price": 0,
-            "cache": {
-              "read": 0
-            }
-          },
-          "output": {
-            "price": 0
-          }
-        }
-      },
-      "api": {
-        "chat-completions": {
-          "base_url": "https://opencode.ai/inference/openai/v1",
-          "sdk": {
-            "aisdk": "@ai-sdk/openai-compatible",
-            "opencodeai": "@opencode/ai/providers/openai-compatible"
-          },
-          "compatibility": {
-            "reasoning_field": "reasoning_content"
-          },
-          "capabilities": {
-            "tools": {
-              "updates": []
-            }
-          }
-        }
-      },
-      "recommended_api": "chat-completions",
-      "benchmarks": null,
-      "curated_benchmarks": null,
-      "swe_bench_score": null,
-      "swe_bench_tier": null,
-      "presence": "active",
-      "firstSeen": "2026-10-16T04:15:49.866960+00:00",
-      "lastSeen": "2026-12-01T15:44:48.094458+00:00",
-      "removedDate": null,
-      "status": null
-    },
-    {
-      "id": "jev-1.13-free",
-      "object": "model",
-      "created": 1796139888,
-      "owned_by": "opencode",
-      "name": "Jev 1.13 Free",
-      "type": "decision",
-      "canonical_id": "typesafe/jev-1.13.0",
-      "description": "System One model for fast, typed probabilistic decisions over text or structured state",
-      "family": "jev-free",
-      "open_weights": false,
-      "release_date": "2026-09-15",
-      "last_updated": "2026-09-15",
-      "modalities": {
-        "input": [
-          "text",
-          "image/png",
-          "image/jpeg"
-        ],
-        "output": [
-          "decision"
-        ]
-      },
-      "capabilities": {
-        "tools": {
-          "supported": false
-        },
-        "reasoning": {
-          "supported": false
-        },
-        "structured_output": true,
-        "temperature": false,
-        "top_p": false,
-        "top_k": false,
-        "system_updates": false,
-        "effort_updates": false
-      },
-      "limit": {
-        "context": 64000
-      },
-      "cost": {
-        "text": {
-          "input": {
-            "price": 0
-          },
-          "output": {
-            "price": 0
-          }
-        }
-      },
-      "api": {
-        "systemone": {
-          "base_url": "https://opencode.ai/inference/systemone/v1",
-          "sdk": {
-            "aisdk": "@ai-sdk/typesafe-ai",
-            "opencodeai": "@opencode/ai/providers/opencode/decisions"
-          }
-        }
-      },
-      "recommended_api": "systemone",
-      "benchmarks": null,
-      "curated_benchmarks": null,
-      "swe_bench_score": null,
-      "swe_bench_tier": null,
-      "presence": "active",
-      "firstSeen": "2026-10-01T12:22:11.756466+00:00",
-      "lastSeen": "2026-12-01T15:44:48.094458+00:00",
-      "removedDate": null,
-      "status": null
-    },
-    {
-      "id": "nemotron-3.5-lightning-free",
-      "object": "model",
-      "created": 1796139888,
-      "owned_by": "opencode",
-      "name": "Nemotron 3.5 Lightning Free",
-      "canonical_id": "nvidia/nemotron-3.5-lightning",
-      "type": "chat",
-      "description": "Fast NVIDIA Nemotron MoE for reliable agentic tasks across enterprise workloads",
-      "family": "nemotron-lightning-free",
-      "open_weights": true,
-      "knowledge": "2025-09",
-      "release_date": "2026-08-11",
-      "last_updated": "2026-08-11",
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "capabilities": {
-        "tools": {
-          "supported": true
-        },
-        "reasoning": {
-          "supported": true
-        },
-        "structured_output": true,
-        "temperature": true,
-        "top_p": true,
-        "top_k": true,
-        "system_updates": false,
-        "effort_updates": false
-      },
-      "limit": {
-        "context": 262144,
-        "output": 262144
-      },
-      "cost": {
-        "text": {
-          "input": {
-            "price": 0,
-            "cache": {
-              "read": 0
-            }
-          },
-          "output": {
-            "price": 0
-          }
-        }
-      },
-      "api": {
-        "chat-completions": {
-          "base_url": "https://opencode.ai/inference/openai/v1",
-          "sdk": {
-            "aisdk": "@ai-sdk/openai-compatible",
-            "opencodeai": "@opencode/ai/providers/openai-compatible"
-          },
-          "compatibility": {
-            "reasoning_field": "reasoning_content"
-          },
-          "capabilities": {
-            "tools": {
-              "updates": []
-            }
-          }
-        }
-      },
-      "recommended_api": "chat-completions",
-      "benchmarks": null,
-      "curated_benchmarks": null,
-      "swe_bench_score": null,
-      "swe_bench_tier": null,
-      "presence": "active",
-      "firstSeen": "2026-10-01T12:22:11.756466+00:00",
-      "lastSeen": "2026-12-01T15:44:48.094458+00:00",
-      "removedDate": null,
-      "status": null
-    },
-    {
-      "id": "hy4-flash-free",
-      "object": "model",
-      "created": 1796139888,
-      "owned_by": "opencode",
-      "name": "Hy4 flash Free",
-      "canonical_id": "tencent/hy4-flash",
-      "type": "chat",
-      "description": "Tencent's lower-cost Hy4 tier for everyday agent and productivity tasks, with image understanding and a 1M-token context window.",
-      "family": "hy-flash-free",
-      "open_weights": true,
-      "release_date": "2026-11-16",
-      "last_updated": "2026-11-16",
-      "modalities": {
-        "input": [
-          "text",
-          "image/jpeg",
-          "image/png",
-          "image/webp",
-          "image/gif"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "capabilities": {
-        "tools": {
-          "supported": true
-        },
-        "reasoning": {
-          "supported": true,
-          "effort": [
-            "none",
-            "high"
-          ]
-        },
-        "temperature": true,
-        "top_p": true,
-        "top_k": true,
-        "system_updates": false,
-        "effort_updates": false
-      },
-      "limit": {
-        "context": 1048576,
-        "input": 983040,
-        "output": 65536
-      },
-      "cost": {
-        "text": {
-          "input": {
-            "price": 0,
-            "cache": {
-              "read": 0
-            }
-          },
-          "output": {
-            "price": 0
-          }
-        }
-      },
-      "api": {
-        "chat-completions": {
-          "base_url": "https://opencode.ai/inference/openai/v1",
-          "sdk": {
-            "aisdk": "@ai-sdk/openai-compatible",
-            "opencodeai": "@opencode/ai/providers/openai-compatible"
-          },
-          "capabilities": {
-            "tools": {
-              "updates": []
-            }
-          }
-        }
-      },
-      "recommended_api": "chat-completions",
-      "benchmarks": null,
-      "curated_benchmarks": null,
-      "swe_bench_score": null,
-      "swe_bench_tier": null,
-      "presence": "active",
-      "firstSeen": "2026-11-17T07:40:43.805517+00:00",
-      "lastSeen": "2026-12-01T15:44:48.094458+00:00",
-      "removedDate": null,
-      "status": null
-    },
-    {
-      "id": "seaglass-alpha-free",
-      "object": "model",
-      "created": 1796139888,
-      "owned_by": "opencode",
-      "name": "Seaglass Alpha Free",
-      "type": "chat",
-      "description": "Stealth reasoning model, free for a limited time",
-      "open_weights": false,
-      "release_date": "2026-11-26",
-      "last_updated": "2026-11-26",
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "capabilities": {
-        "tools": {
-          "supported": true
-        },
-        "reasoning": {
-          "supported": true,
-          "effort": [
-            "minimal",
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ]
-        },
-        "temperature": true,
-        "system_updates": false,
-        "effort_updates": false
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 131072
-      },
-      "cost": {
-        "text": {
-          "input": {
-            "price": 0,
-            "cache": {
-              "read": 0
-            }
-          },
-          "output": {
-            "price": 0
-          }
-        }
-      },
-      "api": {
-        "chat-completions": {
-          "base_url": "https://opencode.ai/inference/openai/v1",
-          "sdk": {
-            "aisdk": "@ai-sdk/openai-compatible",
-            "opencodeai": "@opencode/ai/providers/openai-compatible"
-          },
-          "compatibility": {
-            "reasoning_field": "reasoning_content"
-          },
-          "capabilities": {
-            "tools": {
-              "updates": []
-            }
-          }
-        }
-      },
-      "recommended_api": "chat-completions",
-      "benchmarks": null,
-      "curated_benchmarks": null,
-      "swe_bench_score": null,
-      "swe_bench_tier": null,
-      "presence": "active",
-      "firstSeen": "2026-11-26T07:58:03.461695+00:00",
-      "lastSeen": "2026-12-01T15:44:48.094458+00:00",
-      "removedDate": null,
+      "removedDate": "2026-12-02T21:18:24.265328+00:00",
       "status": null
     },
     {
