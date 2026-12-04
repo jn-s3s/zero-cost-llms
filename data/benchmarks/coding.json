@@ -1,22 +1,22 @@
 {
   "schemaVersion": 3,
   "status": "success",
-  "updatedAt": "2026-12-02T21:18:27.155350+00:00",
+  "updatedAt": "2026-12-04T00:52:02.619972+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
-  "generationId": "bcd5ffb9254047f29da522720afab4fa",
+  "generationId": "dd05789748c44ddda536b33da20abfc3",
   "policyVersion": "coding-recommendation-v1",
   "tierInterpretation": "Provisional source-relative recommendation, not calibrated coding ability or task-success percentage",
   "summary": {
-    "activeOfferings": 203,
-    "eligibleOfferings": 67,
+    "activeOfferings": 210,
+    "eligibleOfferings": 72,
     "excludedOfferings": 43,
-    "uncertainOfferings": 93,
-    "models": 143,
+    "uncertainOfferings": 95,
+    "models": 150,
     "modelsWithGenerationEvidence": 8,
     "modelsWithEditingEvidence": 6,
     "ratedModels": 7,
-    "unratedModels": 136,
+    "unratedModels": 143,
     "tierCounts": {
       "S+": 0,
       "S": 0,
@@ -26,7 +26,7 @@
       "B+": 3,
       "B": 0,
       "C": 3,
-      "Unrated": 136
+      "Unrated": 143
     }
   },
   "sourceStates": [
@@ -34,7 +34,7 @@
       "sourceId": "livebench",
       "benchmark": "LiveBench",
       "status": "success",
-      "updatedAt": "2026-12-02T21:18:29.016910+00:00",
+      "updatedAt": "2026-12-04T00:52:04.618022+00:00",
       "lastFailedAt": "2026-11-30T07:49:49.522010+00:00",
       "hasSnapshot": true,
       "revision": "19e766a5de4de07d672ed5bf9f0a69ceed1d39bf",
@@ -46,7 +46,7 @@
       "sourceId": "evalplus",
       "benchmark": "EvalPlus",
       "status": "success",
-      "updatedAt": "2026-12-02T21:18:28.238835+00:00",
+      "updatedAt": "2026-12-04T00:52:03.357718+00:00",
       "lastFailedAt": "2026-11-30T07:49:49.516742+00:00",
       "hasSnapshot": true,
       "revision": "87418456d3a8c2bc6265f24ff91d2dd0e7993f4b",
@@ -58,7 +58,7 @@
       "sourceId": "aider_polyglot",
       "benchmark": "Aider",
       "status": "success",
-      "updatedAt": "2026-12-02T21:18:27.866073+00:00",
+      "updatedAt": "2026-12-04T00:52:03.044599+00:00",
       "lastFailedAt": "2026-11-30T07:49:49.532979+00:00",
       "hasSnapshot": true,
       "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
@@ -70,7 +70,7 @@
       "sourceId": "bigcodebench",
       "benchmark": "BigCodeBench",
       "status": "success",
-      "updatedAt": "2026-12-02T21:18:28.091923+00:00",
+      "updatedAt": "2026-12-04T00:52:03.577306+00:00",
       "lastFailedAt": "2026-11-09T02:26:13.948387+00:00",
       "hasSnapshot": true,
       "revision": "08ceb6b15ecd9c0f7c82932e4e248208ffeeb9b4",
@@ -82,7 +82,7 @@
       "sourceId": "aider_python",
       "benchmark": "Aider",
       "status": "success",
-      "updatedAt": "2026-12-02T21:18:28.303575+00:00",
+      "updatedAt": "2026-12-04T00:52:03.252337+00:00",
       "lastFailedAt": "2026-11-30T07:49:49.595517+00:00",
       "hasSnapshot": true,
       "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
@@ -1573,25 +1573,6 @@
       "provisional": false
     },
     {
-      "modelId": "offering:agnes:agnes-2.5-flash",
-      "name": "agnes-2.5-flash",
-      "eligibility": "uncertain",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "agnes",
-          "modelId": "agnes-2.5-flash"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
       "modelId": "offering:agnes:agnes-3.0-flash",
       "name": "agnes-3.0-flash",
       "eligibility": "uncertain",
@@ -1782,14 +1763,33 @@
       "provisional": false
     },
     {
-      "modelId": "offering:cline:recursive/flint-v1.0:free",
-      "name": "recursive/flint-v1.0:free",
+      "modelId": "offering:cline:particle-ai/particle-1:free",
+      "name": "particle-ai/particle-1:free",
       "eligibility": "uncertain",
       "identityStatus": "unresolved",
       "providers": [
         {
           "providerId": "cline",
-          "modelId": "recursive/flint-v1.0:free"
+          "modelId": "particle-ai/particle-1:free"
+        }
+      ],
+      "generationDebugging": [],
+      "repositoryEditing": [],
+      "tier": "Unrated",
+      "index": null,
+      "basis": "no_usable_scoring_evidence",
+      "confidence": "none",
+      "provisional": false
+    },
+    {
+      "modelId": "offering:cline:recursive/flint-v1.1:free",
+      "name": "recursive/flint-v1.1:free",
+      "eligibility": "uncertain",
+      "identityStatus": "unresolved",
+      "providers": [
+        {
+          "providerId": "cline",
+          "modelId": "recursive/flint-v1.1:free"
         }
       ],
       "generationDebugging": [],
@@ -1809,6 +1809,25 @@
         {
           "providerId": "cline",
           "modelId": "scaledown/toolcall:free"
+        }
+      ],
+      "generationDebugging": [],
+      "repositoryEditing": [],
+      "tier": "Unrated",
+      "index": null,
+      "basis": "no_usable_scoring_evidence",
+      "confidence": "none",
+      "provisional": false
+    },
+    {
+      "modelId": "offering:cline:~recursive/flint-latest:free",
+      "name": "~recursive/flint-latest:free",
+      "eligibility": "uncertain",
+      "identityStatus": "unresolved",
+      "providers": [
+        {
+          "providerId": "cline",
+          "modelId": "~recursive/flint-latest:free"
         }
       ],
       "generationDebugging": [],
@@ -2390,14 +2409,52 @@
       "provisional": false
     },
     {
-      "modelId": "offering:kilo:recursive/flint-v1.0:free",
-      "name": "Recursive: Flint (free)",
+      "modelId": "offering:kilo:particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
       "eligibility": "eligible",
       "identityStatus": "unresolved",
       "providers": [
         {
           "providerId": "kilo",
-          "modelId": "recursive/flint-v1.0:free"
+          "modelId": "particle-ai/particle-1:free"
+        }
+      ],
+      "generationDebugging": [],
+      "repositoryEditing": [],
+      "tier": "Unrated",
+      "index": null,
+      "basis": "no_usable_scoring_evidence",
+      "confidence": "none",
+      "provisional": false
+    },
+    {
+      "modelId": "offering:kilo:recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
+      "eligibility": "eligible",
+      "identityStatus": "unresolved",
+      "providers": [
+        {
+          "providerId": "kilo",
+          "modelId": "recursive/flint-v1.1:free"
+        }
+      ],
+      "generationDebugging": [],
+      "repositoryEditing": [],
+      "tier": "Unrated",
+      "index": null,
+      "basis": "no_usable_scoring_evidence",
+      "confidence": "none",
+      "provisional": false
+    },
+    {
+      "modelId": "offering:kilo:reflection/beam-contributor",
+      "name": "Reflection: Beam 1.0 Contributor",
+      "eligibility": "eligible",
+      "identityStatus": "unresolved",
+      "providers": [
+        {
+          "providerId": "kilo",
+          "modelId": "reflection/beam-contributor"
         }
       ],
       "generationDebugging": [],
@@ -2903,6 +2960,25 @@
       "provisional": false
     },
     {
+      "modelId": "offering:nvidia:thinkingmachines/inkling-2-small",
+      "name": "thinkingmachines/inkling-2-small",
+      "eligibility": "uncertain",
+      "identityStatus": "unresolved",
+      "providers": [
+        {
+          "providerId": "nvidia",
+          "modelId": "thinkingmachines/inkling-2-small"
+        }
+      ],
+      "generationDebugging": [],
+      "repositoryEditing": [],
+      "tier": "Unrated",
+      "index": null,
+      "basis": "no_usable_scoring_evidence",
+      "confidence": "none",
+      "provisional": false
+    },
+    {
       "modelId": "offering:ollama-cloud:beam",
       "name": "beam",
       "eligibility": "uncertain",
@@ -3245,14 +3321,33 @@
       "provisional": false
     },
     {
-      "modelId": "offering:openrouter:recursive/flint-v1.0:free",
-      "name": "Recursive: Flint (free)",
+      "modelId": "offering:openrouter:particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
       "eligibility": "eligible",
       "identityStatus": "unresolved",
       "providers": [
         {
           "providerId": "openrouter",
-          "modelId": "recursive/flint-v1.0:free"
+          "modelId": "particle-ai/particle-1:free"
+        }
+      ],
+      "generationDebugging": [],
+      "repositoryEditing": [],
+      "tier": "Unrated",
+      "index": null,
+      "basis": "no_usable_scoring_evidence",
+      "confidence": "none",
+      "provisional": false
+    },
+    {
+      "modelId": "offering:openrouter:recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
+      "eligibility": "eligible",
+      "identityStatus": "unresolved",
+      "providers": [
+        {
+          "providerId": "openrouter",
+          "modelId": "recursive/flint-v1.1:free"
         }
       ],
       "generationDebugging": [],
@@ -3272,6 +3367,25 @@
         {
           "providerId": "openrouter",
           "modelId": "scaledown/toolcall:free"
+        }
+      ],
+      "generationDebugging": [],
+      "repositoryEditing": [],
+      "tier": "Unrated",
+      "index": null,
+      "basis": "no_usable_scoring_evidence",
+      "confidence": "none",
+      "provisional": false
+    },
+    {
+      "modelId": "offering:openrouter:~recursive/flint-latest:free",
+      "name": "Recursive: Flint Latest (free)",
+      "eligibility": "eligible",
+      "identityStatus": "unresolved",
+      "providers": [
+        {
+          "providerId": "openrouter",
+          "modelId": "~recursive/flint-latest:free"
         }
       ],
       "generationDebugging": [],
@@ -3348,6 +3462,25 @@
         {
           "providerId": "pollinations",
           "modelId": "community/YoannDev90/vercel-nemotron-3.5-lightning:free"
+        }
+      ],
+      "generationDebugging": [],
+      "repositoryEditing": [],
+      "tier": "Unrated",
+      "index": null,
+      "basis": "no_usable_scoring_evidence",
+      "confidence": "none",
+      "provisional": false
+    },
+    {
+      "modelId": "offering:pollinations:community/scriptsnsenses-sys/converse-1.3:free",
+      "name": "community/scriptsnsenses-sys/converse-1.3:free",
+      "eligibility": "eligible",
+      "identityStatus": "unresolved",
+      "providers": [
+        {
+          "providerId": "pollinations",
+          "modelId": "community/scriptsnsenses-sys/converse-1.3:free"
         }
       ],
       "generationDebugging": [],
@@ -3437,6 +3570,6 @@
   ],
   "auditRef": {
     "path": "coding-audit.json",
-    "generationId": "bcd5ffb9254047f29da522720afab4fa"
+    "generationId": "dd05789748c44ddda536b33da20abfc3"
   }
 }

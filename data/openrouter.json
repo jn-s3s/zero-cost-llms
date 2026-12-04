@@ -1,14 +1,157 @@
 {
   "status": "success",
-  "count": 10,
-  "updatedAt": "2026-12-02T21:18:20.934983+00:00",
+  "count": 12,
+  "updatedAt": "2026-12-04T00:51:54.261553+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
     {
+      "id": "~recursive/flint-latest:free",
+      "canonical_slug": "~recursive/flint-latest",
+      "alias_target": {
+        "slug": "recursive/flint-v1.1",
+        "name": "Recursive: Flint 1.1"
+      },
+      "hugging_face_id": null,
+      "is_open_weight": false,
+      "name": "Recursive: Flint Latest (free)",
+      "created": 1796252847,
+      "description": "This model always redirects to the latest model in the Flint family.",
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Router",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 262144,
+        "max_completion_tokens": 235929,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "stop",
+        "temperature",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": "2026-06-01",
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/~recursive/flint-latest/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": true
+      },
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-12-04T00:51:54.261553+00:00",
+      "lastSeen": "2026-12-04T00:51:54.261553+00:00",
+      "removedDate": null,
+      "status": null
+    },
+    {
+      "id": "recursive/flint-v1.1:free",
+      "canonical_slug": "recursive/flint-v1.1-20261202",
+      "hugging_face_id": "RecursiveSI/flint-v1.1",
+      "is_open_weight": true,
+      "name": "Recursive: Flint 1.1 (free)",
+      "created": 1796248465,
+      "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and...",
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 262144,
+        "max_completion_tokens": 235929,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "stop",
+        "temperature",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": "2026-06-01",
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/recursive/flint-v1.1-20261202/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": true
+      },
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-12-04T00:51:54.261553+00:00",
+      "lastSeen": "2026-12-04T00:51:54.261553+00:00",
+      "removedDate": null,
+      "status": null
+    },
+    {
       "id": "scaledown/toolcall:free",
       "canonical_slug": "scaledown/toolcall-20261201",
       "hugging_face_id": null,
+      "is_open_weight": false,
       "name": "ScaleDown: Toolcall (free)",
       "created": 1796133865,
       "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
@@ -57,7 +200,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-01T15:44:44.178258+00:00",
-      "lastSeen": "2026-12-02T21:18:20.934983+00:00",
+      "lastSeen": "2026-12-04T00:51:54.261553+00:00",
       "removedDate": null,
       "status": null
     },
@@ -65,6 +208,7 @@
       "id": "baidu/ernie-5.5-flash-preview:free",
       "canonical_slug": "baidu/ernie-5.5-flash-preview-20261110",
       "hugging_face_id": "baidu/ERNIE-5.5-Flash-Preview",
+      "is_open_weight": true,
       "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
       "created": 1794333533,
       "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
@@ -132,7 +276,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-12T06:56:20.614072+00:00",
-      "lastSeen": "2026-12-02T21:18:20.934983+00:00",
+      "lastSeen": "2026-12-04T00:51:54.261553+00:00",
       "removedDate": null,
       "status": null
     },
@@ -140,6 +284,7 @@
       "id": "liquid/lfm-3-1.7b:free",
       "canonical_slug": "liquid/lfm-3-1.7b-20261106",
       "hugging_face_id": "LiquidAI/LFM3-1.7B",
+      "is_open_weight": true,
       "name": "LiquidAI: LFM3-1.7B (free)",
       "created": 1794009477,
       "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",
@@ -229,22 +374,24 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-07T05:42:39.442982+00:00",
-      "lastSeen": "2026-12-02T21:18:20.934983+00:00",
+      "lastSeen": "2026-12-04T00:51:54.261553+00:00",
       "removedDate": null,
       "status": null
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "canonical_slug": "recursive/flint-v1.0-20261021",
-      "hugging_face_id": "RecursiveSI/flint",
-      "name": "Recursive: Flint (free)",
-      "created": 1792622765,
-      "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited...",
-      "context_length": 262144,
+      "id": "particle-ai/particle-1:free",
+      "canonical_slug": "particle-ai/particle-1-20261027",
+      "hugging_face_id": null,
+      "is_open_weight": false,
+      "name": "Particle AI: Particle-1 (free)",
+      "created": 1793207893,
+      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+      "context_length": 1048576,
       "architecture": {
-        "modality": "text->text",
+        "modality": "text+image->text",
         "input_modalities": [
-          "text"
+          "text",
+          "image"
         ],
         "output_modalities": [
           "text"
@@ -257,21 +404,29 @@
         "completion": "0"
       },
       "top_provider": {
-        "context_length": 262144,
-        "max_completion_tokens": 235929,
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "per_request_limits": null,
       "supported_parameters": [
+        "frequency_penalty",
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "min_p",
+        "presence_penalty",
         "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
         "response_format",
         "seed",
         "stop",
+        "structured_outputs",
         "temperature",
+        "tool_choice",
         "tools",
+        "top_k",
         "top_logprobs",
         "top_p"
       ],
@@ -280,7 +435,7 @@
       "knowledge_cutoff": null,
       "expiration_date": null,
       "links": {
-        "details": "/api/v1/models/recursive/flint-v1.0-20261021/endpoints"
+        "details": "/api/v1/models/particle-ai/particle-1-20261027/endpoints"
       },
       "endpoints": [
         "/api/v1/chat/completions",
@@ -289,15 +444,26 @@
         "/api/v1/responses"
       ],
       "reasoning": {
-        "mandatory": true
+        "mandatory": false,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal",
+          "none"
+        ],
+        "default_effort": "high"
       },
       "benchmarks": null,
       "curated_benchmarks": null,
       "swe_bench_score": null,
       "swe_bench_tier": null,
       "presence": "active",
-      "firstSeen": "2026-10-22T04:24:33.015928+00:00",
-      "lastSeen": "2026-12-02T21:18:20.934983+00:00",
+      "firstSeen": "2026-11-13T06:19:46.905996+00:00",
+      "lastSeen": "2026-12-04T00:51:54.261553+00:00",
       "removedDate": null,
       "status": null
     },
@@ -305,6 +471,7 @@
       "id": "nvidia/nemotron-3.5-super-vl:free",
       "canonical_slug": "nvidia/nemotron-3.5-super-vl-20261015",
       "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+      "is_open_weight": true,
       "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
       "created": 1792076662,
       "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video...",
@@ -362,65 +529,65 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 873,
-            "win_rate": 18.6,
-            "rank": 31
+            "elo": 907,
+            "win_rate": 20.7,
+            "rank": 34
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1073,
-            "win_rate": 33.6,
-            "rank": 46
+            "elo": 1081,
+            "win_rate": 34.4,
+            "rank": 45
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1076,
-            "win_rate": 26.7,
-            "rank": 99
+            "elo": 1067,
+            "win_rate": 25.8,
+            "rank": 100
           },
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1187,
-            "win_rate": 31.5,
+            "elo": 1186,
+            "win_rate": 31.4,
             "rank": 95
           },
           {
             "arena": "models",
             "category": "dataviz",
-            "elo": 1096,
-            "win_rate": 27.8,
+            "elo": 1103,
+            "win_rate": 28.6,
             "rank": 109
           },
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1062,
+            "elo": 1060,
             "win_rate": 26.4,
-            "rank": 110
+            "rank": 109
           },
           {
             "arena": "models",
             "category": "svg",
             "elo": 1117,
-            "win_rate": 26.2,
-            "rank": 78
+            "win_rate": 26.3,
+            "rank": 79
           },
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1142,
-            "win_rate": 32.6,
-            "rank": 88
+            "elo": 1138,
+            "win_rate": 32.3,
+            "rank": 87
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1203,
-            "win_rate": 34.3,
-            "rank": 95
+            "elo": 1202,
+            "win_rate": 34.2,
+            "rank": 96
           }
         ],
         "artificial_analysis": {
@@ -447,7 +614,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-16T04:15:42.260496+00:00",
-      "lastSeen": "2026-12-02T21:18:20.934983+00:00",
+      "lastSeen": "2026-12-04T00:51:54.261553+00:00",
       "removedDate": null,
       "status": null
     },
@@ -455,6 +622,7 @@
       "id": "nvidia/nemotron-3.5-lightning:free",
       "canonical_slug": "nvidia/nemotron-3.5-lightning-20260807",
       "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+      "is_open_weight": true,
       "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
       "created": 1786452751,
       "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
@@ -529,7 +697,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-02T21:18:20.934983+00:00",
+      "lastSeen": "2026-12-04T00:51:54.261553+00:00",
       "removedDate": null,
       "status": null
     },
@@ -537,6 +705,7 @@
       "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
       "canonical_slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
       "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+      "is_open_weight": true,
       "name": "NVIDIA: Nemotron 3 Ultra (free)",
       "created": 1780551208,
       "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
@@ -598,23 +767,23 @@
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1097,
-            "win_rate": 34.2,
+            "elo": 1091,
+            "win_rate": 34.1,
             "rank": 44
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1084,
-            "win_rate": 36.9,
+            "elo": 1083,
+            "win_rate": 36.8,
             "rank": 97
           },
           {
             "arena": "models",
             "category": "asciiart",
-            "elo": 1098,
+            "elo": 1096,
             "win_rate": 39.2,
-            "rank": 64
+            "rank": 65
           },
           {
             "arena": "models",
@@ -626,35 +795,35 @@
           {
             "arena": "models",
             "category": "dataviz",
-            "elo": 1136,
+            "elo": 1135,
             "win_rate": 37.4,
-            "rank": 94
+            "rank": 95
           },
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1101,
-            "win_rate": 34.5,
+            "elo": 1098,
+            "win_rate": 34.4,
             "rank": 93
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1112,
-            "win_rate": 31.8,
-            "rank": 80
+            "elo": 1111,
+            "win_rate": 31.9,
+            "rank": 81
           },
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1122,
-            "win_rate": 35.3,
+            "elo": 1121,
+            "win_rate": 35.4,
             "rank": 97
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1178,
+            "elo": 1177,
             "win_rate": 34.3,
             "rank": 104
           }
@@ -691,7 +860,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-02T21:18:20.934983+00:00",
+      "lastSeen": "2026-12-04T00:51:54.261553+00:00",
       "removedDate": null,
       "status": null
     },
@@ -699,6 +868,7 @@
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "canonical_slug": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428",
       "hugging_face_id": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
+      "is_open_weight": true,
       "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
       "created": 1777393095,
       "description": "NVIDIA Nemotron™ 3 Nano Omni is a 30B-A3B open multimodal model designed to function as a perception and context sub-agent in enterprise agent systems. It accepts text, image, video, and...",
@@ -785,7 +955,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-02T21:18:20.934983+00:00",
+      "lastSeen": "2026-12-04T00:51:54.261553+00:00",
       "removedDate": null,
       "status": null
     },
@@ -793,6 +963,7 @@
       "id": "google/gemma-4-26b-a4b-it:free",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
       "hugging_face_id": "google/gemma-4-26B-A4B-it",
+      "is_open_weight": true,
       "name": "Google: Gemma 4 26B A4B  (free)",
       "created": 1775227989,
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
@@ -875,7 +1046,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-02T21:18:20.934983+00:00",
+      "lastSeen": "2026-12-04T00:51:54.261553+00:00",
       "removedDate": null,
       "status": null
     },
@@ -883,6 +1054,7 @@
       "id": "google/gemma-4-31b-it:free",
       "canonical_slug": "google/gemma-4-31b-it-20260402",
       "hugging_face_id": "google/gemma-4-31B-it",
+      "is_open_weight": true,
       "name": "Google: Gemma 4 31B (free)",
       "created": 1775148486,
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
@@ -968,23 +1140,22 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-02T21:18:20.934983+00:00",
+      "lastSeen": "2026-12-04T00:51:54.261553+00:00",
       "removedDate": null,
       "status": null
     },
     {
-      "id": "particle-ai/particle-1:free",
-      "canonical_slug": "particle-ai/particle-1-20261027",
-      "hugging_face_id": null,
-      "name": "Particle AI: Particle-1 (free)",
-      "created": 1793207893,
-      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-      "context_length": 1048576,
+      "id": "recursive/flint-v1.0:free",
+      "canonical_slug": "recursive/flint-v1.0-20261021",
+      "hugging_face_id": "RecursiveSI/flint",
+      "name": "Recursive: Flint (free)",
+      "created": 1792622765,
+      "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited...",
+      "context_length": 262144,
       "architecture": {
-        "modality": "text+image->text",
+        "modality": "text->text",
         "input_modalities": [
-          "text",
-          "image"
+          "text"
         ],
         "output_modalities": [
           "text"
@@ -997,29 +1168,21 @@
         "completion": "0"
       },
       "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "context_length": 262144,
+        "max_completion_tokens": 235929,
         "is_moderated": false
       },
       "per_request_limits": null,
       "supported_parameters": [
-        "frequency_penalty",
         "include_reasoning",
         "logprobs",
         "max_tokens",
-        "min_p",
-        "presence_penalty",
         "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
         "response_format",
         "seed",
         "stop",
-        "structured_outputs",
         "temperature",
-        "tool_choice",
         "tools",
-        "top_k",
         "top_logprobs",
         "top_p"
       ],
@@ -1028,7 +1191,7 @@
       "knowledge_cutoff": null,
       "expiration_date": null,
       "links": {
-        "details": "/api/v1/models/particle-ai/particle-1-20261027/endpoints"
+        "details": "/api/v1/models/recursive/flint-v1.0-20261021/endpoints"
       },
       "endpoints": [
         "/api/v1/chat/completions",
@@ -1037,27 +1200,16 @@
         "/api/v1/responses"
       ],
       "reasoning": {
-        "mandatory": false,
-        "default_enabled": true,
-        "supported_efforts": [
-          "max",
-          "xhigh",
-          "high",
-          "medium",
-          "low",
-          "minimal",
-          "none"
-        ],
-        "default_effort": "high"
+        "mandatory": true
       },
       "benchmarks": null,
       "curated_benchmarks": null,
       "swe_bench_score": null,
       "swe_bench_tier": null,
       "presence": "removed",
-      "firstSeen": "2026-11-13T06:19:46.905996+00:00",
-      "lastSeen": "2026-12-01T15:44:44.178258+00:00",
-      "removedDate": "2026-12-02T21:18:20.934983+00:00",
+      "firstSeen": "2026-10-22T04:24:33.015928+00:00",
+      "lastSeen": "2026-12-02T21:18:20.934983+00:00",
+      "removedDate": "2026-12-04T00:51:54.261553+00:00",
       "status": null
     },
     {

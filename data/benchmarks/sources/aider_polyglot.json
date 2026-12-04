@@ -3,13 +3,13 @@
     "sourceId": "aider_polyglot",
     "benchmark": "Aider",
     "status": "success",
-    "updatedAt": "2026-12-02T21:18:27.866073+00:00",
+    "updatedAt": "2026-12-04T00:52:03.044599+00:00",
     "lastFailedAt": "2026-11-30T07:49:49.532979+00:00",
     "lastFailedMessage": "HTTPError: HTTP Error 403: rate limit exceeded",
     "snapshot": {
         "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
         "sourceUrl": "https://raw.githubusercontent.com/Aider-AI/aider/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml",
-        "capturedAt": "2026-12-02T21:18:27.863005+00:00",
+        "capturedAt": "2026-12-04T00:52:03.041349+00:00",
         "contentHash": "85a50b25953512d18ba4bb0c23c0b8e626fcf9a5b52d287644b8a0b44b9535de",
         "contentHashDefinition": "SHA-256 of raw artifact bodies concatenated in artifacts order",
         "artifacts": [

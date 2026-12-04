@@ -1,10 +1,73 @@
 {
   "status": "success",
-  "count": 2,
-  "updatedAt": "2026-12-02T21:18:24.229662+00:00",
+  "count": 3,
+  "updatedAt": "2026-12-04T00:51:58.539161+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
+    {
+      "id": "community/scriptsnsenses-sys/converse-1.3:free",
+      "object": "model",
+      "created": 1796305949,
+      "owned_by": "dgAI",
+      "aliases": [
+        "scriptsnsenses-sys/converse-1.3:free"
+      ],
+      "category": "text",
+      "community": true,
+      "tags": [
+        {
+          "name": "text"
+        },
+        {
+          "name": "community"
+        }
+      ],
+      "title": "Converse 1.3 (FREE)",
+      "description": "Converse 1.3 is a conversational language model developed by dgAI, built to deliver helpful, natural, and engaging AI interactions. Designed for everyday conversations, instruction following, knowledge-based questions and text generation. Converse 1.3 is the first model in the Converse family to be publicly released.\n\nZero Data Retention Policy.",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "required_safety": [],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/text",
+        "/text/{prompt}",
+        "/v1/responses",
+        "/v1/messages"
+      ],
+      "paid_only": false,
+      "pricing": {
+        "currency": "pollen"
+      },
+      "top_provider": {
+        "max_completion_tokens": null
+      },
+      "capabilities": [
+        "tool_calling"
+      ],
+      "tools": true,
+      "alpha": true,
+      "context_length": 32768,
+      "per_user_rpm": 50,
+      "health": {
+        "status": "degraded",
+        "success_rate": 94,
+        "requests": 50
+      },
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-12-04T00:51:58.539161+00:00",
+      "lastSeen": "2026-12-04T00:51:58.539161+00:00",
+      "removedDate": null,
+      "status": null
+    },
     {
       "id": "community/YoannDev90/nvidia-mistral-large-4-1t-a52b:free",
       "object": "model",
@@ -58,7 +121,7 @@
       "per_user_rpm": null,
       "health": {
         "status": "degraded",
-        "success_rate": 84,
+        "success_rate": 90,
         "requests": 50
       },
       "benchmarks": null,
@@ -67,7 +130,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-08T05:46:07.554146+00:00",
-      "lastSeen": "2026-12-02T21:18:24.229662+00:00",
+      "lastSeen": "2026-12-04T00:51:58.539161+00:00",
       "removedDate": null,
       "status": null
     },
@@ -123,7 +186,7 @@
       "per_user_rpm": null,
       "health": {
         "status": "degraded",
-        "success_rate": 92,
+        "success_rate": 88,
         "requests": 50
       },
       "benchmarks": null,
@@ -132,7 +195,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-21T04:25:43.047041+00:00",
-      "lastSeen": "2026-12-02T21:18:24.229662+00:00",
+      "lastSeen": "2026-12-04T00:51:58.539161+00:00",
       "removedDate": null,
       "status": null
     },
