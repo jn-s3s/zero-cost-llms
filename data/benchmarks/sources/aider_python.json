@@ -2,9 +2,9 @@
     "schemaVersion": 2,
     "sourceId": "aider_python",
     "benchmark": "Aider",
-    "status": "success",
+    "status": "failed",
     "updatedAt": "2026-12-04T00:52:03.252337+00:00",
-    "lastFailedAt": "2026-11-30T07:49:49.595517+00:00",
+    "lastFailedAt": "2026-12-05T07:21:45.821905+00:00",
     "lastFailedMessage": "HTTPError: HTTP Error 403: rate limit exceeded",
     "snapshot": {
         "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",

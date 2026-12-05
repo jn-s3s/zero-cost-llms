@@ -1,14 +1,14 @@
 {
   "status": "success",
-  "count": 9,
-  "updatedAt": "2026-12-04T00:51:58.937264+00:00",
+  "count": 11,
+  "updatedAt": "2026-12-05T07:21:41.913171+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
     {
       "id": "mimo-v2.6-flash-free",
       "object": "model",
-      "created": 1796345518,
+      "created": 1796455301,
       "owned_by": "opencode",
       "name": "MiMo-V2.6-Flash Free",
       "canonical_id": "xiaomi/mimo-v2.6-flash",
@@ -98,14 +98,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:11.756466+00:00",
-      "lastSeen": "2026-12-04T00:51:58.937264+00:00",
+      "lastSeen": "2026-12-05T07:21:41.913171+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "deepseek-v4.1-flash-free",
       "object": "model",
-      "created": 1796345518,
+      "created": 1796455301,
       "owned_by": "opencode",
       "name": "DeepSeek V4.1 Flash Free",
       "canonical_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -195,14 +195,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-16T04:15:49.866960+00:00",
-      "lastSeen": "2026-12-04T00:51:58.937264+00:00",
+      "lastSeen": "2026-12-05T07:21:41.913171+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "iceman-free",
       "object": "model",
-      "created": 1796345518,
+      "created": 1796455301,
       "owned_by": "opencode",
       "name": "Iceman Free",
       "type": "chat",
@@ -266,14 +266,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-07T05:42:44.562202+00:00",
-      "lastSeen": "2026-12-04T00:51:58.937264+00:00",
+      "lastSeen": "2026-12-05T07:21:41.913171+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "flint-40b-free",
       "object": "model",
-      "created": 1796345518,
+      "created": 1796455301,
       "owned_by": "opencode",
       "name": "Flint 40B Free",
       "canonical_id": "recursive/flint",
@@ -354,14 +354,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-22T04:24:39.817399+00:00",
-      "lastSeen": "2026-12-04T00:51:58.937264+00:00",
+      "lastSeen": "2026-12-05T07:21:41.913171+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "nemotron-3.5-super-vl-free",
       "object": "model",
-      "created": 1796345518,
+      "created": 1796455301,
       "owned_by": "opencode",
       "name": "Nemotron 3.5 Super VL Free",
       "canonical_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
@@ -444,14 +444,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-16T04:15:49.866960+00:00",
-      "lastSeen": "2026-12-04T00:51:58.937264+00:00",
+      "lastSeen": "2026-12-05T07:21:41.913171+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "jev-1.13-free",
       "object": "model",
-      "created": 1796345518,
+      "created": 1796455301,
       "owned_by": "opencode",
       "name": "Jev 1.13 Free",
       "type": "decision",
@@ -514,14 +514,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:11.756466+00:00",
-      "lastSeen": "2026-12-04T00:51:58.937264+00:00",
+      "lastSeen": "2026-12-05T07:21:41.913171+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "nemotron-3.5-lightning-free",
       "object": "model",
-      "created": 1796345518,
+      "created": 1796455301,
       "owned_by": "opencode",
       "name": "Nemotron 3.5 Lightning Free",
       "canonical_id": "nvidia/nemotron-3.5-lightning",
@@ -595,14 +595,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:11.756466+00:00",
-      "lastSeen": "2026-12-04T00:51:58.937264+00:00",
+      "lastSeen": "2026-12-05T07:21:41.913171+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "hy4-flash-free",
       "object": "model",
-      "created": 1796345518,
+      "created": 1796455301,
       "owned_by": "opencode",
       "name": "Hy4 flash Free",
       "canonical_id": "tencent/hy4-flash",
@@ -680,14 +680,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-17T07:40:43.805517+00:00",
-      "lastSeen": "2026-12-04T00:51:58.937264+00:00",
+      "lastSeen": "2026-12-05T07:21:41.913171+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "seaglass-alpha-free",
       "object": "model",
-      "created": 1796345518,
+      "created": 1796455301,
       "owned_by": "opencode",
       "name": "Seaglass Alpha Free",
       "type": "chat",
@@ -763,7 +763,184 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-26T07:58:03.461695+00:00",
-      "lastSeen": "2026-12-04T00:51:58.937264+00:00",
+      "lastSeen": "2026-12-05T07:21:41.913171+00:00",
+      "removedDate": null,
+      "status": null
+    },
+    {
+      "id": "subq-savant-1.4-free",
+      "object": "model",
+      "created": 1796455301,
+      "owned_by": "opencode",
+      "name": "SubQ Savant 1.4 Free",
+      "canonical_id": "subquadratic/subq-savant-1.4",
+      "type": "chat",
+      "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
+      "family": "subq-savant",
+      "open_weights": false,
+      "release_date": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "status": null,
+      "modalities": {
+        "input": [
+          "text",
+          "image/png",
+          "image/jpeg",
+          "image/webp",
+          "application/pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true,
+          "default": {
+            "type": "effort",
+            "value": "high"
+          },
+          "effort": [
+            "low",
+            "high",
+            "max"
+          ]
+        },
+        "cache": {
+          "implicit": true
+        },
+        "structured_output": true,
+        "temperature": false,
+        "top_p": true,
+        "top_k": false,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "limit": {
+        "context": 4194304,
+        "output": 4194304
+      },
+      "cost": {
+        "text": {
+          "input": {
+            "price": 0,
+            "cache": {
+              "read": 0
+            }
+          },
+          "output": {
+            "price": 0
+          }
+        }
+      },
+      "api": {
+        "responses": {
+          "base_url": "https://opencode.ai/inference/openai/v1",
+          "sdk": {
+            "aisdk": "@ai-sdk/openai",
+            "opencodeai": "@opencode/ai/providers/openai-compatible/responses"
+          },
+          "capabilities": {
+            "tools": {
+              "choice": [
+                "auto",
+                "none"
+              ],
+              "updates": []
+            }
+          }
+        }
+      },
+      "recommended_api": "responses",
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-12-05T07:21:41.913171+00:00",
+      "lastSeen": "2026-12-05T07:21:41.913171+00:00",
+      "removedDate": null
+    },
+    {
+      "id": "tinsel-alpha-free",
+      "object": "model",
+      "created": 1796455301,
+      "owned_by": "opencode",
+      "name": "Tinsel Alpha Free",
+      "type": "chat",
+      "description": "Stealth reasoning model, free for a limited time",
+      "open_weights": false,
+      "release_date": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "application/pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "capabilities": {
+        "tools": {
+          "supported": true
+        },
+        "reasoning": {
+          "supported": true,
+          "effort": [
+            "max"
+          ]
+        },
+        "structured_output": true,
+        "temperature": true,
+        "system_updates": false,
+        "effort_updates": false
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 524288
+      },
+      "cost": {
+        "text": {
+          "input": {
+            "price": 0,
+            "cache": {
+              "read": 0
+            }
+          },
+          "output": {
+            "price": 0
+          }
+        }
+      },
+      "api": {
+        "responses": {
+          "base_url": "https://opencode.ai/inference/openai/v1",
+          "sdk": {
+            "aisdk": "@ai-sdk/openai",
+            "opencodeai": "@opencode/ai/providers/openai/responses"
+          },
+          "capabilities": {
+            "tools": {
+              "updates": []
+            }
+          }
+        }
+      },
+      "recommended_api": "responses",
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-12-05T07:21:41.913171+00:00",
+      "lastSeen": "2026-12-05T07:21:41.913171+00:00",
       "removedDate": null,
       "status": null
     },
