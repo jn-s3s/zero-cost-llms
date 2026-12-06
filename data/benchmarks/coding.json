@@ -1,22 +1,22 @@
 {
   "schemaVersion": 3,
   "status": "success",
-  "updatedAt": "2026-12-05T07:21:45.631081+00:00",
+  "updatedAt": "2026-12-06T07:08:33.741172+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
-  "generationId": "4f69fb32e1b94798bb66f65292bc5360",
+  "generationId": "3c75ad51c5f841639fc5c64e5517c541",
   "policyVersion": "coding-recommendation-v1",
   "tierInterpretation": "Provisional source-relative recommendation, not calibrated coding ability or task-success percentage",
   "summary": {
-    "activeOfferings": 216,
-    "eligibleOfferings": 77,
+    "activeOfferings": 215,
+    "eligibleOfferings": 76,
     "excludedOfferings": 43,
     "uncertainOfferings": 96,
-    "models": 156,
+    "models": 155,
     "modelsWithGenerationEvidence": 8,
     "modelsWithEditingEvidence": 6,
     "ratedModels": 7,
-    "unratedModels": 149,
+    "unratedModels": 148,
     "tierCounts": {
       "S+": 0,
       "S": 0,
@@ -26,51 +26,51 @@
       "B+": 3,
       "B": 0,
       "C": 3,
-      "Unrated": 149
+      "Unrated": 148
     }
   },
   "sourceStates": [
     {
       "sourceId": "livebench",
       "benchmark": "LiveBench",
-      "status": "failed",
-      "updatedAt": "2026-12-04T00:52:04.618022+00:00",
+      "status": "success",
+      "updatedAt": "2026-12-06T07:08:35.999543+00:00",
       "lastFailedAt": "2026-12-05T07:21:45.737374+00:00",
       "hasSnapshot": true,
       "revision": "19e766a5de4de07d672ed5bf9f0a69ceed1d39bf",
       "origin": "cache",
-      "refreshStatus": "failed",
+      "refreshStatus": "success",
       "refreshPersisted": true
     },
     {
       "sourceId": "evalplus",
       "benchmark": "EvalPlus",
-      "status": "failed",
-      "updatedAt": "2026-12-04T00:52:03.357718+00:00",
+      "status": "success",
+      "updatedAt": "2026-12-06T07:08:34.422835+00:00",
       "lastFailedAt": "2026-12-05T07:21:45.747567+00:00",
       "hasSnapshot": true,
       "revision": "87418456d3a8c2bc6265f24ff91d2dd0e7993f4b",
       "origin": "cache",
-      "refreshStatus": "failed",
+      "refreshStatus": "success",
       "refreshPersisted": true
     },
     {
       "sourceId": "aider_polyglot",
       "benchmark": "Aider",
-      "status": "failed",
-      "updatedAt": "2026-12-04T00:52:03.044599+00:00",
+      "status": "success",
+      "updatedAt": "2026-12-06T07:08:34.173555+00:00",
       "lastFailedAt": "2026-12-05T07:21:45.743786+00:00",
       "hasSnapshot": true,
       "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
       "origin": "cache",
-      "refreshStatus": "failed",
+      "refreshStatus": "success",
       "refreshPersisted": true
     },
     {
       "sourceId": "bigcodebench",
       "benchmark": "BigCodeBench",
       "status": "success",
-      "updatedAt": "2026-12-05T07:21:46.833298+00:00",
+      "updatedAt": "2026-12-06T07:08:34.720842+00:00",
       "lastFailedAt": "2026-11-09T02:26:13.948387+00:00",
       "hasSnapshot": true,
       "revision": "08ceb6b15ecd9c0f7c82932e4e248208ffeeb9b4",
@@ -81,13 +81,13 @@
     {
       "sourceId": "aider_python",
       "benchmark": "Aider",
-      "status": "failed",
-      "updatedAt": "2026-12-04T00:52:03.252337+00:00",
+      "status": "success",
+      "updatedAt": "2026-12-06T07:08:34.452560+00:00",
       "lastFailedAt": "2026-12-05T07:21:45.821905+00:00",
       "hasSnapshot": true,
       "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
       "origin": "cache",
-      "refreshStatus": "failed",
+      "refreshStatus": "success",
       "refreshPersisted": true
     }
   ],
@@ -281,7 +281,7 @@
       "tier": "A-",
       "index": 56.4,
       "basis": "both_workloads",
-      "confidence": "limited",
+      "confidence": "moderate",
       "provisional": true
     },
     {
@@ -695,7 +695,7 @@
       "tier": "C",
       "index": 22.5,
       "basis": "both_workloads",
-      "confidence": "limited",
+      "confidence": "moderate",
       "provisional": true
     },
     {
@@ -2542,14 +2542,14 @@
       "provisional": false
     },
     {
-      "modelId": "offering:llm7:codestral-latest",
-      "name": "codestral-latest",
+      "modelId": "offering:llm7:gemma4:31b",
+      "name": "gemma4:31b",
       "eligibility": "uncertain",
       "identityStatus": "unresolved",
       "providers": [
         {
           "providerId": "llm7",
-          "modelId": "codestral-latest"
+          "modelId": "gemma4:31b"
         }
       ],
       "generationDebugging": [],
@@ -3587,25 +3587,6 @@
       "provisional": false
     },
     {
-      "modelId": "offering:pollinations:community/scriptsnsenses-sys/gpt-6-luna:free",
-      "name": "community/scriptsnsenses-sys/gpt-6-luna:free",
-      "eligibility": "eligible",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "pollinations",
-          "modelId": "community/scriptsnsenses-sys/gpt-6-luna:free"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
       "modelId": "offering:qoder:qfmodel",
       "name": "Qwen3.8-Flash",
       "eligibility": "uncertain",
@@ -3684,6 +3665,6 @@
   ],
   "auditRef": {
     "path": "coding-audit.json",
-    "generationId": "4f69fb32e1b94798bb66f65292bc5360"
+    "generationId": "3c75ad51c5f841639fc5c64e5517c541"
   }
 }
