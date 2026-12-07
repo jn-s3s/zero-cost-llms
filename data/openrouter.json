@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 13,
-  "updatedAt": "2026-12-06T07:08:24.630071+00:00",
+  "count": 12,
+  "updatedAt": "2026-12-07T07:44:30.203345+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
@@ -77,7 +77,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-05T07:21:38.010548+00:00",
-      "lastSeen": "2026-12-06T07:08:24.630071+00:00",
+      "lastSeen": "2026-12-07T07:44:30.203345+00:00",
       "removedDate": null,
       "status": null
     },
@@ -150,7 +150,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-04T00:51:54.261553+00:00",
-      "lastSeen": "2026-12-06T07:08:24.630071+00:00",
+      "lastSeen": "2026-12-07T07:44:30.203345+00:00",
       "removedDate": null,
       "status": null
     },
@@ -219,7 +219,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-04T00:51:54.261553+00:00",
-      "lastSeen": "2026-12-06T07:08:24.630071+00:00",
+      "lastSeen": "2026-12-07T07:44:30.203345+00:00",
       "removedDate": null,
       "status": null
     },
@@ -276,83 +276,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-01T15:44:44.178258+00:00",
-      "lastSeen": "2026-12-06T07:08:24.630071+00:00",
-      "removedDate": null,
-      "status": null
-    },
-    {
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "canonical_slug": "baidu/ernie-5.5-flash-preview-20261110",
-      "hugging_face_id": "baidu/ERNIE-5.5-Flash-Preview",
-      "is_open_weight": true,
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-      "created": 1794333533,
-      "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
-      "context_length": 1024000,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0"
-      },
-      "top_provider": {
-        "context_length": 1024000,
-        "max_completion_tokens": 921600,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "default_parameters": {},
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/baidu/ernie-5.5-flash-preview-20261110/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true,
-        "supported_efforts": [
-          "high",
-          "medium",
-          "low",
-          "none"
-        ],
-        "default_effort": "high"
-      },
-      "benchmarks": null,
-      "curated_benchmarks": null,
-      "swe_bench_score": null,
-      "swe_bench_tier": null,
-      "presence": "active",
-      "firstSeen": "2026-11-12T06:56:20.614072+00:00",
-      "lastSeen": "2026-12-06T07:08:24.630071+00:00",
+      "lastSeen": "2026-12-07T07:44:30.203345+00:00",
       "removedDate": null,
       "status": null
     },
@@ -450,7 +374,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-07T05:42:39.442982+00:00",
-      "lastSeen": "2026-12-06T07:08:24.630071+00:00",
+      "lastSeen": "2026-12-07T07:44:30.203345+00:00",
       "removedDate": null,
       "status": null
     },
@@ -539,7 +463,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-13T06:19:46.905996+00:00",
-      "lastSeen": "2026-12-06T07:08:24.630071+00:00",
+      "lastSeen": "2026-12-07T07:44:30.203345+00:00",
       "removedDate": null,
       "status": null
     },
@@ -605,36 +529,36 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 907,
-            "win_rate": 21.1,
+            "elo": 910,
+            "win_rate": 21.3,
             "rank": 35
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1094,
-            "win_rate": 36.6,
-            "rank": 44
+            "elo": 1085,
+            "win_rate": 35.3,
+            "rank": 46
           },
           {
             "arena": "models",
             "category": "3d",
             "elo": 1068,
             "win_rate": 25.9,
-            "rank": 100
+            "rank": 101
           },
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1187,
+            "elo": 1186,
             "win_rate": 31.3,
-            "rank": 95
+            "rank": 96
           },
           {
             "arena": "models",
             "category": "dataviz",
-            "elo": 1103,
-            "win_rate": 28.7,
+            "elo": 1100,
+            "win_rate": 28.3,
             "rank": 109
           },
           {
@@ -647,7 +571,7 @@
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1115,
+            "elo": 1116,
             "win_rate": 25.9,
             "rank": 79
           },
@@ -663,7 +587,7 @@
             "category": "website",
             "elo": 1203,
             "win_rate": 34.2,
-            "rank": 95
+            "rank": 96
           }
         ],
         "artificial_analysis": {
@@ -690,7 +614,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-16T04:15:42.260496+00:00",
-      "lastSeen": "2026-12-06T07:08:24.630071+00:00",
+      "lastSeen": "2026-12-07T07:44:30.203345+00:00",
       "removedDate": null,
       "status": null
     },
@@ -773,7 +697,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-06T07:08:24.630071+00:00",
+      "lastSeen": "2026-12-07T07:44:30.203345+00:00",
       "removedDate": null,
       "status": null
     },
@@ -843,16 +767,16 @@
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1091,
-            "win_rate": 34,
-            "rank": 45
+            "elo": 1107,
+            "win_rate": 35.9,
+            "rank": 44
           },
           {
             "arena": "models",
             "category": "3d",
             "elo": 1081,
             "win_rate": 36.8,
-            "rank": 97
+            "rank": 98
           },
           {
             "arena": "models",
@@ -866,7 +790,7 @@
             "category": "codecategories",
             "elo": 1182,
             "win_rate": 34.9,
-            "rank": 100
+            "rank": 101
           },
           {
             "arena": "models",
@@ -879,13 +803,13 @@
             "arena": "models",
             "category": "gamedev",
             "elo": 1098,
-            "win_rate": 34.4,
+            "win_rate": 34.3,
             "rank": 95
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1112,
+            "elo": 1113,
             "win_rate": 32,
             "rank": 81
           },
@@ -894,14 +818,14 @@
             "category": "uicomponent",
             "elo": 1117,
             "win_rate": 35.3,
-            "rank": 98
+            "rank": 99
           },
           {
             "arena": "models",
             "category": "website",
             "elo": 1178,
             "win_rate": 34.3,
-            "rank": 103
+            "rank": 104
           }
         ],
         "artificial_analysis": {
@@ -936,7 +860,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-06T07:08:24.630071+00:00",
+      "lastSeen": "2026-12-07T07:44:30.203345+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1031,7 +955,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-06T07:08:24.630071+00:00",
+      "lastSeen": "2026-12-07T07:44:30.203345+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1122,7 +1046,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-06T07:08:24.630071+00:00",
+      "lastSeen": "2026-12-07T07:44:30.203345+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1216,8 +1140,84 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-06T07:08:24.630071+00:00",
+      "lastSeen": "2026-12-07T07:44:30.203345+00:00",
       "removedDate": null,
+      "status": null
+    },
+    {
+      "id": "baidu/ernie-5.5-flash-preview:free",
+      "canonical_slug": "baidu/ernie-5.5-flash-preview-20261110",
+      "hugging_face_id": "baidu/ERNIE-5.5-Flash-Preview",
+      "is_open_weight": true,
+      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+      "created": 1794333533,
+      "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
+      "context_length": 1024000,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1024000,
+        "max_completion_tokens": 921600,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/baidu/ernie-5.5-flash-preview-20261110/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "supported_efforts": [
+          "high",
+          "medium",
+          "low",
+          "none"
+        ],
+        "default_effort": "high"
+      },
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "removed",
+      "firstSeen": "2026-11-12T06:56:20.614072+00:00",
+      "lastSeen": "2026-12-06T07:08:24.630071+00:00",
+      "removedDate": "2026-12-07T07:44:30.203345+00:00",
       "status": null
     },
     {

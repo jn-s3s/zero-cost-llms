@@ -1,14 +1,14 @@
 {
   "status": "success",
   "count": 3,
-  "updatedAt": "2026-12-06T07:08:31.325136+00:00",
+  "updatedAt": "2026-12-07T07:44:35.089122+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
     {
       "id": "gemma4:31b",
       "object": "model",
-      "created": 1796537013,
+      "created": 1796625042,
       "owned_by": "",
       "model_type": "chat",
       "schema_endpoints": [
@@ -65,14 +65,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-07T05:38:49.856182+00:00",
-      "lastSeen": "2026-12-06T07:08:31.325136+00:00",
+      "lastSeen": "2026-12-07T07:44:35.089122+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "gpt-oss:20b",
       "object": "model",
-      "created": 1796537013,
+      "created": 1796625042,
       "owned_by": "",
       "model_type": "chat",
       "schema_endpoints": [
@@ -115,11 +115,11 @@
         "requires_reference_image": false,
         "atlascloud_routes": []
       },
-      "availability_last_hour_percent": 100.0,
+      "availability_last_hour_percent": 97.14,
       "availability": {
         "old": 100.0,
         "mid": 100.0,
-        "recent": 100.0
+        "recent": 80.0
       },
       "benchmarks": null,
       "curated_benchmarks": null,
@@ -127,14 +127,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:12.754811+00:00",
-      "lastSeen": "2026-12-06T07:08:31.325136+00:00",
+      "lastSeen": "2026-12-07T07:44:35.089122+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "mistral-Nemo-Instruct-2407",
       "object": "model",
-      "created": 1796536840,
+      "created": 1796625427,
       "owned_by": "",
       "model_type": "chat",
       "schema_endpoints": [
@@ -189,7 +189,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:12.754811+00:00",
-      "lastSeen": "2026-12-06T07:08:31.325136+00:00",
+      "lastSeen": "2026-12-07T07:44:35.089122+00:00",
       "removedDate": null,
       "status": null
     },

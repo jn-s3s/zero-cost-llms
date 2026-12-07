@@ -1,7 +1,7 @@
 {
   "status": "success",
   "count": 4,
-  "updatedAt": "2026-12-06T07:08:24.970656+00:00",
+  "updatedAt": "2026-12-07T07:44:30.501222+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
@@ -66,7 +66,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.534784+00:00",
-      "lastSeen": "2026-12-06T07:08:24.970656+00:00",
+      "lastSeen": "2026-12-07T07:44:30.501222+00:00",
       "removedDate": null,
       "status": null
     },
@@ -131,7 +131,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.534784+00:00",
-      "lastSeen": "2026-12-06T07:08:24.970656+00:00",
+      "lastSeen": "2026-12-07T07:44:30.501222+00:00",
       "removedDate": null,
       "status": null
     },
@@ -196,7 +196,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.534784+00:00",
-      "lastSeen": "2026-12-06T07:08:24.970656+00:00",
+      "lastSeen": "2026-12-07T07:44:30.501222+00:00",
       "removedDate": null,
       "status": null
     },
@@ -257,7 +257,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.534784+00:00",
-      "lastSeen": "2026-12-06T07:08:24.970656+00:00",
+      "lastSeen": "2026-12-07T07:44:30.501222+00:00",
       "removedDate": null,
       "status": null
     },

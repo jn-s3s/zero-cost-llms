@@ -1,7 +1,7 @@
 {
   "status": "success",
   "count": 3,
-  "updatedAt": "2026-12-06T07:08:29.221858+00:00",
+  "updatedAt": "2026-12-07T07:44:33.633011+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
@@ -54,8 +54,8 @@
       "context_length": 32768,
       "per_user_rpm": 50,
       "health": {
-        "status": "healthy",
-        "success_rate": 100,
+        "status": "degraded",
+        "success_rate": 84,
         "requests": 50
       },
       "benchmarks": null,
@@ -64,7 +64,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-04T00:51:58.539161+00:00",
-      "lastSeen": "2026-12-06T07:08:29.221858+00:00",
+      "lastSeen": "2026-12-07T07:44:33.633011+00:00",
       "removedDate": null,
       "status": null
     },
@@ -120,8 +120,8 @@
       "context_length": 262000,
       "per_user_rpm": null,
       "health": {
-        "status": "healthy",
-        "success_rate": 96,
+        "status": "degraded",
+        "success_rate": 92,
         "requests": 50
       },
       "benchmarks": null,
@@ -130,7 +130,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-08T05:46:07.554146+00:00",
-      "lastSeen": "2026-12-06T07:08:29.221858+00:00",
+      "lastSeen": "2026-12-07T07:44:33.633011+00:00",
       "removedDate": null,
       "status": null
     },
@@ -185,8 +185,8 @@
       "context_length": 1000000,
       "per_user_rpm": null,
       "health": {
-        "status": "degraded",
-        "success_rate": 86,
+        "status": "healthy",
+        "success_rate": 100,
         "requests": 50
       },
       "benchmarks": null,
@@ -195,7 +195,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-21T04:25:43.047041+00:00",
-      "lastSeen": "2026-12-06T07:08:29.221858+00:00",
+      "lastSeen": "2026-12-07T07:44:33.633011+00:00",
       "removedDate": null,
       "status": null
     },
