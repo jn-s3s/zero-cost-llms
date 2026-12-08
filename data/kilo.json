@@ -1,7 +1,7 @@
 {
   "status": "success",
   "count": 13,
-  "updatedAt": "2026-12-07T07:44:33.299192+00:00",
+  "updatedAt": "2026-12-08T10:44:04.882657+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
@@ -60,84 +60,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:11.544687+00:00",
-      "lastSeen": "2026-12-07T07:44:33.299192+00:00",
-      "removedDate": null,
-      "status": null
-    },
-    {
-      "id": "stealth/tinsel-alpha",
-      "name": "Tinsel Alpha",
-      "created": 1796352012,
-      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
-      "architecture": {
-        "modality": "text+image+file+audio+video->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "video",
-          "file",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other"
-      },
-      "top_provider": {
-        "is_moderated": false,
-        "context_length": 1048576,
-        "max_completion_tokens": 943718
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "discount": 0
-      },
-      "context_length": 1048576,
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "expiration_date": null,
-      "inference_provider_ids": [
-        "stealth"
-      ],
-      "isFree": true,
-      "mayTrainOnYourPrompts": true,
-      "opencode": {
-        "variants": {
-          "max": {
-            "reasoning": {
-              "enabled": true,
-              "effort": "max"
-            }
-          }
-        },
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "max"
-            ]
-          }
-        ]
-      },
-      "benchmarks": null,
-      "curated_benchmarks": null,
-      "swe_bench_score": null,
-      "swe_bench_tier": null,
-      "presence": "active",
-      "firstSeen": "2026-12-05T07:21:41.594924+00:00",
-      "lastSeen": "2026-12-07T07:44:33.299192+00:00",
+      "lastSeen": "2026-12-08T10:44:04.882657+00:00",
       "removedDate": null,
       "status": null
     },
@@ -204,7 +127,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-04T00:51:58.193459+00:00",
-      "lastSeen": "2026-12-07T07:44:33.299192+00:00",
+      "lastSeen": "2026-12-08T10:44:04.882657+00:00",
       "removedDate": null,
       "status": null
     },
@@ -252,7 +175,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-01T15:44:47.700812+00:00",
-      "lastSeen": "2026-12-07T07:44:33.299192+00:00",
+      "lastSeen": "2026-12-08T10:44:04.882657+00:00",
       "removedDate": null,
       "status": null
     },
@@ -327,7 +250,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-07T05:42:44.218449+00:00",
-      "lastSeen": "2026-12-07T07:44:33.299192+00:00",
+      "lastSeen": "2026-12-08T10:44:04.882657+00:00",
       "removedDate": null,
       "status": null
     },
@@ -362,6 +285,7 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
         "logprobs",
         "max_tokens",
         "min_p",
@@ -452,7 +376,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-13T06:19:51.348283+00:00",
-      "lastSeen": "2026-12-07T07:44:33.299192+00:00",
+      "lastSeen": "2026-12-08T10:44:04.882657+00:00",
       "removedDate": null,
       "status": null
     },
@@ -530,7 +454,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-16T04:15:49.424757+00:00",
-      "lastSeen": "2026-12-07T07:44:33.299192+00:00",
+      "lastSeen": "2026-12-08T10:44:04.882657+00:00",
       "removedDate": null,
       "status": null
     },
@@ -604,7 +528,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:11.544687+00:00",
-      "lastSeen": "2026-12-07T07:44:33.299192+00:00",
+      "lastSeen": "2026-12-08T10:44:04.882657+00:00",
       "removedDate": null,
       "status": null
     },
@@ -690,7 +614,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:11.544687+00:00",
-      "lastSeen": "2026-12-07T07:44:33.299192+00:00",
+      "lastSeen": "2026-12-08T10:44:04.882657+00:00",
       "removedDate": null,
       "status": null
     },
@@ -767,7 +691,84 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:11.544687+00:00",
-      "lastSeen": "2026-12-07T07:44:33.299192+00:00",
+      "lastSeen": "2026-12-08T10:44:04.882657+00:00",
+      "removedDate": null,
+      "status": null
+    },
+    {
+      "id": "google/gemma-4-31b-it:free",
+      "name": "Google: Gemma 4 31B (free)",
+      "created": 1775148486,
+      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
+      "architecture": {
+        "modality": "text+image+video->text",
+        "input_modalities": [
+          "image",
+          "text",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Gemma"
+      },
+      "top_provider": {
+        "is_moderated": false,
+        "context_length": 262144,
+        "max_completion_tokens": 32768
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "discount": 0
+      },
+      "context_length": 262144,
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "expiration_date": null,
+      "inference_provider_ids": [
+        "google-ai-studio"
+      ],
+      "isFree": true,
+      "mayTrainOnYourPrompts": true,
+      "opencode": {
+        "variants": {
+          "instant": {
+            "reasoning": {
+              "enabled": false,
+              "effort": "none"
+            }
+          },
+          "thinking": {
+            "reasoning": {
+              "enabled": true,
+              "effort": "high"
+            }
+          }
+        },
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ]
+      },
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-11-03T06:24:59.575791+00:00",
+      "lastSeen": "2026-12-08T10:44:04.882657+00:00",
       "removedDate": null,
       "status": null
     },
@@ -801,6 +802,7 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
         "logprobs",
         "max_completion_tokens",
         "max_tokens",
@@ -833,7 +835,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:11.544687+00:00",
-      "lastSeen": "2026-12-07T07:44:33.299192+00:00",
+      "lastSeen": "2026-12-08T10:44:04.882657+00:00",
       "removedDate": null,
       "status": null
     },
@@ -929,7 +931,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-04T00:51:58.193459+00:00",
-      "lastSeen": "2026-12-07T07:44:33.299192+00:00",
+      "lastSeen": "2026-12-08T10:44:04.882657+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1016,8 +1018,85 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-09T05:51:30.555631+00:00",
-      "lastSeen": "2026-12-07T07:44:33.299192+00:00",
+      "lastSeen": "2026-12-08T10:44:04.882657+00:00",
       "removedDate": null,
+      "status": null
+    },
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "created": 1796352012,
+      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+      "architecture": {
+        "modality": "text+image+file+audio+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video",
+          "file",
+          "audio"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other"
+      },
+      "top_provider": {
+        "is_moderated": false,
+        "context_length": 1048576,
+        "max_completion_tokens": 943718
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "discount": 0
+      },
+      "context_length": 1048576,
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "expiration_date": null,
+      "inference_provider_ids": [
+        "stealth"
+      ],
+      "isFree": true,
+      "mayTrainOnYourPrompts": true,
+      "opencode": {
+        "variants": {
+          "max": {
+            "reasoning": {
+              "enabled": true,
+              "effort": "max"
+            }
+          }
+        },
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "max"
+            ]
+          }
+        ]
+      },
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "removed",
+      "firstSeen": "2026-12-05T07:21:41.594924+00:00",
+      "lastSeen": "2026-12-07T07:44:33.299192+00:00",
+      "removedDate": "2026-12-08T10:44:04.882657+00:00",
       "status": null
     },
     {
@@ -1954,83 +2033,6 @@
       "swe_bench_tier": null,
       "presence": "removed",
       "firstSeen": "2026-10-01T12:22:11.544687+00:00",
-      "lastSeen": "2026-11-03T06:24:59.575791+00:00",
-      "removedDate": "2026-11-04T05:57:33.805982+00:00",
-      "status": null
-    },
-    {
-      "id": "google/gemma-4-31b-it:free",
-      "name": "Google: Gemma 4 31B (free)",
-      "created": 1775148486,
-      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-      "architecture": {
-        "modality": "text+image+video->text",
-        "input_modalities": [
-          "image",
-          "text",
-          "video"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Gemma"
-      },
-      "top_provider": {
-        "is_moderated": false,
-        "context_length": 262144,
-        "max_completion_tokens": 32768
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "discount": 0
-      },
-      "context_length": 262144,
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "seed",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "expiration_date": null,
-      "inference_provider_ids": [
-        "google-ai-studio"
-      ],
-      "isFree": true,
-      "mayTrainOnYourPrompts": true,
-      "opencode": {
-        "variants": {
-          "instant": {
-            "reasoning": {
-              "enabled": false,
-              "effort": "none"
-            }
-          },
-          "thinking": {
-            "reasoning": {
-              "enabled": true,
-              "effort": "high"
-            }
-          }
-        },
-        "reasoning_options": [
-          {
-            "type": "toggle"
-          }
-        ]
-      },
-      "benchmarks": null,
-      "curated_benchmarks": null,
-      "swe_bench_score": null,
-      "swe_bench_tier": null,
-      "presence": "removed",
-      "firstSeen": "2026-11-03T06:24:59.575791+00:00",
       "lastSeen": "2026-11-03T06:24:59.575791+00:00",
       "removedDate": "2026-11-04T05:57:33.805982+00:00",
       "status": null

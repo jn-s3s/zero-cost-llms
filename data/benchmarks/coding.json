@@ -1,22 +1,22 @@
 {
   "schemaVersion": 3,
   "status": "success",
-  "updatedAt": "2026-12-07T07:44:37.340078+00:00",
+  "updatedAt": "2026-12-08T10:44:08.411598+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
-  "generationId": "86baf7ea0c934315b26d4f93f255a163",
+  "generationId": "7fdd2cddafe241149acbfc95256fb9e8",
   "policyVersion": "coding-recommendation-v1",
   "tierInterpretation": "Provisional source-relative recommendation, not calibrated coding ability or task-success percentage",
   "summary": {
-    "activeOfferings": 212,
-    "eligibleOfferings": 74,
+    "activeOfferings": 200,
+    "eligibleOfferings": 73,
     "excludedOfferings": 43,
-    "uncertainOfferings": 95,
-    "models": 152,
+    "uncertainOfferings": 84,
+    "models": 143,
     "modelsWithGenerationEvidence": 8,
     "modelsWithEditingEvidence": 6,
     "ratedModels": 7,
-    "unratedModels": 145,
+    "unratedModels": 136,
     "tierCounts": {
       "S+": 0,
       "S": 0,
@@ -26,7 +26,7 @@
       "B+": 3,
       "B": 0,
       "C": 3,
-      "Unrated": 145
+      "Unrated": 136
     }
   },
   "sourceStates": [
@@ -34,7 +34,7 @@
       "sourceId": "livebench",
       "benchmark": "LiveBench",
       "status": "success",
-      "updatedAt": "2026-12-07T07:44:39.104553+00:00",
+      "updatedAt": "2026-12-08T10:44:09.619045+00:00",
       "lastFailedAt": "2026-12-05T07:21:45.737374+00:00",
       "hasSnapshot": true,
       "revision": "19e766a5de4de07d672ed5bf9f0a69ceed1d39bf",
@@ -46,7 +46,7 @@
       "sourceId": "evalplus",
       "benchmark": "EvalPlus",
       "status": "success",
-      "updatedAt": "2026-12-07T07:44:37.963186+00:00",
+      "updatedAt": "2026-12-08T10:44:08.972395+00:00",
       "lastFailedAt": "2026-12-05T07:21:45.747567+00:00",
       "hasSnapshot": true,
       "revision": "87418456d3a8c2bc6265f24ff91d2dd0e7993f4b",
@@ -58,7 +58,7 @@
       "sourceId": "aider_polyglot",
       "benchmark": "Aider",
       "status": "success",
-      "updatedAt": "2026-12-07T07:44:37.685614+00:00",
+      "updatedAt": "2026-12-08T10:44:08.849238+00:00",
       "lastFailedAt": "2026-12-05T07:21:45.743786+00:00",
       "hasSnapshot": true,
       "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
@@ -70,7 +70,7 @@
       "sourceId": "bigcodebench",
       "benchmark": "BigCodeBench",
       "status": "success",
-      "updatedAt": "2026-12-07T07:44:38.304053+00:00",
+      "updatedAt": "2026-12-08T10:44:09.089331+00:00",
       "lastFailedAt": "2026-11-09T02:26:13.948387+00:00",
       "hasSnapshot": true,
       "revision": "08ceb6b15ecd9c0f7c82932e4e248208ffeeb9b4",
@@ -82,7 +82,7 @@
       "sourceId": "aider_python",
       "benchmark": "Aider",
       "status": "success",
-      "updatedAt": "2026-12-07T07:44:37.875591+00:00",
+      "updatedAt": "2026-12-08T10:44:08.960070+00:00",
       "lastFailedAt": "2026-12-05T07:21:45.821905+00:00",
       "hasSnapshot": true,
       "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
@@ -438,10 +438,6 @@
       "identityStatus": "established",
       "providers": [
         {
-          "providerId": "cline",
-          "modelId": "nvidia/nemotron-3-ultra-550b-a55b:free"
-        },
-        {
           "providerId": "kilo",
           "modelId": "nvidia/nemotron-3-ultra-550b-a55b:free"
         },
@@ -512,7 +508,7 @@
       "identityStatus": "established",
       "providers": [
         {
-          "providerId": "cline",
+          "providerId": "kilo",
           "modelId": "google/gemma-4-31b-it:free"
         },
         {
@@ -1294,10 +1290,6 @@
       "identityStatus": "established",
       "providers": [
         {
-          "providerId": "cline",
-          "modelId": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
-        },
-        {
           "providerId": "kilo",
           "modelId": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
         },
@@ -1533,10 +1525,6 @@
       "identityStatus": "established",
       "providers": [
         {
-          "providerId": "cline",
-          "modelId": "google/gemma-4-26b-a4b-it:free"
-        },
-        {
           "providerId": "cloudflare",
           "modelId": "328adb49-4a7d-43e3-a2d5-802ae8100fe7"
         },
@@ -1687,101 +1675,6 @@
       "provisional": false
     },
     {
-      "modelId": "offering:cline:liquid/lfm-3-1.7b:free",
-      "name": "liquid/lfm-3-1.7b:free",
-      "eligibility": "uncertain",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "cline",
-          "modelId": "liquid/lfm-3-1.7b:free"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
-      "modelId": "offering:cline:nvidia/nemotron-3.5-lightning:free",
-      "name": "nvidia/nemotron-3.5-lightning:free",
-      "eligibility": "uncertain",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "cline",
-          "modelId": "nvidia/nemotron-3.5-lightning:free"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
-      "modelId": "offering:cline:nvidia/nemotron-3.5-super-vl:free",
-      "name": "nvidia/nemotron-3.5-super-vl:free",
-      "eligibility": "uncertain",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "cline",
-          "modelId": "nvidia/nemotron-3.5-super-vl:free"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
-      "modelId": "offering:cline:particle-ai/particle-1:free",
-      "name": "particle-ai/particle-1:free",
-      "eligibility": "uncertain",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "cline",
-          "modelId": "particle-ai/particle-1:free"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
-      "modelId": "offering:cline:recursive/flint-v1.1:free",
-      "name": "recursive/flint-v1.1:free",
-      "eligibility": "uncertain",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "cline",
-          "modelId": "recursive/flint-v1.1:free"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
       "modelId": "offering:cline:scaledown/toolcall:free",
       "name": "scaledown/toolcall:free",
       "eligibility": "uncertain",
@@ -1790,44 +1683,6 @@
         {
           "providerId": "cline",
           "modelId": "scaledown/toolcall:free"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
-      "modelId": "offering:cline:stealth/tinsel-alpha",
-      "name": "stealth/tinsel-alpha",
-      "eligibility": "uncertain",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "cline",
-          "modelId": "stealth/tinsel-alpha"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
-      "modelId": "offering:cline:~recursive/flint-latest:free",
-      "name": "~recursive/flint-latest:free",
-      "eligibility": "uncertain",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "cline",
-          "modelId": "~recursive/flint-latest:free"
         }
       ],
       "generationDebugging": [],
@@ -2474,25 +2329,6 @@
         {
           "providerId": "kilo",
           "modelId": "stealth/glyph-cluster"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
-      "modelId": "offering:kilo:stealth/tinsel-alpha",
-      "name": "Tinsel Alpha",
-      "eligibility": "eligible",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "kilo",
-          "modelId": "stealth/tinsel-alpha"
         }
       ],
       "generationDebugging": [],
@@ -3473,25 +3309,6 @@
       "provisional": false
     },
     {
-      "modelId": "offering:pollinations:community/YoannDev90/nvidia-mistral-large-4-1t-a52b:free",
-      "name": "community/YoannDev90/nvidia-mistral-large-4-1t-a52b:free",
-      "eligibility": "eligible",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "pollinations",
-          "modelId": "community/YoannDev90/nvidia-mistral-large-4-1t-a52b:free"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
       "modelId": "offering:pollinations:community/YoannDev90/vercel-nemotron-3.5-lightning:free",
       "name": "community/YoannDev90/vercel-nemotron-3.5-lightning:free",
       "eligibility": "eligible",
@@ -3608,6 +3425,6 @@
   ],
   "auditRef": {
     "path": "coding-audit.json",
-    "generationId": "86baf7ea0c934315b26d4f93f255a163"
+    "generationId": "7fdd2cddafe241149acbfc95256fb9e8"
   }
 }

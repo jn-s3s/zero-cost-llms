@@ -3,13 +3,13 @@
     "sourceId": "evalplus",
     "benchmark": "EvalPlus",
     "status": "success",
-    "updatedAt": "2026-12-07T07:44:37.963186+00:00",
+    "updatedAt": "2026-12-08T10:44:08.972395+00:00",
     "lastFailedAt": "2026-12-05T07:21:45.747567+00:00",
     "lastFailedMessage": "HTTPError: HTTP Error 403: rate limit exceeded",
     "snapshot": {
         "revision": "87418456d3a8c2bc6265f24ff91d2dd0e7993f4b",
         "sourceUrl": "https://raw.githubusercontent.com/evalplus/evalplus.github.io/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json",
-        "capturedAt": "2026-12-07T07:44:37.963151+00:00",
+        "capturedAt": "2026-12-08T10:44:08.972341+00:00",
         "contentHash": "e6837dc3b94f32cb1da0ced012e52edc4a722007b684df5b63da029bbd3b46d2",
         "contentHashDefinition": "SHA-256 of raw artifact bodies concatenated in artifacts order",
         "artifacts": [
