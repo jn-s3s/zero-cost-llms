@@ -1,10 +1,69 @@
 {
   "status": "success",
-  "count": 2,
-  "updatedAt": "2026-12-08T10:44:05.008006+00:00",
+  "count": 3,
+  "updatedAt": "2026-12-09T10:58:33.141454+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
+    {
+      "id": "community/scriptsnsenses-sys/converse-1.4:free",
+      "object": "model",
+      "created": 1796739354,
+      "owned_by": "dgAI",
+      "aliases": [
+        "scriptsnsenses-sys/converse-1.4:free"
+      ],
+      "category": "text",
+      "community": true,
+      "tags": [
+        {
+          "name": "text"
+        },
+        {
+          "name": "community"
+        }
+      ],
+      "title": "Converse 1.4 (FREE)",
+      "description": "Converse 1.4 is the successor of Converse 1.3 by dgAI. Model aims to achieve natural conversations with users without exceeding budgets of the providers.\n\nZDR (Zero Data Retention) policy is applied from our side. No training on your data.",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "required_safety": [],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/text",
+        "/text/{prompt}",
+        "/v1/responses",
+        "/v1/messages"
+      ],
+      "paid_only": false,
+      "pricing": {
+        "currency": "pollen"
+      },
+      "top_provider": {
+        "max_completion_tokens": null
+      },
+      "capabilities": [],
+      "alpha": true,
+      "per_user_rpm": 60,
+      "health": {
+        "status": "degraded",
+        "success_rate": 94,
+        "requests": 50
+      },
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-12-09T10:58:33.141454+00:00",
+      "lastSeen": "2026-12-09T10:58:33.141454+00:00",
+      "removedDate": null,
+      "status": null
+    },
     {
       "id": "community/scriptsnsenses-sys/converse-1.3:free",
       "object": "model",
@@ -54,8 +113,8 @@
       "context_length": 32768,
       "per_user_rpm": 50,
       "health": {
-        "status": "healthy",
-        "success_rate": 100,
+        "status": "degraded",
+        "success_rate": 94,
         "requests": 50
       },
       "benchmarks": null,
@@ -64,7 +123,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-04T00:51:58.539161+00:00",
-      "lastSeen": "2026-12-08T10:44:05.008006+00:00",
+      "lastSeen": "2026-12-09T10:58:33.141454+00:00",
       "removedDate": null,
       "status": null
     },
@@ -129,7 +188,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-21T04:25:43.047041+00:00",
-      "lastSeen": "2026-12-08T10:44:05.008006+00:00",
+      "lastSeen": "2026-12-09T10:58:33.141454+00:00",
       "removedDate": null,
       "status": null
     },

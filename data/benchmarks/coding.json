@@ -1,22 +1,22 @@
 {
   "schemaVersion": 3,
   "status": "success",
-  "updatedAt": "2026-12-08T10:44:08.411598+00:00",
+  "updatedAt": "2026-12-09T10:58:37.135026+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
-  "generationId": "7fdd2cddafe241149acbfc95256fb9e8",
+  "generationId": "529a2fc4e88543ecb2eb6bb224728897",
   "policyVersion": "coding-recommendation-v1",
   "tierInterpretation": "Provisional source-relative recommendation, not calibrated coding ability or task-success percentage",
   "summary": {
-    "activeOfferings": 200,
-    "eligibleOfferings": 73,
+    "activeOfferings": 203,
+    "eligibleOfferings": 75,
     "excludedOfferings": 43,
-    "uncertainOfferings": 84,
-    "models": 143,
+    "uncertainOfferings": 85,
+    "models": 146,
     "modelsWithGenerationEvidence": 8,
     "modelsWithEditingEvidence": 6,
     "ratedModels": 7,
-    "unratedModels": 136,
+    "unratedModels": 139,
     "tierCounts": {
       "S+": 0,
       "S": 0,
@@ -26,51 +26,51 @@
       "B+": 3,
       "B": 0,
       "C": 3,
-      "Unrated": 136
+      "Unrated": 139
     }
   },
   "sourceStates": [
     {
       "sourceId": "livebench",
       "benchmark": "LiveBench",
-      "status": "success",
+      "status": "failed",
       "updatedAt": "2026-12-08T10:44:09.619045+00:00",
-      "lastFailedAt": "2026-12-05T07:21:45.737374+00:00",
+      "lastFailedAt": "2026-12-09T10:58:37.287144+00:00",
       "hasSnapshot": true,
       "revision": "19e766a5de4de07d672ed5bf9f0a69ceed1d39bf",
       "origin": "cache",
-      "refreshStatus": "success",
+      "refreshStatus": "failed",
       "refreshPersisted": true
     },
     {
       "sourceId": "evalplus",
       "benchmark": "EvalPlus",
-      "status": "success",
+      "status": "failed",
       "updatedAt": "2026-12-08T10:44:08.972395+00:00",
-      "lastFailedAt": "2026-12-05T07:21:45.747567+00:00",
+      "lastFailedAt": "2026-12-09T10:58:37.286804+00:00",
       "hasSnapshot": true,
       "revision": "87418456d3a8c2bc6265f24ff91d2dd0e7993f4b",
       "origin": "cache",
-      "refreshStatus": "success",
+      "refreshStatus": "failed",
       "refreshPersisted": true
     },
     {
       "sourceId": "aider_polyglot",
       "benchmark": "Aider",
-      "status": "success",
+      "status": "failed",
       "updatedAt": "2026-12-08T10:44:08.849238+00:00",
-      "lastFailedAt": "2026-12-05T07:21:45.743786+00:00",
+      "lastFailedAt": "2026-12-09T10:58:37.278104+00:00",
       "hasSnapshot": true,
       "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
       "origin": "cache",
-      "refreshStatus": "success",
+      "refreshStatus": "failed",
       "refreshPersisted": true
     },
     {
       "sourceId": "bigcodebench",
       "benchmark": "BigCodeBench",
       "status": "success",
-      "updatedAt": "2026-12-08T10:44:09.089331+00:00",
+      "updatedAt": "2026-12-09T10:58:37.904090+00:00",
       "lastFailedAt": "2026-11-09T02:26:13.948387+00:00",
       "hasSnapshot": true,
       "revision": "08ceb6b15ecd9c0f7c82932e4e248208ffeeb9b4",
@@ -81,13 +81,13 @@
     {
       "sourceId": "aider_python",
       "benchmark": "Aider",
-      "status": "success",
+      "status": "failed",
       "updatedAt": "2026-12-08T10:44:08.960070+00:00",
-      "lastFailedAt": "2026-12-05T07:21:45.821905+00:00",
+      "lastFailedAt": "2026-12-09T10:58:37.395854+00:00",
       "hasSnapshot": true,
       "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
       "origin": "cache",
-      "refreshStatus": "success",
+      "refreshStatus": "failed",
       "refreshPersisted": true
     }
   ],
@@ -281,7 +281,7 @@
       "tier": "A-",
       "index": 56.4,
       "basis": "both_workloads",
-      "confidence": "moderate",
+      "confidence": "limited",
       "provisional": true
     },
     {
@@ -691,7 +691,7 @@
       "tier": "C",
       "index": 22.5,
       "basis": "both_workloads",
-      "confidence": "moderate",
+      "confidence": "limited",
       "provisional": true
     },
     {
@@ -2188,6 +2188,25 @@
       "provisional": false
     },
     {
+      "modelId": "offering:kilo:meta/muse-ember-1.1:free",
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "eligibility": "eligible",
+      "identityStatus": "unresolved",
+      "providers": [
+        {
+          "providerId": "kilo",
+          "modelId": "meta/muse-ember-1.1:free"
+        }
+      ],
+      "generationDebugging": [],
+      "repositoryEditing": [],
+      "tier": "Unrated",
+      "index": null,
+      "basis": "no_usable_scoring_evidence",
+      "confidence": "none",
+      "provisional": false
+    },
+    {
       "modelId": "offering:kilo:nvidia/nemotron-3.5-lightning:free",
       "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
       "eligibility": "eligible",
@@ -2777,6 +2796,25 @@
       "provisional": false
     },
     {
+      "modelId": "offering:nvidia:perplexity-ai/pplx-decider-v1.3",
+      "name": "perplexity-ai/pplx-decider-v1.3",
+      "eligibility": "uncertain",
+      "identityStatus": "unresolved",
+      "providers": [
+        {
+          "providerId": "nvidia",
+          "modelId": "perplexity-ai/pplx-decider-v1.3"
+        }
+      ],
+      "generationDebugging": [],
+      "repositoryEditing": [],
+      "tier": "Unrated",
+      "index": null,
+      "basis": "no_usable_scoring_evidence",
+      "confidence": "none",
+      "provisional": false
+    },
+    {
       "modelId": "offering:nvidia:stepfun-ai/step-5-preview",
       "name": "stepfun-ai/step-5-preview",
       "eligibility": "uncertain",
@@ -3043,6 +3081,25 @@
       "provisional": false
     },
     {
+      "modelId": "offering:opencode-zen:muse-ember-1.1-free",
+      "name": "Muse Ember 1.1 Free",
+      "eligibility": "eligible",
+      "identityStatus": "unresolved",
+      "providers": [
+        {
+          "providerId": "opencode-zen",
+          "modelId": "muse-ember-1.1-free"
+        }
+      ],
+      "generationDebugging": [],
+      "repositoryEditing": [],
+      "tier": "Unrated",
+      "index": null,
+      "basis": "no_usable_scoring_evidence",
+      "confidence": "none",
+      "provisional": false
+    },
+    {
       "modelId": "offering:opencode-zen:nemotron-3.5-lightning-free",
       "name": "Nemotron 3.5 Lightning Free",
       "eligibility": "eligible",
@@ -3119,14 +3176,14 @@
       "provisional": false
     },
     {
-      "modelId": "offering:opencode-zen:tinsel-alpha-free",
-      "name": "Tinsel Alpha Free",
+      "modelId": "offering:openrouter:liquid/lfm-3-1.7b:free",
+      "name": "LiquidAI: LFM3-1.7B (free)",
       "eligibility": "eligible",
       "identityStatus": "unresolved",
       "providers": [
         {
-          "providerId": "opencode-zen",
-          "modelId": "tinsel-alpha-free"
+          "providerId": "openrouter",
+          "modelId": "liquid/lfm-3-1.7b:free"
         }
       ],
       "generationDebugging": [],
@@ -3138,14 +3195,14 @@
       "provisional": false
     },
     {
-      "modelId": "offering:openrouter:liquid/lfm-3-1.7b:free",
-      "name": "LiquidAI: LFM3-1.7B (free)",
+      "modelId": "offering:openrouter:meta/muse-ember-1.1:free",
+      "name": "Meta: Muse Ember 1.1 (free)",
       "eligibility": "eligible",
       "identityStatus": "unresolved",
       "providers": [
         {
           "providerId": "openrouter",
-          "modelId": "liquid/lfm-3-1.7b:free"
+          "modelId": "meta/muse-ember-1.1:free"
         }
       ],
       "generationDebugging": [],
@@ -3222,25 +3279,6 @@
         {
           "providerId": "openrouter",
           "modelId": "scaledown/toolcall:free"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
-      "modelId": "offering:openrouter:stealth/tinsel-alpha",
-      "name": "Tinsel Alpha",
-      "eligibility": "eligible",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "openrouter",
-          "modelId": "stealth/tinsel-alpha"
         }
       ],
       "generationDebugging": [],
@@ -3347,6 +3385,25 @@
       "provisional": false
     },
     {
+      "modelId": "offering:pollinations:community/scriptsnsenses-sys/converse-1.4:free",
+      "name": "community/scriptsnsenses-sys/converse-1.4:free",
+      "eligibility": "eligible",
+      "identityStatus": "unresolved",
+      "providers": [
+        {
+          "providerId": "pollinations",
+          "modelId": "community/scriptsnsenses-sys/converse-1.4:free"
+        }
+      ],
+      "generationDebugging": [],
+      "repositoryEditing": [],
+      "tier": "Unrated",
+      "index": null,
+      "basis": "no_usable_scoring_evidence",
+      "confidence": "none",
+      "provisional": false
+    },
+    {
       "modelId": "offering:qoder:qfmodel",
       "name": "Qwen3.8-Flash",
       "eligibility": "uncertain",
@@ -3425,6 +3482,6 @@
   ],
   "auditRef": {
     "path": "coding-audit.json",
-    "generationId": "7fdd2cddafe241149acbfc95256fb9e8"
+    "generationId": "529a2fc4e88543ecb2eb6bb224728897"
   }
 }

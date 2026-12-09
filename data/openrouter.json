@@ -1,18 +1,18 @@
 {
   "status": "success",
   "count": 12,
-  "updatedAt": "2026-12-08T10:44:01.602518+00:00",
+  "updatedAt": "2026-12-09T10:58:29.257070+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
     {
-      "id": "stealth/tinsel-alpha",
-      "canonical_slug": "stealth/tinsel-alpha",
+      "id": "meta/muse-ember-1.1:free",
+      "canonical_slug": "meta/muse-ember-1.1-20261208",
       "hugging_face_id": null,
       "is_open_weight": false,
-      "name": "Tinsel Alpha",
-      "created": 1796352012,
-      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "created": 1796741635,
+      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
       "context_length": 1048576,
       "architecture": {
         "modality": "text+image+file+audio+video->text",
@@ -35,7 +35,7 @@
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 524288,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -44,19 +44,22 @@
         "max_tokens",
         "reasoning",
         "reasoning_effort",
+        "repetition_penalty",
         "response_format",
+        "seed",
         "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
+        "top_k",
         "top_p"
       ],
       "default_parameters": {},
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": "2026-12-08",
+      "expiration_date": null,
       "links": {
-        "details": "/api/v1/models/stealth/tinsel-alpha/endpoints"
+        "details": "/api/v1/models/meta/muse-ember-1.1-20261208/endpoints"
       },
       "endpoints": [
         "/api/v1/chat/completions",
@@ -67,7 +70,12 @@
       "reasoning": {
         "mandatory": true,
         "supported_efforts": [
-          "max"
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal"
         ],
         "default_effort": "max"
       },
@@ -76,8 +84,8 @@
       "swe_bench_score": null,
       "swe_bench_tier": null,
       "presence": "active",
-      "firstSeen": "2026-12-05T07:21:38.010548+00:00",
-      "lastSeen": "2026-12-08T10:44:01.602518+00:00",
+      "firstSeen": "2026-12-09T10:58:29.257070+00:00",
+      "lastSeen": "2026-12-09T10:58:29.257070+00:00",
       "removedDate": null,
       "status": null
     },
@@ -150,7 +158,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-04T00:51:54.261553+00:00",
-      "lastSeen": "2026-12-08T10:44:01.602518+00:00",
+      "lastSeen": "2026-12-09T10:58:29.257070+00:00",
       "removedDate": null,
       "status": null
     },
@@ -219,7 +227,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-04T00:51:54.261553+00:00",
-      "lastSeen": "2026-12-08T10:44:01.602518+00:00",
+      "lastSeen": "2026-12-09T10:58:29.257070+00:00",
       "removedDate": null,
       "status": null
     },
@@ -276,7 +284,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-01T15:44:44.178258+00:00",
-      "lastSeen": "2026-12-08T10:44:01.602518+00:00",
+      "lastSeen": "2026-12-09T10:58:29.257070+00:00",
       "removedDate": null,
       "status": null
     },
@@ -374,7 +382,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-07T05:42:39.442982+00:00",
-      "lastSeen": "2026-12-08T10:44:01.602518+00:00",
+      "lastSeen": "2026-12-09T10:58:29.257070+00:00",
       "removedDate": null,
       "status": null
     },
@@ -464,7 +472,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-13T06:19:46.905996+00:00",
-      "lastSeen": "2026-12-08T10:44:01.602518+00:00",
+      "lastSeen": "2026-12-09T10:58:29.257070+00:00",
       "removedDate": null,
       "status": null
     },
@@ -530,29 +538,29 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 909,
-            "win_rate": 21.2,
+            "elo": 906,
+            "win_rate": 20.9,
             "rank": 36
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1090,
-            "win_rate": 35.7,
+            "elo": 1087,
+            "win_rate": 35.4,
             "rank": 46
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1071,
-            "win_rate": 26.2,
-            "rank": 100
+            "elo": 1069,
+            "win_rate": 26,
+            "rank": 101
           },
           {
             "arena": "models",
             "category": "codecategories",
             "elo": 1187,
-            "win_rate": 31.3,
+            "win_rate": 31.4,
             "rank": 96
           },
           {
@@ -579,16 +587,16 @@
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1128,
+            "elo": 1127,
             "win_rate": 31.2,
-            "rank": 90
+            "rank": 93
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1203,
-            "win_rate": 34.2,
-            "rank": 96
+            "elo": 1204,
+            "win_rate": 34.3,
+            "rank": 95
           }
         ],
         "artificial_analysis": {
@@ -615,7 +623,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-16T04:15:42.260496+00:00",
-      "lastSeen": "2026-12-08T10:44:01.602518+00:00",
+      "lastSeen": "2026-12-09T10:58:29.257070+00:00",
       "removedDate": null,
       "status": null
     },
@@ -698,7 +706,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-08T10:44:01.602518+00:00",
+      "lastSeen": "2026-12-09T10:58:29.257070+00:00",
       "removedDate": null,
       "status": null
     },
@@ -768,9 +776,16 @@
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1114,
-            "win_rate": 37.4,
+            "elo": 1115,
+            "win_rate": 37.6,
             "rank": 43
+          },
+          {
+            "arena": "agents",
+            "category": "spreadsheet",
+            "elo": 1160,
+            "win_rate": 47.6,
+            "rank": 20
           },
           {
             "arena": "models",
@@ -782,9 +797,9 @@
           {
             "arena": "models",
             "category": "asciiart",
-            "elo": 1094,
+            "elo": 1088,
             "win_rate": 39.2,
-            "rank": 66
+            "rank": 67
           },
           {
             "arena": "models",
@@ -797,7 +812,7 @@
             "arena": "models",
             "category": "dataviz",
             "elo": 1135,
-            "win_rate": 37.4,
+            "win_rate": 37.5,
             "rank": 94
           },
           {
@@ -826,7 +841,7 @@
             "category": "website",
             "elo": 1178,
             "win_rate": 34.3,
-            "rank": 104
+            "rank": 105
           }
         ],
         "artificial_analysis": {
@@ -861,7 +876,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-08T10:44:01.602518+00:00",
+      "lastSeen": "2026-12-09T10:58:29.257070+00:00",
       "removedDate": null,
       "status": null
     },
@@ -956,7 +971,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-08T10:44:01.602518+00:00",
+      "lastSeen": "2026-12-09T10:58:29.257070+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1047,7 +1062,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-08T10:44:01.602518+00:00",
+      "lastSeen": "2026-12-09T10:58:29.257070+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1141,8 +1156,84 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-08T10:44:01.602518+00:00",
+      "lastSeen": "2026-12-09T10:58:29.257070+00:00",
       "removedDate": null,
+      "status": null
+    },
+    {
+      "id": "stealth/tinsel-alpha",
+      "canonical_slug": "stealth/tinsel-alpha",
+      "hugging_face_id": null,
+      "is_open_weight": false,
+      "name": "Tinsel Alpha",
+      "created": 1796352012,
+      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image+file+audio+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video",
+          "file",
+          "audio"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": "2026-12-08",
+      "links": {
+        "details": "/api/v1/models/stealth/tinsel-alpha/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "max"
+        ],
+        "default_effort": "max"
+      },
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "removed",
+      "firstSeen": "2026-12-05T07:21:38.010548+00:00",
+      "lastSeen": "2026-12-08T10:44:01.602518+00:00",
+      "removedDate": "2026-12-09T10:58:29.257070+00:00",
       "status": null
     },
     {

@@ -2,9 +2,9 @@
     "schemaVersion": 2,
     "sourceId": "aider_polyglot",
     "benchmark": "Aider",
-    "status": "success",
+    "status": "failed",
     "updatedAt": "2026-12-08T10:44:08.849238+00:00",
-    "lastFailedAt": "2026-12-05T07:21:45.743786+00:00",
+    "lastFailedAt": "2026-12-09T10:58:37.278104+00:00",
     "lastFailedMessage": "HTTPError: HTTP Error 403: rate limit exceeded",
     "snapshot": {
         "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",

@@ -1,7 +1,7 @@
 {
   "status": "success",
   "count": 1,
-  "updatedAt": "2026-12-08T10:44:06.629241+00:00",
+  "updatedAt": "2026-12-09T10:58:36.038593+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
@@ -16,7 +16,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-01T15:44:49.902766+00:00",
-      "lastSeen": "2026-12-08T10:44:06.629241+00:00",
+      "lastSeen": "2026-12-09T10:58:36.038593+00:00",
       "removedDate": null,
       "status": null
     },
