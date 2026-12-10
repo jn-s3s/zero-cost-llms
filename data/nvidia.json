@@ -1,8 +1,8 @@
 {
-  "status": "success",
+  "status": "failed",
   "count": 20,
   "updatedAt": "2026-12-09T10:58:30.694701+00:00",
-  "lastFailedAt": "2026-12-07T07:44:31.002478+00:00",
+  "lastFailedAt": "2026-12-10T14:12:04.387318+00:00",
   "lastFailedMessage": "ValueError: NVIDIA Free Endpoint page listed no free models; keeping existing data",
   "data": [
     {

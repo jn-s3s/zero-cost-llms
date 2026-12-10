@@ -4,7 +4,7 @@
     "benchmark": "LiveBench",
     "status": "failed",
     "updatedAt": "2026-12-08T10:44:09.619045+00:00",
-    "lastFailedAt": "2026-12-09T10:58:37.287144+00:00",
+    "lastFailedAt": "2026-12-10T14:12:09.713879+00:00",
     "lastFailedMessage": "HTTPError: HTTP Error 403: rate limit exceeded",
     "snapshot": {
         "revision": "19e766a5de4de07d672ed5bf9f0a69ceed1d39bf",

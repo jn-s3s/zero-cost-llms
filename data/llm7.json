@@ -1,14 +1,14 @@
 {
   "status": "success",
   "count": 3,
-  "updatedAt": "2026-12-09T10:58:35.534154+00:00",
+  "updatedAt": "2026-12-10T14:12:08.004382+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
     {
       "id": "gemma4:31b",
       "object": "model",
-      "created": 1796810044,
+      "created": 1796908121,
       "owned_by": "",
       "model_type": "chat",
       "schema_endpoints": [
@@ -65,14 +65,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-07T05:38:49.856182+00:00",
-      "lastSeen": "2026-12-09T10:58:35.534154+00:00",
+      "lastSeen": "2026-12-10T14:12:08.004382+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "gpt-oss:20b",
       "object": "model",
-      "created": 1796810044,
+      "created": 1796908121,
       "owned_by": "",
       "model_type": "chat",
       "schema_endpoints": [
@@ -127,14 +127,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:12.754811+00:00",
-      "lastSeen": "2026-12-09T10:58:35.534154+00:00",
+      "lastSeen": "2026-12-10T14:12:08.004382+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "mistral-Nemo-Instruct-2407",
       "object": "model",
-      "created": 1796809961,
+      "created": 1796907753,
       "owned_by": "",
       "model_type": "chat",
       "schema_endpoints": [
@@ -189,7 +189,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:12.754811+00:00",
-      "lastSeen": "2026-12-09T10:58:35.534154+00:00",
+      "lastSeen": "2026-12-10T14:12:08.004382+00:00",
       "removedDate": null,
       "status": null
     },

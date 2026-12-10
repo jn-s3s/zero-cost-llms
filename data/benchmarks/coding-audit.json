@@ -1,10 +1,10 @@
 {
   "schemaVersion": 3,
   "status": "success",
-  "updatedAt": "2026-12-09T10:58:37.135026+00:00",
+  "updatedAt": "2026-12-10T14:12:09.636222+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
-  "generationId": "529a2fc4e88543ecb2eb6bb224728897",
+  "generationId": "b47fb69f45914fcd87a809432870dc98",
   "policyVersion": "coding-recommendation-v1",
   "tierScoring": {
     "policyVersion": "coding-recommendation-v1",
@@ -11219,23 +11219,6 @@
         "leaveOneSourceFamilyOut": []
       },
       {
-        "modelId": "offering:kilo:particle-ai/particle-1:free",
-        "tier": "Unrated",
-        "index": null,
-        "basis": "no_usable_scoring_evidence",
-        "weights": {},
-        "confidence": "none",
-        "provisional": false,
-        "selected": {},
-        "rejected": [],
-        "omittedWorkloads": [
-          "generationDebugging",
-          "repositoryEditing"
-        ],
-        "omittedWorkloadCaveat": "Missing workloads are omitted and weights renormalized, not scored zero. Single-workload tiers do not establish broad capability.",
-        "leaveOneSourceFamilyOut": []
-      },
-      {
         "modelId": "offering:kilo:recursive/flint-v1.1:free",
         "tier": "Unrated",
         "index": null,
@@ -11865,7 +11848,7 @@
         "leaveOneSourceFamilyOut": []
       },
       {
-        "modelId": "offering:opencode-zen:flint-40b-free",
+        "modelId": "offering:opencode-zen:flint-v1.1-free",
         "tier": "Unrated",
         "index": null,
         "basis": "no_usable_scoring_evidence",
@@ -12086,23 +12069,6 @@
         "leaveOneSourceFamilyOut": []
       },
       {
-        "modelId": "offering:openrouter:particle-ai/particle-1:free",
-        "tier": "Unrated",
-        "index": null,
-        "basis": "no_usable_scoring_evidence",
-        "weights": {},
-        "confidence": "none",
-        "provisional": false,
-        "selected": {},
-        "rejected": [],
-        "omittedWorkloads": [
-          "generationDebugging",
-          "repositoryEditing"
-        ],
-        "omittedWorkloadCaveat": "Missing workloads are omitted and weights renormalized, not scored zero. Single-workload tiers do not establish broad capability.",
-        "leaveOneSourceFamilyOut": []
-      },
-      {
         "modelId": "offering:openrouter:recursive/flint-v1.1:free",
         "tier": "Unrated",
         "index": null,
@@ -12188,41 +12154,24 @@
         "leaveOneSourceFamilyOut": []
       },
       {
+        "modelId": "offering:pollinations:community/Catniti/sensenova-6.8-flash-lite:free",
+        "tier": "Unrated",
+        "index": null,
+        "basis": "no_usable_scoring_evidence",
+        "weights": {},
+        "confidence": "none",
+        "provisional": false,
+        "selected": {},
+        "rejected": [],
+        "omittedWorkloads": [
+          "generationDebugging",
+          "repositoryEditing"
+        ],
+        "omittedWorkloadCaveat": "Missing workloads are omitted and weights renormalized, not scored zero. Single-workload tiers do not establish broad capability.",
+        "leaveOneSourceFamilyOut": []
+      },
+      {
         "modelId": "offering:pollinations:community/YoannDev90/vercel-nemotron-3.5-lightning:free",
-        "tier": "Unrated",
-        "index": null,
-        "basis": "no_usable_scoring_evidence",
-        "weights": {},
-        "confidence": "none",
-        "provisional": false,
-        "selected": {},
-        "rejected": [],
-        "omittedWorkloads": [
-          "generationDebugging",
-          "repositoryEditing"
-        ],
-        "omittedWorkloadCaveat": "Missing workloads are omitted and weights renormalized, not scored zero. Single-workload tiers do not establish broad capability.",
-        "leaveOneSourceFamilyOut": []
-      },
-      {
-        "modelId": "offering:pollinations:community/scriptsnsenses-sys/converse-1.3:free",
-        "tier": "Unrated",
-        "index": null,
-        "basis": "no_usable_scoring_evidence",
-        "weights": {},
-        "confidence": "none",
-        "provisional": false,
-        "selected": {},
-        "rejected": [],
-        "omittedWorkloads": [
-          "generationDebugging",
-          "repositoryEditing"
-        ],
-        "omittedWorkloadCaveat": "Missing workloads are omitted and weights renormalized, not scored zero. Single-workload tiers do not establish broad capability.",
-        "leaveOneSourceFamilyOut": []
-      },
-      {
-        "modelId": "offering:pollinations:community/scriptsnsenses-sys/converse-1.4:free",
         "tier": "Unrated",
         "index": null,
         "basis": "no_usable_scoring_evidence",
@@ -12309,15 +12258,15 @@
     ]
   },
   "summary": {
-    "activeOfferings": 203,
-    "eligibleOfferings": 75,
+    "activeOfferings": 200,
+    "eligibleOfferings": 72,
     "excludedOfferings": 43,
     "uncertainOfferings": 85,
-    "models": 146,
+    "models": 143,
     "modelsWithGenerationEvidence": 8,
     "modelsWithEditingEvidence": 6,
     "ratedModels": 7,
-    "unratedModels": 139,
+    "unratedModels": 136,
     "tierCounts": {
       "S+": 0,
       "S": 0,
@@ -12327,7 +12276,7 @@
       "B+": 3,
       "B": 0,
       "C": 3,
-      "Unrated": 139
+      "Unrated": 136
     }
   },
   "sources": [
@@ -12337,7 +12286,7 @@
       "benchmark": "LiveBench",
       "status": "failed",
       "updatedAt": "2026-12-08T10:44:09.619045+00:00",
-      "lastFailedAt": "2026-12-09T10:58:37.287144+00:00",
+      "lastFailedAt": "2026-12-10T14:12:09.713879+00:00",
       "lastFailedMessage": "HTTPError: HTTP Error 403: rate limit exceeded",
       "snapshot": {
         "revision": "19e766a5de4de07d672ed5bf9f0a69ceed1d39bf",
@@ -38195,7 +38144,7 @@
       "benchmark": "EvalPlus",
       "status": "failed",
       "updatedAt": "2026-12-08T10:44:08.972395+00:00",
-      "lastFailedAt": "2026-12-09T10:58:37.286804+00:00",
+      "lastFailedAt": "2026-12-10T14:12:09.713490+00:00",
       "lastFailedMessage": "HTTPError: HTTP Error 403: rate limit exceeded",
       "snapshot": {
         "revision": "87418456d3a8c2bc6265f24ff91d2dd0e7993f4b",
@@ -45164,7 +45113,7 @@
       "benchmark": "Aider",
       "status": "failed",
       "updatedAt": "2026-12-08T10:44:08.849238+00:00",
-      "lastFailedAt": "2026-12-09T10:58:37.278104+00:00",
+      "lastFailedAt": "2026-12-10T14:12:09.709547+00:00",
       "lastFailedMessage": "HTTPError: HTTP Error 403: rate limit exceeded",
       "snapshot": {
         "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
@@ -50497,13 +50446,13 @@
       "sourceId": "bigcodebench",
       "benchmark": "BigCodeBench",
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:37.904090+00:00",
+      "updatedAt": "2026-12-10T14:12:10.222489+00:00",
       "lastFailedAt": "2026-11-09T02:26:13.948387+00:00",
       "lastFailedMessage": "HTTPError: HTTP Error 502: Bad Gateway",
       "snapshot": {
         "revision": "08ceb6b15ecd9c0f7c82932e4e248208ffeeb9b4",
         "sourceUrl": "https://datasets-server.huggingface.co/rows?dataset=bigcode%2Fbigcodebench-results&config=default&split=train&offset=0&length=100",
-        "capturedAt": "2026-12-09T10:58:37.904005+00:00",
+        "capturedAt": "2026-12-10T14:12:10.222427+00:00",
         "contentHash": "cf51298e6ed940e8d382e050c662116913731ef7a741bc28acecaf30cffdb99c",
         "contentHashDefinition": "SHA-256 of raw artifact bodies concatenated in artifacts order",
         "artifacts": [
@@ -58203,7 +58152,7 @@
       "benchmark": "Aider",
       "status": "failed",
       "updatedAt": "2026-12-08T10:44:08.960070+00:00",
-      "lastFailedAt": "2026-12-09T10:58:37.395854+00:00",
+      "lastFailedAt": "2026-12-10T14:12:09.759097+00:00",
       "lastFailedMessage": "HTTPError: HTTP Error 403: rate limit exceeded",
       "snapshot": {
         "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
@@ -65300,30 +65249,30 @@
       "providerId": "openrouter",
       "available": true,
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:29.257070+00:00",
+      "updatedAt": "2026-12-10T14:12:03.809791+00:00",
       "lastFailedAt": null,
       "lastFailedMessage": null,
-      "inputHash": "e899d6189effd7cbea6db24e42bd001395de3bdc278e0c9837aab44abfcf0d1e",
-      "activeOfferings": 12
+      "inputHash": "185c1d32b24abab43deb47c45a41c4ae846df1363bb4b37f80f3cd694086acac",
+      "activeOfferings": 11
     },
     {
       "providerId": "requesty",
       "available": true,
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:29.959850+00:00",
+      "updatedAt": "2026-12-10T14:12:03.897858+00:00",
       "lastFailedAt": null,
       "lastFailedMessage": null,
-      "inputHash": "4cda75a1b71f12fa6c6712c7bf96d27c6aebcefae873b8037bcf1b7d2eda51af",
+      "inputHash": "d43f5973ec8c7fe503be1a8c36d7a7cfcd497d778c190fde6b64c1b1f9fb480d",
       "activeOfferings": 4
     },
     {
       "providerId": "routeway",
       "available": true,
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:30.160710+00:00",
+      "updatedAt": "2026-12-10T14:12:04.221624+00:00",
       "lastFailedAt": "2026-10-05T05:19:58.351994+00:00",
       "lastFailedMessage": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-      "inputHash": "92dfad38d4157b52494baa5c21ea7d6fc50dc5f19b96af33189c1354e8bfef6b",
+      "inputHash": "717686d44c9c596bdc8e4699d9417a5f0818e07b708639ac5f815ae71db3fc93",
       "activeOfferings": 6
     },
     {
@@ -65331,149 +65280,149 @@
       "available": true,
       "status": "failed",
       "updatedAt": "2026-11-19T07:04:06.708115+00:00",
-      "lastFailedAt": "2026-12-09T10:58:30.239622+00:00",
+      "lastFailedAt": "2026-12-10T14:12:04.257186+00:00",
       "lastFailedMessage": "HTTPError: HTTP Error 401: Unauthorized",
-      "inputHash": "59cd3e56730bde1138ec3c22fe5f4ed2c5d20e494baf8e8f50f390a3330f5fc8",
+      "inputHash": "270711bc1e30365c81d3144ecde59d375bdbb1eac91480f5f6d56766ca901d47",
       "activeOfferings": 22
     },
     {
       "providerId": "nvidia",
       "available": true,
-      "status": "success",
+      "status": "failed",
       "updatedAt": "2026-12-09T10:58:30.694701+00:00",
-      "lastFailedAt": "2026-12-07T07:44:31.002478+00:00",
+      "lastFailedAt": "2026-12-10T14:12:04.387318+00:00",
       "lastFailedMessage": "ValueError: NVIDIA Free Endpoint page listed no free models; keeping existing data",
-      "inputHash": "0ebd6934befdf562231dad9a16d4684921e5525a0a0f1ce715f5cd29c00cfe40",
+      "inputHash": "634247c9e2ae0c52c183a5408708b7bd48c25a37e885d48183d8217e35c7e771",
       "activeOfferings": 20
     },
     {
       "providerId": "groq",
       "available": true,
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:30.958817+00:00",
+      "updatedAt": "2026-12-10T14:12:04.567312+00:00",
       "lastFailedAt": null,
       "lastFailedMessage": null,
-      "inputHash": "7877d12616a883fb6f3f8aa908b505c6a2c626ebdcc9da04391da570e244745c",
+      "inputHash": "8ebf2829dc928f780fd3104a9724ea92130c3d3052a64f56bbce70827b021e79",
       "activeOfferings": 11
     },
     {
       "providerId": "ollama-cloud",
       "available": true,
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:31.118302+00:00",
+      "updatedAt": "2026-12-10T14:12:04.636856+00:00",
       "lastFailedAt": null,
       "lastFailedMessage": null,
-      "inputHash": "0c0d1c0059483b41d40168282b439ba59691edeacb2ce70379ab6d6c48b57a66",
+      "inputHash": "2f837e19f00799d7dda34a7316efaf4e239edc9e484caaa1520a81b9cb888feb",
       "activeOfferings": 6
     },
     {
       "providerId": "cloudflare",
       "available": true,
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "updatedAt": "2026-12-10T14:12:05.454269+00:00",
       "lastFailedAt": null,
       "lastFailedMessage": null,
-      "inputHash": "0acaf109fa515093bf802f466ad66dec836317259f89958b8ae52912368c909e",
+      "inputHash": "da2c6357d062eb6b8637f8e46be15d2ae14af4faba2133c4956f2c6e777b91a3",
       "activeOfferings": 49
     },
     {
       "providerId": "zai",
       "available": true,
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:32.637940+00:00",
+      "updatedAt": "2026-12-10T14:12:05.842416+00:00",
       "lastFailedAt": null,
       "lastFailedMessage": null,
-      "inputHash": "95180df397040da8121ffebbfa6ae4ac4657f1bbc8118fb93b5c10c74486ebfa",
+      "inputHash": "0920f4abb49c5d27c378d8ec000e2ec85af681b85bff3bd3d8071d339e1a62ea",
       "activeOfferings": 3
     },
     {
       "providerId": "orcarouter",
       "available": true,
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:32.806103+00:00",
+      "updatedAt": "2026-12-10T14:12:06.269009+00:00",
       "lastFailedAt": "2026-10-12T05:41:45.812325+00:00",
       "lastFailedMessage": "URLError: <urlopen error timed out>",
-      "inputHash": "1b20e37e5a816415ae8c3168ce46a7c6c378355847baeb0565ad09a18f4b6847",
+      "inputHash": "6e6d10a8c374b651bf80d90d84844ce24168909310cb87cd3e76537f999182dc",
       "activeOfferings": 6
     },
     {
       "providerId": "kilo",
       "available": true,
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:32.938094+00:00",
+      "updatedAt": "2026-12-10T14:12:06.613573+00:00",
       "lastFailedAt": null,
       "lastFailedMessage": null,
-      "inputHash": "bc5e0558d8d1ac03d35a353e822daa5852d35af4944025a8b3408a2dd6ec53ec",
-      "activeOfferings": 14
+      "inputHash": "f6e0e706310bf54fa28eb5b5cb1c75a89a6577e6181d40f15285ba9145453a88",
+      "activeOfferings": 13
     },
     {
       "providerId": "pollinations",
       "available": true,
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:33.141454+00:00",
+      "updatedAt": "2026-12-10T14:12:07.161812+00:00",
       "lastFailedAt": null,
       "lastFailedMessage": null,
-      "inputHash": "73c47b741673cdaf39faeeb0f1330221f31e49abe2037ae7b97c7808b99fca1a",
-      "activeOfferings": 3
+      "inputHash": "75ec01938e745bcf00863fc135552a90f10d493ec697e752823c7c36e5150c44",
+      "activeOfferings": 2
     },
     {
       "providerId": "opencode-zen",
       "available": true,
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:33.612945+00:00",
+      "updatedAt": "2026-12-10T14:12:07.206754+00:00",
       "lastFailedAt": null,
       "lastFailedMessage": null,
-      "inputHash": "95510b6ab4251407c289cc4adb77bd9f83235efa142a733aa451c9f5cef98da8",
+      "inputHash": "de778bb1b17843f86289e2921992955d29ce8ccc9b229dab60f3ea1f4ada2d9c",
       "activeOfferings": 11
     },
     {
       "providerId": "mistral",
       "available": true,
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:33.888766+00:00",
+      "updatedAt": "2026-12-10T14:12:07.438211+00:00",
       "lastFailedAt": null,
       "lastFailedMessage": null,
-      "inputHash": "260d234eb9805350f24fae636f3e5d873ce5494e86a61785657989481015fc5d",
+      "inputHash": "d2dc3c71fa5f78bb3ed6c4900f6fac4420450b5ea1542c449ede171a09304295",
       "activeOfferings": 15
     },
     {
       "providerId": "cohere",
       "available": true,
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:34.599889+00:00",
+      "updatedAt": "2026-12-10T14:12:07.624782+00:00",
       "lastFailedAt": null,
       "lastFailedMessage": null,
-      "inputHash": "d095f8289b42be474d9174cb580a06f906bacae56c7943fc6095288410342a31",
+      "inputHash": "f7d643c4765320c2123d0af988a718f24eed8316efda349b1bb5fa935a84207e",
       "activeOfferings": 9
     },
     {
       "providerId": "llm7",
       "available": true,
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:35.534154+00:00",
+      "updatedAt": "2026-12-10T14:12:08.004382+00:00",
       "lastFailedAt": null,
       "lastFailedMessage": null,
-      "inputHash": "e85de5dd9ecc19dd2609a9db13483d7fe94d9d59201f6a32f204924025d3edc1",
+      "inputHash": "c9f7c4832a382ab07c0d3eb058763038a6bcead25fb927135059c99926aa304c",
       "activeOfferings": 3
     },
     {
       "providerId": "agnes",
       "available": true,
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:35.982087+00:00",
+      "updatedAt": "2026-12-10T14:12:08.420068+00:00",
       "lastFailedAt": "2026-11-08T05:46:09.843063+00:00",
       "lastFailedMessage": "ValueError: Agnes pricing page contained no free models; keeping existing data",
-      "inputHash": "20071eb34562748ba72a5e5cec3c793954dc7cc04c96e6f7cf29ca52e087658e",
+      "inputHash": "89195c93857f0eee618f832abcd63fc8c907f44a2f4ec53f8da6fc4675729475",
       "activeOfferings": 5
     },
     {
       "providerId": "cline",
       "available": true,
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:36.038593+00:00",
+      "updatedAt": "2026-12-10T14:12:08.461772+00:00",
       "lastFailedAt": null,
       "lastFailedMessage": null,
-      "inputHash": "a22dccec7edc5d59c3122dcff4742805faf751facf1b4a94d366d7e40db97d2c",
+      "inputHash": "a2bec1b19d4c4cba2a2e399884c3f8e4281bdacb00df508690207a267e657cab",
       "activeOfferings": 1
     },
     {
@@ -65481,19 +65430,19 @@
       "available": true,
       "status": "failed",
       "updatedAt": "2026-11-06T06:16:31.646642+00:00",
-      "lastFailedAt": "2026-12-09T10:58:36.685297+00:00",
+      "lastFailedAt": "2026-12-10T14:12:09.335811+00:00",
       "lastFailedMessage": "EmptyFetchError: fetched no free models",
-      "inputHash": "d6133681833c209122613dbb84a74f9ef662a589c3bcdf65db999a51d62e61cb",
+      "inputHash": "92cefb219aa86fe8ad205d17f196a3116db825890f51906c44d794b5c9792912",
       "activeOfferings": 1
     },
     {
       "providerId": "cerebras",
       "available": true,
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:36.916737+00:00",
+      "updatedAt": "2026-12-10T14:12:09.478542+00:00",
       "lastFailedAt": null,
       "lastFailedMessage": null,
-      "inputHash": "7442ea0c150d0b20e39ff6c042fd77aa8394f9285f1075d500d2ad8c764fbea6",
+      "inputHash": "dd0ba8599b87a04d93924be5f6fbc302ea13faa7f2991c23186955834271fc10",
       "activeOfferings": 2
     }
   ],
@@ -65503,23 +65452,23 @@
     "sources": {
       "livebench": {
         "origin": "cache",
-        "sha256": "d7a8dcd81b80e02322ee8fef2b78cc3dfbd59808da0425f00cfb14e7d20f781e"
+        "sha256": "ccdd5fc129076d746f2bf33f46a246fbb043649cc9fdea8caef6b114a837d712"
       },
       "evalplus": {
         "origin": "cache",
-        "sha256": "2bf9c7ff0839904394985a06389e9d56ff502fc9d1aeecca10ba9e89dbd455e0"
+        "sha256": "0aa94b8a1ac96c357530e5d70c830e493178ab49bb12409a1d84801318261b28"
       },
       "aider_polyglot": {
         "origin": "cache",
-        "sha256": "1020ee0db26a0b42666eb5743b2d93665271680207f5a64ea30fe7cc3279f89d"
+        "sha256": "0d6613bd80a102a40f3d1e63eba3eb0c3df19b47b541330be5284ff7430f700d"
       },
       "bigcodebench": {
         "origin": "cache",
-        "sha256": "27ebb1e686886735317a0ff9ab2282fb31cd3297a8e7215c80a7e6d1c005e337"
+        "sha256": "cf1db496cacd1469df66a1800b1523668996ebbdc69616816d524b4ad69c7596"
       },
       "aider_python": {
         "origin": "cache",
-        "sha256": "3279454e317f95a834752e22a15e162940bb1958b52ca51a5501a1a22e8b4fbd"
+        "sha256": "41f74bd04170d469ed194108208236cf5c27de456c8aabae2fdffcf8cc5e9d5a"
       }
     },
     "tierPolicy": {
@@ -66924,7 +66873,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:29.257070+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:03.809791+00:00",
       "providerMetadata": {
         "id": "meta/muse-ember-1.1:free",
         "canonical_slug": "meta/muse-ember-1.1-20261208",
@@ -67005,7 +66954,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-12-09T10:58:29.257070+00:00",
-        "lastSeen": "2026-12-09T10:58:29.257070+00:00",
+        "lastSeen": "2026-12-10T14:12:03.809791+00:00",
         "removedDate": null,
         "status": null
       },
@@ -67020,7 +66969,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:29.257070+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:03.809791+00:00",
       "providerMetadata": {
         "id": "~recursive/flint-latest:free",
         "canonical_slug": "~recursive/flint-latest",
@@ -67090,7 +67039,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-12-04T00:51:54.261553+00:00",
-        "lastSeen": "2026-12-09T10:58:29.257070+00:00",
+        "lastSeen": "2026-12-10T14:12:03.809791+00:00",
         "removedDate": null,
         "status": null
       },
@@ -67105,7 +67054,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:29.257070+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:03.809791+00:00",
       "providerMetadata": {
         "id": "recursive/flint-v1.1:free",
         "canonical_slug": "recursive/flint-v1.1-20261202",
@@ -67171,7 +67120,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-12-04T00:51:54.261553+00:00",
-        "lastSeen": "2026-12-09T10:58:29.257070+00:00",
+        "lastSeen": "2026-12-10T14:12:03.809791+00:00",
         "removedDate": null,
         "status": null
       },
@@ -67186,7 +67135,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:29.257070+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:03.809791+00:00",
       "providerMetadata": {
         "id": "scaledown/toolcall:free",
         "canonical_slug": "scaledown/toolcall-20261201",
@@ -67240,7 +67189,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-12-01T15:44:44.178258+00:00",
-        "lastSeen": "2026-12-09T10:58:29.257070+00:00",
+        "lastSeen": "2026-12-10T14:12:03.809791+00:00",
         "removedDate": null,
         "status": null
       },
@@ -67255,7 +67204,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:29.257070+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:03.809791+00:00",
       "providerMetadata": {
         "id": "liquid/lfm-3-1.7b:free",
         "canonical_slug": "liquid/lfm-3-1.7b-20261106",
@@ -67350,113 +67299,11 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-11-07T05:42:39.442982+00:00",
-        "lastSeen": "2026-12-09T10:58:29.257070+00:00",
+        "lastSeen": "2026-12-10T14:12:03.809791+00:00",
         "removedDate": null,
         "status": null
       },
       "canonicalId": "offering:openrouter:liquid/lfm-3-1.7b:free",
-      "identityStatus": "unresolved",
-      "identityEvidence": null
-    },
-    {
-      "providerId": "openrouter",
-      "modelId": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "eligibility": "eligible",
-      "eligibilityReason": "declared_text_output",
-      "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:29.257070+00:00",
-      "providerMetadata": {
-        "id": "particle-ai/particle-1:free",
-        "canonical_slug": "particle-ai/particle-1-20261027",
-        "hugging_face_id": null,
-        "is_open_weight": false,
-        "name": "Particle AI: Particle-1 (free)",
-        "created": 1793207893,
-        "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-        "context_length": 1048576,
-        "architecture": {
-          "modality": "text+image->text",
-          "input_modalities": [
-            "text",
-            "image"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "tokenizer": "Other",
-          "instruct_type": null
-        },
-        "pricing": {
-          "prompt": "0",
-          "completion": "0"
-        },
-        "top_provider": {
-          "context_length": 1048576,
-          "max_completion_tokens": 943718,
-          "is_moderated": false
-        },
-        "per_request_limits": null,
-        "supported_parameters": [
-          "frequency_penalty",
-          "include_reasoning",
-          "logit_bias",
-          "logprobs",
-          "max_tokens",
-          "min_p",
-          "presence_penalty",
-          "reasoning",
-          "reasoning_effort",
-          "repetition_penalty",
-          "response_format",
-          "seed",
-          "stop",
-          "structured_outputs",
-          "temperature",
-          "tool_choice",
-          "tools",
-          "top_k",
-          "top_logprobs",
-          "top_p"
-        ],
-        "default_parameters": {},
-        "supported_voices": null,
-        "knowledge_cutoff": null,
-        "expiration_date": null,
-        "links": {
-          "details": "/api/v1/models/particle-ai/particle-1-20261027/endpoints"
-        },
-        "endpoints": [
-          "/api/v1/chat/completions",
-          "/api/v1/completions",
-          "/api/v1/messages",
-          "/api/v1/responses"
-        ],
-        "reasoning": {
-          "mandatory": false,
-          "default_enabled": true,
-          "supported_efforts": [
-            "max",
-            "xhigh",
-            "high",
-            "medium",
-            "low",
-            "minimal",
-            "none"
-          ],
-          "default_effort": "high"
-        },
-        "benchmarks": null,
-        "curated_benchmarks": null,
-        "swe_bench_score": null,
-        "swe_bench_tier": null,
-        "presence": "active",
-        "firstSeen": "2026-11-13T06:19:46.905996+00:00",
-        "lastSeen": "2026-12-09T10:58:29.257070+00:00",
-        "removedDate": null,
-        "status": null
-      },
-      "canonicalId": "offering:openrouter:particle-ai/particle-1:free",
       "identityStatus": "unresolved",
       "identityEvidence": null
     },
@@ -67467,7 +67314,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:29.257070+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:03.809791+00:00",
       "providerMetadata": {
         "id": "nvidia/nemotron-3.5-super-vl:free",
         "canonical_slug": "nvidia/nemotron-3.5-super-vl-20261015",
@@ -67530,29 +67377,29 @@
             {
               "arena": "agents",
               "category": "codetovideo",
-              "elo": 906,
-              "win_rate": 20.9,
+              "elo": 905,
+              "win_rate": 20.7,
               "rank": 36
             },
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1087,
-              "win_rate": 35.4,
+              "elo": 1092,
+              "win_rate": 36.1,
               "rank": 46
             },
             {
               "arena": "models",
               "category": "3d",
-              "elo": 1069,
-              "win_rate": 26,
+              "elo": 1064,
+              "win_rate": 25.6,
               "rank": 101
             },
             {
               "arena": "models",
               "category": "codecategories",
               "elo": 1187,
-              "win_rate": 31.4,
+              "win_rate": 31.3,
               "rank": 96
             },
             {
@@ -67565,30 +67412,30 @@
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1061,
-              "win_rate": 26.4,
+              "elo": 1060,
+              "win_rate": 26.3,
               "rank": 108
             },
             {
               "arena": "models",
               "category": "svg",
-              "elo": 1116,
-              "win_rate": 25.9,
+              "elo": 1115,
+              "win_rate": 25.8,
               "rank": 79
             },
             {
               "arena": "models",
               "category": "uicomponent",
-              "elo": 1127,
+              "elo": 1128,
               "win_rate": 31.2,
-              "rank": 93
+              "rank": 90
             },
             {
               "arena": "models",
               "category": "website",
-              "elo": 1204,
-              "win_rate": 34.3,
-              "rank": 95
+              "elo": 1202,
+              "win_rate": 34.1,
+              "rank": 97
             }
           ],
           "artificial_analysis": {
@@ -67615,7 +67462,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-16T04:15:42.260496+00:00",
-        "lastSeen": "2026-12-09T10:58:29.257070+00:00",
+        "lastSeen": "2026-12-10T14:12:03.809791+00:00",
         "removedDate": null,
         "status": null
       },
@@ -67630,7 +67477,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:29.257070+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:03.809791+00:00",
       "providerMetadata": {
         "id": "nvidia/nemotron-3.5-lightning:free",
         "canonical_slug": "nvidia/nemotron-3.5-lightning-20260807",
@@ -67710,7 +67557,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-        "lastSeen": "2026-12-09T10:58:29.257070+00:00",
+        "lastSeen": "2026-12-10T14:12:03.809791+00:00",
         "removedDate": null,
         "status": null
       },
@@ -67733,7 +67580,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:29.257070+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:03.809791+00:00",
       "providerMetadata": {
         "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "canonical_slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
@@ -67800,16 +67647,16 @@
             {
               "arena": "agents",
               "category": "pdf",
-              "elo": 1115,
-              "win_rate": 37.6,
-              "rank": 43
+              "elo": 1120,
+              "win_rate": 38,
+              "rank": 42
             },
             {
               "arena": "agents",
               "category": "spreadsheet",
-              "elo": 1160,
+              "elo": 1154,
               "win_rate": 47.6,
-              "rank": 20
+              "rank": 23
             },
             {
               "arena": "models",
@@ -67821,14 +67668,14 @@
             {
               "arena": "models",
               "category": "asciiart",
-              "elo": 1088,
+              "elo": 1085,
               "win_rate": 39.2,
-              "rank": 67
+              "rank": 65
             },
             {
               "arena": "models",
               "category": "codecategories",
-              "elo": 1182,
+              "elo": 1183,
               "win_rate": 34.9,
               "rank": 101
             },
@@ -67836,14 +67683,14 @@
               "arena": "models",
               "category": "dataviz",
               "elo": 1135,
-              "win_rate": 37.5,
+              "win_rate": 37.6,
               "rank": 94
             },
             {
               "arena": "models",
               "category": "gamedev",
-              "elo": 1098,
-              "win_rate": 34.3,
+              "elo": 1097,
+              "win_rate": 34.4,
               "rank": 95
             },
             {
@@ -67863,9 +67710,9 @@
             {
               "arena": "models",
               "category": "website",
-              "elo": 1178,
-              "win_rate": 34.3,
-              "rank": 105
+              "elo": 1180,
+              "win_rate": 34.5,
+              "rank": 104
             }
           ],
           "artificial_analysis": {
@@ -67900,7 +67747,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-        "lastSeen": "2026-12-09T10:58:29.257070+00:00",
+        "lastSeen": "2026-12-10T14:12:03.809791+00:00",
         "removedDate": null,
         "status": null
       },
@@ -67923,7 +67770,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:29.257070+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:03.809791+00:00",
       "providerMetadata": {
         "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
         "canonical_slug": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428",
@@ -68015,7 +67862,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-        "lastSeen": "2026-12-09T10:58:29.257070+00:00",
+        "lastSeen": "2026-12-10T14:12:03.809791+00:00",
         "removedDate": null,
         "status": null
       },
@@ -68038,7 +67885,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:29.257070+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:03.809791+00:00",
       "providerMetadata": {
         "id": "google/gemma-4-26b-a4b-it:free",
         "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -68126,7 +67973,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-        "lastSeen": "2026-12-09T10:58:29.257070+00:00",
+        "lastSeen": "2026-12-10T14:12:03.809791+00:00",
         "removedDate": null,
         "status": null
       },
@@ -68149,7 +67996,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:29.257070+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:03.809791+00:00",
       "providerMetadata": {
         "id": "google/gemma-4-31b-it:free",
         "canonical_slug": "google/gemma-4-31b-it-20260402",
@@ -68240,7 +68087,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-        "lastSeen": "2026-12-09T10:58:29.257070+00:00",
+        "lastSeen": "2026-12-10T14:12:03.809791+00:00",
         "removedDate": null,
         "status": null
       },
@@ -68263,7 +68110,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:29.959850+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:03.897858+00:00",
       "providerMetadata": {
         "api": "chat",
         "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -68325,7 +68172,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:07.534784+00:00",
-        "lastSeen": "2026-12-09T10:58:29.959850+00:00",
+        "lastSeen": "2026-12-10T14:12:03.897858+00:00",
         "removedDate": null,
         "status": null
       },
@@ -68350,7 +68197,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:29.959850+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:03.897858+00:00",
       "providerMetadata": {
         "api": "chat",
         "id": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -68412,7 +68259,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:07.534784+00:00",
-        "lastSeen": "2026-12-09T10:58:29.959850+00:00",
+        "lastSeen": "2026-12-10T14:12:03.897858+00:00",
         "removedDate": null,
         "status": null
       },
@@ -68437,7 +68284,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:29.959850+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:03.897858+00:00",
       "providerMetadata": {
         "api": "chat",
         "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
@@ -68499,7 +68346,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:07.534784+00:00",
-        "lastSeen": "2026-12-09T10:58:29.959850+00:00",
+        "lastSeen": "2026-12-10T14:12:03.897858+00:00",
         "removedDate": null,
         "status": null
       },
@@ -68524,7 +68371,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:29.959850+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:03.897858+00:00",
       "providerMetadata": {
         "api": "chat",
         "id": "google/gemma-4-31b-it",
@@ -68582,7 +68429,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:07.534784+00:00",
-        "lastSeen": "2026-12-09T10:58:29.959850+00:00",
+        "lastSeen": "2026-12-10T14:12:03.897858+00:00",
         "removedDate": null,
         "status": null
       },
@@ -68607,7 +68454,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:30.160710+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.221624+00:00",
       "providerMetadata": {
         "id": "gemma-4-26b-a4b-it-chimerax:free",
         "name": "Gemma 4 26b A4b It Chimerax (Free)",
@@ -68662,7 +68509,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:07.623238+00:00",
-        "lastSeen": "2026-12-09T10:58:30.160710+00:00",
+        "lastSeen": "2026-12-10T14:12:04.221624+00:00",
         "removedDate": null,
         "status": null
       },
@@ -68682,7 +68529,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:30.160710+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.221624+00:00",
       "providerMetadata": {
         "id": "gemma-4-26b-a4b-it-darksoul:free",
         "name": "Gemma 4 26b A4b It Darksoul (Free)",
@@ -68737,7 +68584,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:07.623238+00:00",
-        "lastSeen": "2026-12-09T10:58:30.160710+00:00",
+        "lastSeen": "2026-12-10T14:12:04.221624+00:00",
         "removedDate": null,
         "status": null
       },
@@ -68757,7 +68604,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:30.160710+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.221624+00:00",
       "providerMetadata": {
         "id": "gemma-4-26b-a4b-it-luminous:free",
         "name": "Gemma 4 26b A4b It Luminous (Free)",
@@ -68812,7 +68659,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:07.623238+00:00",
-        "lastSeen": "2026-12-09T10:58:30.160710+00:00",
+        "lastSeen": "2026-12-10T14:12:04.221624+00:00",
         "removedDate": null,
         "status": null
       },
@@ -68832,7 +68679,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:30.160710+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.221624+00:00",
       "providerMetadata": {
         "id": "gemma-4-26b-a4b-it-moonlight:free",
         "name": "Gemma 4 26b A4b It Moonlight (Free)",
@@ -68887,7 +68734,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:07.623238+00:00",
-        "lastSeen": "2026-12-09T10:58:30.160710+00:00",
+        "lastSeen": "2026-12-10T14:12:04.221624+00:00",
         "removedDate": null,
         "status": null
       },
@@ -68907,7 +68754,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:30.160710+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.221624+00:00",
       "providerMetadata": {
         "id": "gemma-4-26b-a4b-it-musica:free",
         "name": "Gemma 4 26b A4b It Musica (Free)",
@@ -68962,7 +68809,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:07.623238+00:00",
-        "lastSeen": "2026-12-09T10:58:30.160710+00:00",
+        "lastSeen": "2026-12-10T14:12:04.221624+00:00",
         "removedDate": null,
         "status": null
       },
@@ -68982,7 +68829,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:30.160710+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.221624+00:00",
       "providerMetadata": {
         "id": "gemma-4-26b-a4b-it-meromero:free",
         "name": "Gemma 4 26B A4B IT MeroMero (Free)",
@@ -69037,7 +68884,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:07.623238+00:00",
-        "lastSeen": "2026-12-09T10:58:30.160710+00:00",
+        "lastSeen": "2026-12-10T14:12:04.221624+00:00",
         "removedDate": null,
         "status": null
       },
@@ -69818,7 +69665,7 @@
       "name": "fastino/gliner2-pii",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "fastino/gliner2-pii",
@@ -69845,7 +69692,7 @@
       "name": "minimaxai/minimax-m3.1-flash",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "minimaxai/minimax-m3.1-flash",
@@ -69872,7 +69719,7 @@
       "name": "mistralai/mistral-large-4-1t-a52b",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "mistralai/mistral-large-4-1t-a52b",
@@ -69899,7 +69746,7 @@
       "name": "moonshotai/kimi-k3.1-pro",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "moonshotai/kimi-k3.1-pro",
@@ -69931,7 +69778,7 @@
       "name": "nvidia/ising-calibration-1.5-31b",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "nvidia/ising-calibration-1.5-31b",
@@ -69958,7 +69805,7 @@
       "name": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
@@ -69985,7 +69832,7 @@
       "name": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
@@ -70017,7 +69864,7 @@
       "name": "nvidia/nemotron-3-ultra-550b-a55b",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -70049,7 +69896,7 @@
       "name": "nvidia/nemotron-3.5-bolt-e4b",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "nvidia/nemotron-3.5-bolt-e4b",
@@ -70076,7 +69923,7 @@
       "name": "nvidia/nemotron-3.5-content-safety",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "nvidia/nemotron-3.5-content-safety",
@@ -70103,7 +69950,7 @@
       "name": "nvidia/nemotron-3.5-embed-1b",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "nvidia/nemotron-3.5-embed-1b",
@@ -70130,7 +69977,7 @@
       "name": "nvidia/nemotron-3.5-embed-8b",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "nvidia/nemotron-3.5-embed-8b",
@@ -70157,7 +70004,7 @@
       "name": "nvidia/nemotron-3.5-lightning-30b-a3b",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -70189,7 +70036,7 @@
       "name": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
@@ -70216,7 +70063,7 @@
       "name": "nvidia/riva-translate-4b-instruct-v2",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "nvidia/riva-translate-4b-instruct-v2",
@@ -70243,7 +70090,7 @@
       "name": "perplexity-ai/pplx-decider-v1.3",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "supported_endpoints": [
@@ -70274,7 +70121,7 @@
       "name": "poolside/laguna-xs-2.1",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "poolside/laguna-xs-2.1",
@@ -70307,7 +70154,7 @@
       "name": "stepfun-ai/step-5-preview",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "stepfun-ai/step-5-preview",
@@ -70334,7 +70181,7 @@
       "name": "thinkingmachines/inkling-2-small",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "thinkingmachines/inkling-2-small",
@@ -70361,7 +70208,7 @@
       "name": "z-ai/glm-5.3-flash",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
+      "providerStatus": "failed",
       "providerUpdatedAt": "2026-12-09T10:58:30.694701+00:00",
       "providerMetadata": {
         "id": "z-ai/glm-5.3-flash",
@@ -70390,12 +70237,71 @@
     },
     {
       "providerId": "groq",
+      "modelId": "allam-2-7b",
+      "name": "ALLaM-2-7b",
+      "eligibility": "eligible",
+      "eligibilityReason": "declared_text_output",
+      "providerStatus": "success",
+      "providerUpdatedAt": "2026-12-10T14:12:04.567312+00:00",
+      "providerMetadata": {
+        "id": "allam-2-7b",
+        "object": "model",
+        "created": 1737672203,
+        "owned_by": "SDAIA",
+        "active": true,
+        "context_window": 4096,
+        "public_apps": null,
+        "max_completion_tokens": 4096,
+        "hugging_face_id": "ALLaM-AI/ALLaM-2.0-7B-Instruct",
+        "name": "ALLaM-2-7b",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "context_length": 4096,
+        "max_output_length": 4096,
+        "supported_sampling_parameters": [
+          "temperature",
+          "top_p",
+          "stop",
+          "seed",
+          "max_tokens"
+        ],
+        "supported_features": [
+          "json_mode"
+        ],
+        "benchmarks": null,
+        "curated_benchmarks": null,
+        "swe_bench_score": null,
+        "swe_bench_tier": null,
+        "presence": "active",
+        "firstSeen": "2026-10-01T12:22:09.047123+00:00",
+        "lastSeen": "2026-12-10T14:12:04.567312+00:00",
+        "removedDate": null,
+        "status": null
+      },
+      "canonicalId": "hf:ALLaM-AI/ALLaM-2.0-7B-Instruct",
+      "identityStatus": "established",
+      "identityEvidence": {
+        "providerId": "groq",
+        "modelId": "allam-2-7b",
+        "expectedMetadata": {
+          "hugging_face_id": "ALLaM-AI/ALLaM-2.0-7B-Instruct"
+        },
+        "evidence": "https://api.groq.com/openai/v1/models declares hugging_face_id=ALLaM-AI/ALLaM-2.0-7B-Instruct; https://huggingface.co/ALLaM-AI/ALLaM-2.0-7B-Instruct.",
+        "canonicalId": "hf:ALLaM-AI/ALLaM-2.0-7B-Instruct"
+      }
+    },
+    {
+      "providerId": "groq",
       "modelId": "openai/gpt-oss-120b",
       "name": "GPT OSS 120B",
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:30.958817+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.567312+00:00",
       "providerMetadata": {
         "model_card": "https://openai.com/index/gpt-oss-model-card",
         "id": "openai/gpt-oss-120b",
@@ -70456,7 +70362,7 @@
         "swe_bench_tier": "B",
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:09.047123+00:00",
-        "lastSeen": "2026-12-09T10:58:30.958817+00:00",
+        "lastSeen": "2026-12-10T14:12:04.567312+00:00",
         "removedDate": null,
         "status": null
       },
@@ -70479,7 +70385,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:30.958817+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.567312+00:00",
       "providerMetadata": {
         "model_card": "https://openai.com/index/gpt-oss-model-card",
         "id": "openai/gpt-oss-20b",
@@ -70534,7 +70440,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:09.047123+00:00",
-        "lastSeen": "2026-12-09T10:58:30.958817+00:00",
+        "lastSeen": "2026-12-10T14:12:04.567312+00:00",
         "removedDate": null,
         "status": null
       },
@@ -70557,7 +70463,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:30.958817+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.567312+00:00",
       "providerMetadata": {
         "id": "qwen/qwen3.8-27b",
         "object": "model",
@@ -70610,7 +70516,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:09.047123+00:00",
-        "lastSeen": "2026-12-09T10:58:30.958817+00:00",
+        "lastSeen": "2026-12-10T14:12:04.567312+00:00",
         "removedDate": null,
         "status": null
       },
@@ -70625,71 +70531,12 @@
     },
     {
       "providerId": "groq",
-      "modelId": "allam-2-7b",
-      "name": "ALLaM-2-7b",
-      "eligibility": "eligible",
-      "eligibilityReason": "declared_text_output",
-      "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:30.958817+00:00",
-      "providerMetadata": {
-        "id": "allam-2-7b",
-        "object": "model",
-        "created": 1737672203,
-        "owned_by": "SDAIA",
-        "active": true,
-        "context_window": 4096,
-        "public_apps": null,
-        "max_completion_tokens": 4096,
-        "hugging_face_id": "ALLaM-AI/ALLaM-2.0-7B-Instruct",
-        "name": "ALLaM-2-7b",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "context_length": 4096,
-        "max_output_length": 4096,
-        "supported_sampling_parameters": [
-          "temperature",
-          "top_p",
-          "stop",
-          "seed",
-          "max_tokens"
-        ],
-        "supported_features": [
-          "json_mode"
-        ],
-        "benchmarks": null,
-        "curated_benchmarks": null,
-        "swe_bench_score": null,
-        "swe_bench_tier": null,
-        "presence": "active",
-        "firstSeen": "2026-10-01T12:22:09.047123+00:00",
-        "lastSeen": "2026-12-09T10:58:30.958817+00:00",
-        "removedDate": null,
-        "status": null
-      },
-      "canonicalId": "hf:ALLaM-AI/ALLaM-2.0-7B-Instruct",
-      "identityStatus": "established",
-      "identityEvidence": {
-        "providerId": "groq",
-        "modelId": "allam-2-7b",
-        "expectedMetadata": {
-          "hugging_face_id": "ALLaM-AI/ALLaM-2.0-7B-Instruct"
-        },
-        "evidence": "https://api.groq.com/openai/v1/models declares hugging_face_id=ALLaM-AI/ALLaM-2.0-7B-Instruct; https://huggingface.co/ALLaM-AI/ALLaM-2.0-7B-Instruct.",
-        "canonicalId": "hf:ALLaM-AI/ALLaM-2.0-7B-Instruct"
-      }
-    },
-    {
-      "providerId": "groq",
       "modelId": "openai/gpt-oss-safeguard-20b",
       "name": "Safety GPT OSS 20B",
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:30.958817+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.567312+00:00",
       "providerMetadata": {
         "model_card": "openai/gpt-oss-safeguard-20b",
         "id": "openai/gpt-oss-safeguard-20b",
@@ -70744,7 +70591,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:09.047123+00:00",
-        "lastSeen": "2026-12-09T10:58:30.958817+00:00",
+        "lastSeen": "2026-12-10T14:12:04.567312+00:00",
         "removedDate": null,
         "status": null
       },
@@ -70759,7 +70606,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:31.118302+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.636856+00:00",
       "providerMetadata": {
         "id": "nemotron-3-ultra",
         "object": "model",
@@ -70771,7 +70618,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:09.101984+00:00",
-        "lastSeen": "2026-12-09T10:58:31.118302+00:00",
+        "lastSeen": "2026-12-10T14:12:04.636856+00:00",
         "removedDate": null,
         "status": null
       },
@@ -70786,7 +70633,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:31.118302+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.636856+00:00",
       "providerMetadata": {
         "id": "beam",
         "object": "model",
@@ -70798,38 +70645,11 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-25T04:23:38.921977+00:00",
-        "lastSeen": "2026-12-09T10:58:31.118302+00:00",
+        "lastSeen": "2026-12-10T14:12:04.636856+00:00",
         "removedDate": null,
         "status": null
       },
       "canonicalId": "offering:ollama-cloud:beam",
-      "identityStatus": "unresolved",
-      "identityEvidence": null
-    },
-    {
-      "providerId": "ollama-cloud",
-      "modelId": "nemotron-3-super",
-      "name": "nemotron-3-super",
-      "eligibility": "uncertain",
-      "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:31.118302+00:00",
-      "providerMetadata": {
-        "id": "nemotron-3-super",
-        "object": "model",
-        "created": 1773187200,
-        "owned_by": "ollama",
-        "benchmarks": null,
-        "curated_benchmarks": null,
-        "swe_bench_score": null,
-        "swe_bench_tier": null,
-        "presence": "active",
-        "firstSeen": "2026-10-01T12:22:09.101984+00:00",
-        "lastSeen": "2026-12-09T10:58:31.118302+00:00",
-        "removedDate": null,
-        "status": null
-      },
-      "canonicalId": "offering:ollama-cloud:nemotron-3-super",
       "identityStatus": "unresolved",
       "identityEvidence": null
     },
@@ -70840,7 +70660,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:31.118302+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.636856+00:00",
       "providerMetadata": {
         "id": "gpt-oss:120b",
         "object": "model",
@@ -70852,7 +70672,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:09.101984+00:00",
-        "lastSeen": "2026-12-09T10:58:31.118302+00:00",
+        "lastSeen": "2026-12-10T14:12:04.636856+00:00",
         "removedDate": null,
         "status": null
       },
@@ -70867,7 +70687,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:31.118302+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.636856+00:00",
       "providerMetadata": {
         "id": "gemma4:31b",
         "object": "model",
@@ -70879,11 +70699,38 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:09.101984+00:00",
-        "lastSeen": "2026-12-09T10:58:31.118302+00:00",
+        "lastSeen": "2026-12-10T14:12:04.636856+00:00",
         "removedDate": null,
         "status": null
       },
       "canonicalId": "offering:ollama-cloud:gemma4:31b",
+      "identityStatus": "unresolved",
+      "identityEvidence": null
+    },
+    {
+      "providerId": "ollama-cloud",
+      "modelId": "nemotron-3-super",
+      "name": "nemotron-3-super",
+      "eligibility": "uncertain",
+      "eligibilityReason": "generation_capability_not_declared",
+      "providerStatus": "success",
+      "providerUpdatedAt": "2026-12-10T14:12:04.636856+00:00",
+      "providerMetadata": {
+        "id": "nemotron-3-super",
+        "object": "model",
+        "created": 1773187200,
+        "owned_by": "ollama",
+        "benchmarks": null,
+        "curated_benchmarks": null,
+        "swe_bench_score": null,
+        "swe_bench_tier": null,
+        "presence": "active",
+        "firstSeen": "2026-10-01T12:22:09.101984+00:00",
+        "lastSeen": "2026-12-10T14:12:04.636856+00:00",
+        "removedDate": null,
+        "status": null
+      },
+      "canonicalId": "offering:ollama-cloud:nemotron-3-super",
       "identityStatus": "unresolved",
       "identityEvidence": null
     },
@@ -70894,7 +70741,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:31.118302+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.636856+00:00",
       "providerMetadata": {
         "id": "gpt-oss:20b",
         "object": "model",
@@ -70906,7 +70753,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:09.101984+00:00",
-        "lastSeen": "2026-12-09T10:58:31.118302+00:00",
+        "lastSeen": "2026-12-10T14:12:04.636856+00:00",
         "removedDate": null,
         "status": null
       },
@@ -70921,7 +70768,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "fe8904cf-e20e-4884-b829-ed7cec0a01cb",
         "source": 1,
@@ -70960,7 +70807,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -70975,7 +70822,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "f9f2250b-1048-4a52-9910-d0bf976616a1",
         "source": 1,
@@ -71046,7 +70893,7 @@
         "swe_bench_tier": "B",
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -71067,7 +70914,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "d27e5c9c-9bbb-41b7-9ef9-6beceeeb07ef",
         "source": 1,
@@ -71106,7 +70953,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-11-19T07:04:08.738264+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -71121,7 +70968,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "c58c317b-0c15-4bda-abb6-93e275f282d9",
         "source": 1,
@@ -71150,7 +70997,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -71171,7 +71018,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "bf419b23-844f-4a2c-8111-89dbd63152eb",
         "source": 1,
@@ -71204,7 +71051,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -71225,7 +71072,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "87f39d62-116c-4b26-b2cd-562a9ba01f2f",
         "source": 1,
@@ -71272,7 +71119,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-02T03:35:33.068300+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -71287,7 +71134,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "86b3e51a-4b05-43fa-a403-0f27821919d2",
         "source": 1,
@@ -71342,7 +71189,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -71363,7 +71210,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "7a143886-c9bb-4a1c-be95-377b1973bc3b",
         "source": 1,
@@ -71415,7 +71262,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -71436,7 +71283,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "7952d0cc-cb00-4e10-be02-667565c2ee0f",
         "source": 1,
@@ -71465,7 +71312,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -71486,7 +71333,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "6b0b79c1-25e6-4498-bb62-5161df39f0ef",
         "source": 1,
@@ -71525,7 +71372,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-20T04:33:28.532117+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -71540,7 +71387,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "56482a5b-020e-488d-9c56-11a3ed40719c",
         "source": 1,
@@ -71573,7 +71420,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -71594,7 +71441,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "543fea3d-dcff-4c3b-af79-b83f601aa1cb",
         "source": 1,
@@ -71633,7 +71480,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-10T05:34:18.663795+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -71648,7 +71495,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "51b71d5b-8bc0-4489-a107-95e542b69914",
         "source": 1,
@@ -71692,7 +71539,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -71713,7 +71560,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "41ca173f-72d5-4420-8915-49e835d2676e",
         "source": 1,
@@ -71753,7 +71600,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -71774,7 +71621,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "328adb49-4a7d-43e3-a2d5-802ae8100fe7",
         "source": 1,
@@ -71846,7 +71693,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -71867,7 +71714,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "31690291-ebdc-4f98-bcfc-a44844e215b7",
         "source": 1,
@@ -71915,7 +71762,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -71936,7 +71783,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "2cbc033b-ded8-4e02-bbb2-47cf05d5cfe5",
         "source": 1,
@@ -71988,7 +71835,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -72009,7 +71856,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "2b2b6dfb-2cd0-433f-802c-533d40508d9b",
         "source": 1,
@@ -72038,7 +71885,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-16T04:15:46.868795+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -72053,7 +71900,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "22338608-b54d-4f04-884e-ab06f3dbbf3e",
         "source": 1,
@@ -72131,7 +71978,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -72152,7 +71999,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "188a4e1e-253e-46d0-9616-0bf8c149763f",
         "source": 1,
@@ -72217,7 +72064,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -72238,7 +72085,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "1161560b-87f9-4795-afb3-a905cf21bcf8",
         "source": 1,
@@ -72282,7 +72129,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -72297,7 +72144,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "06455e78-19f7-487b-93cd-c05a3dd07813",
         "source": 1,
@@ -72353,7 +72200,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -72374,7 +72221,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "059de3ad-d350-4cb6-8b31-e4f34847d10a",
         "source": 1,
@@ -72421,7 +72268,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-02T03:35:33.068300+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -72436,7 +72283,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "0446c408-a932-495f-9ab6-9744760dbbe8",
         "source": 1,
@@ -72456,7 +72303,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-11-13T06:19:50.136189+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -72471,7 +72318,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.637940+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.842416+00:00",
       "providerMetadata": {
         "id": "GLM-4.7-Flash",
         "object": "model",
@@ -72485,7 +72332,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.310670+00:00",
-        "lastSeen": "2026-12-09T10:58:32.637940+00:00",
+        "lastSeen": "2026-12-10T14:12:05.842416+00:00",
         "removedDate": null,
         "status": null
       },
@@ -72500,7 +72347,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.637940+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.842416+00:00",
       "providerMetadata": {
         "id": "GLM-4.5-Flash",
         "object": "model",
@@ -72514,7 +72361,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.310670+00:00",
-        "lastSeen": "2026-12-09T10:58:32.637940+00:00",
+        "lastSeen": "2026-12-10T14:12:05.842416+00:00",
         "removedDate": null,
         "status": null
       },
@@ -72529,7 +72376,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.637940+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.842416+00:00",
       "providerMetadata": {
         "id": "GLM-4.6V-Flash",
         "object": "model",
@@ -72543,7 +72390,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.310670+00:00",
-        "lastSeen": "2026-12-09T10:58:32.637940+00:00",
+        "lastSeen": "2026-12-10T14:12:05.842416+00:00",
         "removedDate": null,
         "status": null
       },
@@ -72558,7 +72405,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.806103+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.269009+00:00",
       "providerMetadata": {
         "id": "orcarouter/free",
         "object": "model",
@@ -72579,7 +72426,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:11.042004+00:00",
-        "lastSeen": "2026-12-09T10:58:32.806103+00:00",
+        "lastSeen": "2026-12-10T14:12:06.269009+00:00",
         "removedDate": null,
         "status": null
       },
@@ -72594,7 +72441,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.806103+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.269009+00:00",
       "providerMetadata": {
         "id": "deepseek/deepseek-v4-flash-free",
         "object": "model",
@@ -72617,7 +72464,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:11.042004+00:00",
-        "lastSeen": "2026-12-09T10:58:32.806103+00:00",
+        "lastSeen": "2026-12-10T14:12:06.269009+00:00",
         "removedDate": null,
         "status": null
       },
@@ -72637,7 +72484,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.806103+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.269009+00:00",
       "providerMetadata": {
         "id": "deepseek/deepseek-v4.1-flash-free",
         "object": "model",
@@ -72663,7 +72510,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-18T04:13:46.849072+00:00",
-        "lastSeen": "2026-12-09T10:58:32.806103+00:00",
+        "lastSeen": "2026-12-10T14:12:06.269009+00:00",
         "removedDate": null,
         "status": null
       },
@@ -72678,7 +72525,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.806103+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.269009+00:00",
       "providerMetadata": {
         "id": "tencent/hy3-free",
         "object": "model",
@@ -72696,7 +72543,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:11.042004+00:00",
-        "lastSeen": "2026-12-09T10:58:32.806103+00:00",
+        "lastSeen": "2026-12-10T14:12:06.269009+00:00",
         "removedDate": null,
         "status": null
       },
@@ -72716,7 +72563,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.806103+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.269009+00:00",
       "providerMetadata": {
         "id": "tencent/hy4-preview-free",
         "object": "model",
@@ -72734,7 +72581,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:11.042004+00:00",
-        "lastSeen": "2026-12-09T10:58:32.806103+00:00",
+        "lastSeen": "2026-12-10T14:12:06.269009+00:00",
         "removedDate": null,
         "status": null
       },
@@ -72754,7 +72601,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.806103+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.269009+00:00",
       "providerMetadata": {
         "id": "z-ai/glm-5.3-flash-free",
         "object": "model",
@@ -72779,7 +72626,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:11.042004+00:00",
-        "lastSeen": "2026-12-09T10:58:32.806103+00:00",
+        "lastSeen": "2026-12-10T14:12:06.269009+00:00",
         "removedDate": null,
         "status": null
       },
@@ -72799,7 +72646,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.938094+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.613573+00:00",
       "providerMetadata": {
         "id": "kilo-auto/free",
         "name": "Auto Free",
@@ -72844,6 +72691,7 @@
         "mayTrainOnYourPrompts": true,
         "autoRouting": {
           "models": [
+            "meta/muse-ember-1.1:free",
             "nvidia/nemotron-3-ultra-550b-a55b:free",
             "nvidia/nemotron-3.5-super-vl:free",
             "reflection/beam-contributor"
@@ -72855,7 +72703,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:11.544687+00:00",
-        "lastSeen": "2026-12-09T10:58:32.938094+00:00",
+        "lastSeen": "2026-12-10T14:12:06.613573+00:00",
         "removedDate": null,
         "status": null
       },
@@ -72870,7 +72718,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.938094+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.613573+00:00",
       "providerMetadata": {
         "id": "meta/muse-ember-1.1:free",
         "name": "Meta: Muse Ember 1.1 (free)",
@@ -72985,7 +72833,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-12-09T10:58:32.938094+00:00",
-        "lastSeen": "2026-12-09T10:58:32.938094+00:00",
+        "lastSeen": "2026-12-10T14:12:06.613573+00:00",
         "removedDate": null,
         "status": null
       },
@@ -73000,7 +72848,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.938094+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.613573+00:00",
       "providerMetadata": {
         "id": "recursive/flint-v1.1:free",
         "name": "Recursive: Flint 1.1 (free)",
@@ -73064,7 +72912,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-12-04T00:51:58.193459+00:00",
-        "lastSeen": "2026-12-09T10:58:32.938094+00:00",
+        "lastSeen": "2026-12-10T14:12:06.613573+00:00",
         "removedDate": null,
         "status": null
       },
@@ -73079,7 +72927,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.938094+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.613573+00:00",
       "providerMetadata": {
         "id": "scaledown/toolcall:free",
         "name": "ScaleDown: Toolcall (free)",
@@ -73124,7 +72972,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-12-01T15:44:47.700812+00:00",
-        "lastSeen": "2026-12-09T10:58:32.938094+00:00",
+        "lastSeen": "2026-12-10T14:12:06.613573+00:00",
         "removedDate": null,
         "status": null
       },
@@ -73139,7 +72987,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.938094+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.613573+00:00",
       "providerMetadata": {
         "id": "liquid/lfm-3-1.7b:free",
         "name": "LiquidAI: LFM3-1.7B (free)",
@@ -73211,149 +73059,11 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-11-07T05:42:44.218449+00:00",
-        "lastSeen": "2026-12-09T10:58:32.938094+00:00",
+        "lastSeen": "2026-12-10T14:12:06.613573+00:00",
         "removedDate": null,
         "status": null
       },
       "canonicalId": "offering:kilo:liquid/lfm-3-1.7b:free",
-      "identityStatus": "unresolved",
-      "identityEvidence": null
-    },
-    {
-      "providerId": "kilo",
-      "modelId": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "eligibility": "eligible",
-      "eligibilityReason": "declared_text_output",
-      "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.938094+00:00",
-      "providerMetadata": {
-        "id": "particle-ai/particle-1:free",
-        "name": "Particle AI: Particle-1 (free)",
-        "created": 1793207893,
-        "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-        "architecture": {
-          "modality": "text+image->text",
-          "input_modalities": [
-            "text",
-            "image"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "tokenizer": "Other"
-        },
-        "top_provider": {
-          "is_moderated": false,
-          "context_length": 1048576,
-          "max_completion_tokens": 943718
-        },
-        "pricing": {
-          "prompt": "0",
-          "completion": "0",
-          "discount": 0
-        },
-        "context_length": 1048576,
-        "per_request_limits": null,
-        "supported_parameters": [
-          "frequency_penalty",
-          "include_reasoning",
-          "logit_bias",
-          "logprobs",
-          "max_tokens",
-          "min_p",
-          "presence_penalty",
-          "reasoning",
-          "reasoning_effort",
-          "repetition_penalty",
-          "response_format",
-          "seed",
-          "stop",
-          "structured_outputs",
-          "temperature",
-          "tool_choice",
-          "tools",
-          "top_k",
-          "top_logprobs",
-          "top_p"
-        ],
-        "expiration_date": null,
-        "inference_provider_ids": [
-          "particle-ai"
-        ],
-        "isFree": true,
-        "mayTrainOnYourPrompts": true,
-        "opencode": {
-          "variants": {
-            "none": {
-              "reasoning": {
-                "enabled": false,
-                "effort": "none"
-              }
-            },
-            "minimal": {
-              "reasoning": {
-                "enabled": true,
-                "effort": "minimal"
-              }
-            },
-            "low": {
-              "reasoning": {
-                "enabled": true,
-                "effort": "low"
-              }
-            },
-            "medium": {
-              "reasoning": {
-                "enabled": true,
-                "effort": "medium"
-              }
-            },
-            "high": {
-              "reasoning": {
-                "enabled": true,
-                "effort": "high"
-              }
-            },
-            "xhigh": {
-              "reasoning": {
-                "enabled": true,
-                "effort": "xhigh"
-              }
-            },
-            "max": {
-              "reasoning": {
-                "enabled": true,
-                "effort": "max"
-              }
-            }
-          },
-          "reasoning_options": [
-            {
-              "type": "effort",
-              "values": [
-                "none",
-                "minimal",
-                "low",
-                "medium",
-                "high",
-                "xhigh",
-                "max"
-              ]
-            }
-          ]
-        },
-        "benchmarks": null,
-        "curated_benchmarks": null,
-        "swe_bench_score": null,
-        "swe_bench_tier": null,
-        "presence": "active",
-        "firstSeen": "2026-11-13T06:19:51.348283+00:00",
-        "lastSeen": "2026-12-09T10:58:32.938094+00:00",
-        "removedDate": null,
-        "status": null
-      },
-      "canonicalId": "offering:kilo:particle-ai/particle-1:free",
       "identityStatus": "unresolved",
       "identityEvidence": null
     },
@@ -73364,7 +73074,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.938094+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.613573+00:00",
       "providerMetadata": {
         "id": "nvidia/nemotron-3.5-super-vl:free",
         "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
@@ -73439,7 +73149,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-16T04:15:49.424757+00:00",
-        "lastSeen": "2026-12-09T10:58:32.938094+00:00",
+        "lastSeen": "2026-12-10T14:12:06.613573+00:00",
         "removedDate": null,
         "status": null
       },
@@ -73454,7 +73164,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.938094+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.613573+00:00",
       "providerMetadata": {
         "id": "nvidia/nemotron-3.5-lightning:free",
         "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
@@ -73525,7 +73235,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:11.544687+00:00",
-        "lastSeen": "2026-12-09T10:58:32.938094+00:00",
+        "lastSeen": "2026-12-10T14:12:06.613573+00:00",
         "removedDate": null,
         "status": null
       },
@@ -73540,7 +73250,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.938094+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.613573+00:00",
       "providerMetadata": {
         "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "name": "NVIDIA: Nemotron 3 Ultra (free)",
@@ -73623,7 +73333,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:11.544687+00:00",
-        "lastSeen": "2026-12-09T10:58:32.938094+00:00",
+        "lastSeen": "2026-12-10T14:12:06.613573+00:00",
         "removedDate": null,
         "status": null
       },
@@ -73645,7 +73355,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.938094+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.613573+00:00",
       "providerMetadata": {
         "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
         "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
@@ -73719,7 +73429,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:11.544687+00:00",
-        "lastSeen": "2026-12-09T10:58:32.938094+00:00",
+        "lastSeen": "2026-12-10T14:12:06.613573+00:00",
         "removedDate": null,
         "status": null
       },
@@ -73741,7 +73451,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.938094+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.613573+00:00",
       "providerMetadata": {
         "id": "google/gemma-4-31b-it:free",
         "name": "Google: Gemma 4 31B (free)",
@@ -73815,7 +73525,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-11-03T06:24:59.575791+00:00",
-        "lastSeen": "2026-12-09T10:58:32.938094+00:00",
+        "lastSeen": "2026-12-10T14:12:06.613573+00:00",
         "removedDate": null,
         "status": null
       },
@@ -73837,7 +73547,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.938094+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.613573+00:00",
       "providerMetadata": {
         "id": "openrouter/free",
         "name": "OpenRouter Free Models Router",
@@ -73868,7 +73578,6 @@
         "supported_parameters": [
           "frequency_penalty",
           "include_reasoning",
-          "logit_bias",
           "logprobs",
           "max_completion_tokens",
           "max_tokens",
@@ -73901,7 +73610,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:11.544687+00:00",
-        "lastSeen": "2026-12-09T10:58:32.938094+00:00",
+        "lastSeen": "2026-12-10T14:12:06.613573+00:00",
         "removedDate": null,
         "status": null
       },
@@ -73916,7 +73625,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.938094+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.613573+00:00",
       "providerMetadata": {
         "id": "reflection/beam-contributor",
         "name": "Reflection: Beam 1.0 Contributor",
@@ -74009,7 +73718,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-12-04T00:51:58.193459+00:00",
-        "lastSeen": "2026-12-09T10:58:32.938094+00:00",
+        "lastSeen": "2026-12-10T14:12:06.613573+00:00",
         "removedDate": null,
         "status": null
       },
@@ -74024,7 +73733,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.938094+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:06.613573+00:00",
       "providerMetadata": {
         "id": "stealth/glyph-cluster",
         "name": "Glyph Cluster",
@@ -74108,7 +73817,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-09T05:51:30.555631+00:00",
-        "lastSeen": "2026-12-09T10:58:32.938094+00:00",
+        "lastSeen": "2026-12-10T14:12:06.613573+00:00",
         "removedDate": null,
         "status": null
       },
@@ -74118,19 +73827,19 @@
     },
     {
       "providerId": "pollinations",
-      "modelId": "community/scriptsnsenses-sys/converse-1.4:free",
-      "name": "community/scriptsnsenses-sys/converse-1.4:free",
+      "modelId": "community/Catniti/sensenova-6.8-flash-lite:free",
+      "name": "community/Catniti/sensenova-6.8-flash-lite:free",
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.141454+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.161812+00:00",
       "providerMetadata": {
-        "id": "community/scriptsnsenses-sys/converse-1.4:free",
+        "id": "community/Catniti/sensenova-6.8-flash-lite:free",
         "object": "model",
-        "created": 1796739354,
-        "owned_by": "dgAI",
+        "created": 1793615205,
+        "owned_by": "Catniti",
         "aliases": [
-          "scriptsnsenses-sys/converse-1.4:free"
+          "Catniti/sensenova-6.8-flash-lite:free"
         ],
         "category": "text",
         "community": true,
@@ -74142,10 +73851,10 @@
             "name": "community"
           }
         ],
-        "title": "Converse 1.4 (FREE)",
-        "description": "Converse 1.4 is the successor of Converse 1.3 by dgAI. Model aims to achieve natural conversations with users without exceeding budgets of the providers.\n\nZDR (Zero Data Retention) policy is applied from our side. No training on your data.",
+        "title": "SenseNova 6.8 Flash-Lite",
         "input_modalities": [
-          "text"
+          "text",
+          "image"
         ],
         "output_modalities": [
           "text"
@@ -74160,105 +73869,38 @@
         ],
         "paid_only": false,
         "pricing": {
-          "currency": "pollen"
-        },
-        "top_provider": {
-          "max_completion_tokens": null
-        },
-        "capabilities": [],
-        "alpha": true,
-        "per_user_rpm": 60,
-        "health": {
-          "status": "degraded",
-          "success_rate": 94,
-          "requests": 50
-        },
-        "benchmarks": null,
-        "curated_benchmarks": null,
-        "swe_bench_score": null,
-        "swe_bench_tier": null,
-        "presence": "active",
-        "firstSeen": "2026-12-09T10:58:33.141454+00:00",
-        "lastSeen": "2026-12-09T10:58:33.141454+00:00",
-        "removedDate": null,
-        "status": null
-      },
-      "canonicalId": "offering:pollinations:community/scriptsnsenses-sys/converse-1.4:free",
-      "identityStatus": "unresolved",
-      "identityEvidence": null
-    },
-    {
-      "providerId": "pollinations",
-      "modelId": "community/scriptsnsenses-sys/converse-1.3:free",
-      "name": "community/scriptsnsenses-sys/converse-1.3:free",
-      "eligibility": "eligible",
-      "eligibilityReason": "declared_text_output",
-      "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.141454+00:00",
-      "providerMetadata": {
-        "id": "community/scriptsnsenses-sys/converse-1.3:free",
-        "object": "model",
-        "created": 1796305949,
-        "owned_by": "dgAI",
-        "aliases": [
-          "scriptsnsenses-sys/converse-1.3:free"
-        ],
-        "category": "text",
-        "community": true,
-        "tags": [
-          {
-            "name": "text"
-          },
-          {
-            "name": "community"
-          }
-        ],
-        "title": "Converse 1.3 (FREE)",
-        "description": "Converse 1.3 is a conversational language model developed by dgAI, built to deliver helpful, natural, and engaging AI interactions. Designed for everyday conversations, instruction following, knowledge-based questions and text generation. Converse 1.3 is the first model in the Converse family to be publicly released.\n\nZero Data Retention Policy.",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "required_safety": [],
-        "supported_endpoints": [
-          "/v1/chat/completions",
-          "/text",
-          "/text/{prompt}",
-          "/v1/responses",
-          "/v1/messages"
-        ],
-        "paid_only": false,
-        "pricing": {
-          "currency": "pollen"
+          "currency": "pollen",
+          "promptTextTokens": "0.000001",
+          "completionTextTokens": "0.000002"
         },
         "top_provider": {
           "max_completion_tokens": null
         },
         "capabilities": [
-          "tool_calling"
+          "tool_calling",
+          "reasoning"
         ],
         "tools": true,
+        "reasoning": true,
         "alpha": true,
-        "context_length": 32768,
-        "per_user_rpm": 50,
+        "context_length": 262000,
+        "per_user_rpm": null,
         "health": {
           "status": "degraded",
-          "success_rate": 94,
-          "requests": 50
+          "success_rate": 81.3953488372093,
+          "requests": 43
         },
         "benchmarks": null,
         "curated_benchmarks": null,
         "swe_bench_score": null,
         "swe_bench_tier": null,
         "presence": "active",
-        "firstSeen": "2026-12-04T00:51:58.539161+00:00",
-        "lastSeen": "2026-12-09T10:58:33.141454+00:00",
+        "firstSeen": "2026-11-09T05:56:06.506182+00:00",
+        "lastSeen": "2026-12-10T14:12:07.161812+00:00",
         "removedDate": null,
         "status": null
       },
-      "canonicalId": "offering:pollinations:community/scriptsnsenses-sys/converse-1.3:free",
+      "canonicalId": "offering:pollinations:community/Catniti/sensenova-6.8-flash-lite:free",
       "identityStatus": "unresolved",
       "identityEvidence": null
     },
@@ -74269,7 +73911,7 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_output",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.141454+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.161812+00:00",
       "providerMetadata": {
         "id": "community/YoannDev90/vercel-nemotron-3.5-lightning:free",
         "object": "model",
@@ -74322,7 +73964,7 @@
         "per_user_rpm": null,
         "health": {
           "status": "healthy",
-          "success_rate": 100,
+          "success_rate": 98,
           "requests": 50
         },
         "benchmarks": null,
@@ -74331,7 +73973,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-21T04:25:43.047041+00:00",
-        "lastSeen": "2026-12-09T10:58:33.141454+00:00",
+        "lastSeen": "2026-12-10T14:12:07.161812+00:00",
         "removedDate": null,
         "status": null
       },
@@ -74346,11 +73988,11 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.612945+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.206754+00:00",
       "providerMetadata": {
         "id": "mimo-v2.6-flash-free",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "opencode",
         "name": "MiMo-V2.6-Flash Free",
         "canonical_id": "xiaomi/mimo-v2.6-flash",
@@ -74440,7 +74082,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:11.756466+00:00",
-        "lastSeen": "2026-12-09T10:58:33.612945+00:00",
+        "lastSeen": "2026-12-10T14:12:07.206754+00:00",
         "removedDate": null,
         "status": null
       },
@@ -74455,11 +74097,11 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.612945+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.206754+00:00",
       "providerMetadata": {
         "id": "deepseek-v4.1-flash-free",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "opencode",
         "name": "DeepSeek V4.1 Flash Free",
         "canonical_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -74549,7 +74191,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-16T04:15:49.866960+00:00",
-        "lastSeen": "2026-12-09T10:58:33.612945+00:00",
+        "lastSeen": "2026-12-10T14:12:07.206754+00:00",
         "removedDate": null,
         "status": null
       },
@@ -74564,11 +74206,11 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.612945+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.206754+00:00",
       "providerMetadata": {
         "id": "iceman-free",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "opencode",
         "name": "Iceman Free",
         "type": "chat",
@@ -74632,111 +74274,11 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-11-07T05:42:44.562202+00:00",
-        "lastSeen": "2026-12-09T10:58:33.612945+00:00",
+        "lastSeen": "2026-12-10T14:12:07.206754+00:00",
         "removedDate": null,
         "status": null
       },
       "canonicalId": "offering:opencode-zen:iceman-free",
-      "identityStatus": "unresolved",
-      "identityEvidence": null
-    },
-    {
-      "providerId": "opencode-zen",
-      "modelId": "flint-40b-free",
-      "name": "Flint 40B Free",
-      "eligibility": "eligible",
-      "eligibilityReason": "declared_text_generation",
-      "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.612945+00:00",
-      "providerMetadata": {
-        "id": "flint-40b-free",
-        "object": "model",
-        "created": 1796813913,
-        "owned_by": "opencode",
-        "name": "Flint 40B Free",
-        "canonical_id": "recursive/flint",
-        "type": "chat",
-        "description": "Open-weight mixture-of-experts model with about 2.5B active parameters for local coding agents",
-        "family": "flint-free",
-        "open_weights": true,
-        "knowledge": "2026-06",
-        "release_date": "2026-10-21",
-        "last_updated": "2026-10-21",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "capabilities": {
-          "tools": {
-            "supported": true
-          },
-          "reasoning": {
-            "supported": true,
-            "effort": [
-              "low",
-              "medium",
-              "high",
-              "xhigh",
-              "max"
-            ]
-          },
-          "structured_output": true,
-          "temperature": true,
-          "top_p": true,
-          "top_k": true,
-          "system_updates": false,
-          "effort_updates": false
-        },
-        "limit": {
-          "context": 262144,
-          "output": 65536
-        },
-        "cost": {
-          "text": {
-            "input": {
-              "price": 0,
-              "cache": {
-                "read": 0
-              }
-            },
-            "output": {
-              "price": 0
-            }
-          }
-        },
-        "api": {
-          "chat-completions": {
-            "base_url": "https://opencode.ai/inference/openai/v1",
-            "sdk": {
-              "aisdk": "@ai-sdk/openai-compatible",
-              "opencodeai": "@opencode/ai/providers/openai-compatible"
-            },
-            "compatibility": {
-              "reasoning_field": "reasoning_content"
-            },
-            "capabilities": {
-              "tools": {
-                "updates": []
-              }
-            }
-          }
-        },
-        "recommended_api": "chat-completions",
-        "benchmarks": null,
-        "curated_benchmarks": null,
-        "swe_bench_score": null,
-        "swe_bench_tier": null,
-        "presence": "active",
-        "firstSeen": "2026-10-22T04:24:39.817399+00:00",
-        "lastSeen": "2026-12-09T10:58:33.612945+00:00",
-        "removedDate": null,
-        "status": null
-      },
-      "canonicalId": "offering:opencode-zen:flint-40b-free",
       "identityStatus": "unresolved",
       "identityEvidence": null
     },
@@ -74747,11 +74289,11 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.612945+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.206754+00:00",
       "providerMetadata": {
         "id": "nemotron-3.5-super-vl-free",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "opencode",
         "name": "Nemotron 3.5 Super VL Free",
         "canonical_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
@@ -74834,7 +74376,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-16T04:15:49.866960+00:00",
-        "lastSeen": "2026-12-09T10:58:33.612945+00:00",
+        "lastSeen": "2026-12-10T14:12:07.206754+00:00",
         "removedDate": null,
         "status": null
       },
@@ -74849,11 +74391,11 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.612945+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.206754+00:00",
       "providerMetadata": {
         "id": "jev-1.13-free",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "opencode",
         "name": "Jev 1.13 Free",
         "type": "decision",
@@ -74916,7 +74458,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:11.756466+00:00",
-        "lastSeen": "2026-12-09T10:58:33.612945+00:00",
+        "lastSeen": "2026-12-10T14:12:07.206754+00:00",
         "removedDate": null,
         "status": null
       },
@@ -74931,11 +74473,11 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.612945+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.206754+00:00",
       "providerMetadata": {
         "id": "nemotron-3.5-lightning-free",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "opencode",
         "name": "Nemotron 3.5 Lightning Free",
         "canonical_id": "nvidia/nemotron-3.5-lightning",
@@ -75009,7 +74551,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:11.756466+00:00",
-        "lastSeen": "2026-12-09T10:58:33.612945+00:00",
+        "lastSeen": "2026-12-10T14:12:07.206754+00:00",
         "removedDate": null,
         "status": null
       },
@@ -75024,11 +74566,11 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.612945+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.206754+00:00",
       "providerMetadata": {
         "id": "hy4-flash-free",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "opencode",
         "name": "Hy4 flash Free",
         "canonical_id": "tencent/hy4-flash",
@@ -75106,7 +74648,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-11-17T07:40:43.805517+00:00",
-        "lastSeen": "2026-12-09T10:58:33.612945+00:00",
+        "lastSeen": "2026-12-10T14:12:07.206754+00:00",
         "removedDate": null,
         "status": null
       },
@@ -75121,11 +74663,11 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.612945+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.206754+00:00",
       "providerMetadata": {
         "id": "seaglass-alpha-free",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "opencode",
         "name": "Seaglass Alpha Free",
         "type": "chat",
@@ -75201,7 +74743,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-11-26T07:58:03.461695+00:00",
-        "lastSeen": "2026-12-09T10:58:33.612945+00:00",
+        "lastSeen": "2026-12-10T14:12:07.206754+00:00",
         "removedDate": null,
         "status": null
       },
@@ -75216,11 +74758,11 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.612945+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.206754+00:00",
       "providerMetadata": {
         "id": "subq-savant-1.4-free",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "opencode",
         "name": "SubQ Savant 1.4 Free",
         "canonical_id": "subquadratic/subq-savant-1.4",
@@ -75311,7 +74853,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-12-05T07:21:41.913171+00:00",
-        "lastSeen": "2026-12-09T10:58:33.612945+00:00",
+        "lastSeen": "2026-12-10T14:12:07.206754+00:00",
         "removedDate": null
       },
       "canonicalId": "offering:opencode-zen:subq-savant-1.4-free",
@@ -75325,11 +74867,11 @@
       "eligibility": "eligible",
       "eligibilityReason": "declared_text_generation",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.612945+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.206754+00:00",
       "providerMetadata": {
         "id": "muse-ember-1.1-free",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "opencode",
         "name": "Muse Ember 1.1 Free",
         "canonical_id": "meta/muse-ember-1.1",
@@ -75413,11 +74955,109 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-12-09T10:58:33.612945+00:00",
-        "lastSeen": "2026-12-09T10:58:33.612945+00:00",
+        "lastSeen": "2026-12-10T14:12:07.206754+00:00",
         "removedDate": null,
         "status": null
       },
       "canonicalId": "offering:opencode-zen:muse-ember-1.1-free",
+      "identityStatus": "unresolved",
+      "identityEvidence": null
+    },
+    {
+      "providerId": "opencode-zen",
+      "modelId": "flint-v1.1-free",
+      "name": "Flint 1.1 Free",
+      "eligibility": "eligible",
+      "eligibilityReason": "declared_text_generation",
+      "providerStatus": "success",
+      "providerUpdatedAt": "2026-12-10T14:12:07.206754+00:00",
+      "providerMetadata": {
+        "id": "flint-v1.1-free",
+        "object": "model",
+        "created": 1796911927,
+        "owned_by": "opencode",
+        "name": "Flint 1.1 Free",
+        "canonical_id": "recursive/flint-v1.1",
+        "type": "chat",
+        "description": "Recursive's mixture-of-experts coding model, tuned for harness support and tool calling, free for a limited time",
+        "family": "flint-free",
+        "open_weights": true,
+        "knowledge": "2026-06",
+        "release_date": "2026-12-02",
+        "last_updated": "2026-12-02",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "capabilities": {
+          "tools": {
+            "supported": true
+          },
+          "reasoning": {
+            "supported": true
+          },
+          "temperature": true,
+          "top_p": true,
+          "top_k": true,
+          "system_updates": false,
+          "effort_updates": false
+        },
+        "limit": {
+          "context": 262144,
+          "output": 262144
+        },
+        "cost": {
+          "text": {
+            "input": {
+              "price": 0,
+              "cache": {
+                "read": 0
+              }
+            },
+            "output": {
+              "price": 0
+            }
+          }
+        },
+        "api": {
+          "chat-completions": {
+            "base_url": "https://opencode.ai/inference/openai/v1",
+            "sdk": {
+              "aisdk": "@ai-sdk/openai-compatible",
+              "opencodeai": "@opencode/ai/providers/openai-compatible"
+            },
+            "compatibility": {
+              "reasoning_field": "reasoning_content"
+            },
+            "capabilities": {
+              "tools": {
+                "choice": [
+                  "auto",
+                  "none",
+                  "required",
+                  "tool"
+                ],
+                "updates": []
+              }
+            }
+          }
+        },
+        "recommended_api": "chat-completions",
+        "benchmarks": null,
+        "curated_benchmarks": null,
+        "swe_bench_score": null,
+        "swe_bench_tier": null,
+        "presence": "active",
+        "firstSeen": "2026-12-10T14:12:07.206754+00:00",
+        "lastSeen": "2026-12-10T14:12:07.206754+00:00",
+        "removedDate": null,
+        "status": null
+      },
+      "canonicalId": "offering:opencode-zen:flint-v1.1-free",
       "identityStatus": "unresolved",
       "identityEvidence": null
     },
@@ -75428,11 +75068,11 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.888766+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.438211+00:00",
       "providerMetadata": {
         "id": "codestral-2508",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "mistralai",
         "capabilities": {
           "completion_chat": true,
@@ -75476,7 +75116,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.064646+00:00",
-        "lastSeen": "2026-12-09T10:58:33.888766+00:00",
+        "lastSeen": "2026-12-10T14:12:07.438211+00:00",
         "removedDate": null,
         "status": null
       },
@@ -75491,11 +75131,11 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.888766+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.438211+00:00",
       "providerMetadata": {
         "id": "zai-glm-5-3",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "mistralai",
         "capabilities": {
           "completion_chat": true,
@@ -75540,7 +75180,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-11-24T09:38:15.805110+00:00",
-        "lastSeen": "2026-12-09T10:58:33.888766+00:00",
+        "lastSeen": "2026-12-10T14:12:07.438211+00:00",
         "removedDate": null,
         "status": null
       },
@@ -75555,11 +75195,11 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.888766+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.438211+00:00",
       "providerMetadata": {
         "id": "ministral-14b-2512",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "mistralai",
         "capabilities": {
           "completion_chat": true,
@@ -75601,7 +75241,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.064646+00:00",
-        "lastSeen": "2026-12-09T10:58:33.888766+00:00",
+        "lastSeen": "2026-12-10T14:12:07.438211+00:00",
         "removedDate": null,
         "status": null
       },
@@ -75616,11 +75256,11 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.888766+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.438211+00:00",
       "providerMetadata": {
         "id": "ministral-3b-2512",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "mistralai",
         "capabilities": {
           "completion_chat": true,
@@ -75662,7 +75302,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.064646+00:00",
-        "lastSeen": "2026-12-09T10:58:33.888766+00:00",
+        "lastSeen": "2026-12-10T14:12:07.438211+00:00",
         "removedDate": null,
         "status": null
       },
@@ -75677,11 +75317,11 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.888766+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.438211+00:00",
       "providerMetadata": {
         "id": "ministral-8b-2512",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "mistralai",
         "capabilities": {
           "completion_chat": true,
@@ -75723,7 +75363,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.064646+00:00",
-        "lastSeen": "2026-12-09T10:58:33.888766+00:00",
+        "lastSeen": "2026-12-10T14:12:07.438211+00:00",
         "removedDate": null,
         "status": null
       },
@@ -75738,11 +75378,11 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.888766+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.438211+00:00",
       "providerMetadata": {
         "id": "mistral-large-2512",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "mistralai",
         "capabilities": {
           "completion_chat": true,
@@ -75782,7 +75422,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-11-24T09:38:15.805110+00:00",
-        "lastSeen": "2026-12-09T10:58:33.888766+00:00",
+        "lastSeen": "2026-12-10T14:12:07.438211+00:00",
         "removedDate": null,
         "status": null
       },
@@ -75797,11 +75437,11 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.888766+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.438211+00:00",
       "providerMetadata": {
         "id": "mistral-medium-latest",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "mistralai",
         "capabilities": {
           "completion_chat": true,
@@ -75850,7 +75490,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.064646+00:00",
-        "lastSeen": "2026-12-09T10:58:33.888766+00:00",
+        "lastSeen": "2026-12-10T14:12:07.438211+00:00",
         "removedDate": null,
         "status": null
       },
@@ -75865,11 +75505,11 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.888766+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.438211+00:00",
       "providerMetadata": {
         "id": "mistral-small-2603",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "mistralai",
         "capabilities": {
           "completion_chat": true,
@@ -75913,7 +75553,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.064646+00:00",
-        "lastSeen": "2026-12-09T10:58:33.888766+00:00",
+        "lastSeen": "2026-12-10T14:12:07.438211+00:00",
         "removedDate": null,
         "status": null
       },
@@ -75928,11 +75568,11 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.888766+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.438211+00:00",
       "providerMetadata": {
         "id": "voxtral-small-2507",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "mistralai",
         "capabilities": {
           "completion_chat": true,
@@ -75974,7 +75614,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.064646+00:00",
-        "lastSeen": "2026-12-09T10:58:33.888766+00:00",
+        "lastSeen": "2026-12-10T14:12:07.438211+00:00",
         "removedDate": null,
         "status": null
       },
@@ -75989,7 +75629,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:34.599889+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.624782+00:00",
       "providerMetadata": {
         "id": "command-a-03-2025",
         "object": "model",
@@ -76000,7 +75640,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.301549+00:00",
-        "lastSeen": "2026-12-09T10:58:34.599889+00:00",
+        "lastSeen": "2026-12-10T14:12:07.624782+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76015,7 +75655,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:34.599889+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.624782+00:00",
       "providerMetadata": {
         "id": "command-a-plus-05-2026",
         "object": "model",
@@ -76026,7 +75666,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.301549+00:00",
-        "lastSeen": "2026-12-09T10:58:34.599889+00:00",
+        "lastSeen": "2026-12-10T14:12:07.624782+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76041,7 +75681,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:34.599889+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.624782+00:00",
       "providerMetadata": {
         "id": "command-a-reasoning-08-2025",
         "object": "model",
@@ -76052,7 +75692,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.301549+00:00",
-        "lastSeen": "2026-12-09T10:58:34.599889+00:00",
+        "lastSeen": "2026-12-10T14:12:07.624782+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76067,7 +75707,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:34.599889+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.624782+00:00",
       "providerMetadata": {
         "id": "command-a-translate-08-2025",
         "object": "model",
@@ -76078,7 +75718,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.301549+00:00",
-        "lastSeen": "2026-12-09T10:58:34.599889+00:00",
+        "lastSeen": "2026-12-10T14:12:07.624782+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76093,7 +75733,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:34.599889+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.624782+00:00",
       "providerMetadata": {
         "id": "command-a-vision-07-2025",
         "object": "model",
@@ -76104,7 +75744,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.301549+00:00",
-        "lastSeen": "2026-12-09T10:58:34.599889+00:00",
+        "lastSeen": "2026-12-10T14:12:07.624782+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76119,7 +75759,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:34.599889+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.624782+00:00",
       "providerMetadata": {
         "id": "command-r-08-2024",
         "object": "model",
@@ -76130,7 +75770,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.301549+00:00",
-        "lastSeen": "2026-12-09T10:58:34.599889+00:00",
+        "lastSeen": "2026-12-10T14:12:07.624782+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76150,7 +75790,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:34.599889+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.624782+00:00",
       "providerMetadata": {
         "id": "command-r-plus-08-2024",
         "object": "model",
@@ -76161,7 +75801,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.301549+00:00",
-        "lastSeen": "2026-12-09T10:58:34.599889+00:00",
+        "lastSeen": "2026-12-10T14:12:07.624782+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76181,7 +75821,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:34.599889+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.624782+00:00",
       "providerMetadata": {
         "id": "command-r7b-12-2024",
         "object": "model",
@@ -76192,7 +75832,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.301549+00:00",
-        "lastSeen": "2026-12-09T10:58:34.599889+00:00",
+        "lastSeen": "2026-12-10T14:12:07.624782+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76207,7 +75847,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:34.599889+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.624782+00:00",
       "providerMetadata": {
         "id": "north-mini-code-1.0",
         "object": "model",
@@ -76218,7 +75858,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-28T05:20:17.363575+00:00",
-        "lastSeen": "2026-12-09T10:58:34.599889+00:00",
+        "lastSeen": "2026-12-10T14:12:07.624782+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76233,11 +75873,11 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:35.534154+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:08.004382+00:00",
       "providerMetadata": {
         "id": "gemma4:31b",
         "object": "model",
-        "created": 1796810044,
+        "created": 1796908121,
         "owned_by": "",
         "model_type": "chat",
         "schema_endpoints": [
@@ -76294,7 +75934,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-07T05:38:49.856182+00:00",
-        "lastSeen": "2026-12-09T10:58:35.534154+00:00",
+        "lastSeen": "2026-12-10T14:12:08.004382+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76309,11 +75949,11 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:35.534154+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:08.004382+00:00",
       "providerMetadata": {
         "id": "gpt-oss:20b",
         "object": "model",
-        "created": 1796810044,
+        "created": 1796908121,
         "owned_by": "",
         "model_type": "chat",
         "schema_endpoints": [
@@ -76368,7 +76008,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.754811+00:00",
-        "lastSeen": "2026-12-09T10:58:35.534154+00:00",
+        "lastSeen": "2026-12-10T14:12:08.004382+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76383,11 +76023,11 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:35.534154+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:08.004382+00:00",
       "providerMetadata": {
         "id": "mistral-Nemo-Instruct-2407",
         "object": "model",
-        "created": 1796809961,
+        "created": 1796907753,
         "owned_by": "",
         "model_type": "chat",
         "schema_endpoints": [
@@ -76442,7 +76082,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.754811+00:00",
-        "lastSeen": "2026-12-09T10:58:35.534154+00:00",
+        "lastSeen": "2026-12-10T14:12:08.004382+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76462,7 +76102,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:35.982087+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:08.420068+00:00",
       "providerMetadata": {
         "id": "agnes-video-2.5-flash",
         "object": "model",
@@ -76477,7 +76117,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:13.541187+00:00",
-        "lastSeen": "2026-12-09T10:58:35.982087+00:00",
+        "lastSeen": "2026-12-10T14:12:08.420068+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76492,7 +76132,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:35.982087+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:08.420068+00:00",
       "providerMetadata": {
         "id": "agnes-3.0-flash",
         "object": "model",
@@ -76507,7 +76147,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:13.541187+00:00",
-        "lastSeen": "2026-12-09T10:58:35.982087+00:00",
+        "lastSeen": "2026-12-10T14:12:08.420068+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76522,7 +76162,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:35.982087+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:08.420068+00:00",
       "providerMetadata": {
         "id": "agnes-image-2.1-flash",
         "object": "model",
@@ -76537,7 +76177,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:13.541187+00:00",
-        "lastSeen": "2026-12-09T10:58:35.982087+00:00",
+        "lastSeen": "2026-12-10T14:12:08.420068+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76552,7 +76192,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:35.982087+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:08.420068+00:00",
       "providerMetadata": {
         "id": "agnes-image-2.0-flash",
         "object": "model",
@@ -76567,7 +76207,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:13.541187+00:00",
-        "lastSeen": "2026-12-09T10:58:35.982087+00:00",
+        "lastSeen": "2026-12-10T14:12:08.420068+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76582,7 +76222,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:35.982087+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:08.420068+00:00",
       "providerMetadata": {
         "id": "agnes-image-2.5-flash",
         "object": "model",
@@ -76597,7 +76237,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:13.541187+00:00",
-        "lastSeen": "2026-12-09T10:58:35.982087+00:00",
+        "lastSeen": "2026-12-10T14:12:08.420068+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76612,7 +76252,7 @@
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:36.038593+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:08.461772+00:00",
       "providerMetadata": {
         "id": "scaledown/toolcall:free",
         "object": "model",
@@ -76624,7 +76264,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-12-01T15:44:49.902766+00:00",
-        "lastSeen": "2026-12-09T10:58:36.038593+00:00",
+        "lastSeen": "2026-12-10T14:12:08.461772+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76677,46 +76317,12 @@
     },
     {
       "providerId": "cerebras",
-      "modelId": "qwen-3.8-27b",
-      "name": "qwen-3.8-27b",
-      "eligibility": "uncertain",
-      "eligibilityReason": "generation_capability_not_declared",
-      "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:36.916737+00:00",
-      "providerMetadata": {
-        "id": "qwen-3.8-27b",
-        "object": "model",
-        "created": 0,
-        "owned_by": "Cerebras",
-        "rate_limits": {
-          "rpm": 300,
-          "uncached_tpm": 150000,
-          "total_tpm": null,
-          "tph": null,
-          "tpd": null
-        },
-        "benchmarks": null,
-        "curated_benchmarks": null,
-        "swe_bench_score": null,
-        "swe_bench_tier": null,
-        "presence": "active",
-        "firstSeen": "2026-10-01T12:22:15.136455+00:00",
-        "lastSeen": "2026-12-09T10:58:36.916737+00:00",
-        "removedDate": null,
-        "status": null
-      },
-      "canonicalId": "offering:cerebras:qwen-3.8-27b",
-      "identityStatus": "unresolved",
-      "identityEvidence": null
-    },
-    {
-      "providerId": "cerebras",
       "modelId": "gpt-oss-120b",
       "name": "gpt-oss-120b",
       "eligibility": "uncertain",
       "eligibilityReason": "generation_capability_not_declared",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:36.916737+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:09.478542+00:00",
       "providerMetadata": {
         "id": "gpt-oss-120b",
         "object": "model",
@@ -76741,7 +76347,7 @@
         "swe_bench_tier": "B",
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:15.136455+00:00",
-        "lastSeen": "2026-12-09T10:58:36.916737+00:00",
+        "lastSeen": "2026-12-10T14:12:09.478542+00:00",
         "removedDate": null,
         "status": null
       },
@@ -76753,6 +76359,40 @@
         "evidence": "https://api.cerebras.ai/v1/models declares literal model gpt-oss-120b, distinct from its qwen-3.8-27b model.",
         "canonicalId": "checkpoint:openai/gpt-oss-120b"
       }
+    },
+    {
+      "providerId": "cerebras",
+      "modelId": "qwen-3.8-27b",
+      "name": "qwen-3.8-27b",
+      "eligibility": "uncertain",
+      "eligibilityReason": "generation_capability_not_declared",
+      "providerStatus": "success",
+      "providerUpdatedAt": "2026-12-10T14:12:09.478542+00:00",
+      "providerMetadata": {
+        "id": "qwen-3.8-27b",
+        "object": "model",
+        "created": 0,
+        "owned_by": "Cerebras",
+        "rate_limits": {
+          "rpm": 300,
+          "uncached_tpm": 150000,
+          "total_tpm": null,
+          "tph": null,
+          "tpd": null
+        },
+        "benchmarks": null,
+        "curated_benchmarks": null,
+        "swe_bench_score": null,
+        "swe_bench_tier": null,
+        "presence": "active",
+        "firstSeen": "2026-10-01T12:22:15.136455+00:00",
+        "lastSeen": "2026-12-10T14:12:09.478542+00:00",
+        "removedDate": null,
+        "status": null
+      },
+      "canonicalId": "offering:cerebras:qwen-3.8-27b",
+      "identityStatus": "unresolved",
+      "identityEvidence": null
     }
   ],
   "excludedOfferings": [
@@ -77025,65 +76665,12 @@
     },
     {
       "providerId": "groq",
-      "modelId": "whisper-large-v3",
-      "name": "Whisper",
-      "eligibility": "excluded",
-      "eligibilityReason": "Audio transcription, not general text input/output.",
-      "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:30.958817+00:00",
-      "providerMetadata": {
-        "model_card": "https://huggingface.co/openai/whisper-large-v3",
-        "id": "whisper-large-v3",
-        "object": "model",
-        "created": 1693721698,
-        "owned_by": "OpenAI",
-        "active": true,
-        "context_window": 448,
-        "public_apps": null,
-        "max_completion_tokens": 448,
-        "hugging_face_id": "openai/whisper-large-v3",
-        "name": "Whisper",
-        "input_modalities": [
-          "audio"
-        ],
-        "output_modalities": [
-          "transcription"
-        ],
-        "context_length": 448,
-        "max_output_length": 448,
-        "rate_limits": {
-          "rpm": 20,
-          "rpd": 2000,
-          "tpm": null,
-          "tpd": null,
-          "ash": 7200,
-          "asd": 28800
-        },
-        "benchmarks": null,
-        "curated_benchmarks": null,
-        "swe_bench_score": null,
-        "swe_bench_tier": null,
-        "presence": "active",
-        "firstSeen": "2026-10-01T12:22:09.047123+00:00",
-        "lastSeen": "2026-12-09T10:58:30.958817+00:00",
-        "removedDate": null,
-        "status": null
-      },
-      "reviewedExclusion": {
-        "providerId": "groq",
-        "modelId": "whisper-large-v3",
-        "reason": "Audio transcription, not general text input/output.",
-        "evidence": "https://api.groq.com/openai/v1/models declares input_modalities=[audio] and output_modalities=[transcription]."
-      }
-    },
-    {
-      "providerId": "groq",
       "modelId": "meta-llama/llama-prompt-guard-2-86m",
       "name": "Prompt Guard 2 86M",
       "eligibility": "excluded",
       "eligibilityReason": "Prompt classifier, not general text generation.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:30.958817+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.567312+00:00",
       "providerMetadata": {
         "id": "meta-llama/llama-prompt-guard-2-86m",
         "object": "model",
@@ -77133,7 +76720,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:09.047123+00:00",
-        "lastSeen": "2026-12-09T10:58:30.958817+00:00",
+        "lastSeen": "2026-12-10T14:12:04.567312+00:00",
         "removedDate": null,
         "status": null
       },
@@ -77146,64 +76733,12 @@
     },
     {
       "providerId": "groq",
-      "modelId": "whisper-large-v3-turbo",
-      "name": "Whisper Large V3 Turbo",
-      "eligibility": "excluded",
-      "eligibilityReason": "Audio transcription, not general text input/output.",
-      "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:30.958817+00:00",
-      "providerMetadata": {
-        "id": "whisper-large-v3-turbo",
-        "object": "model",
-        "created": 1728413088,
-        "owned_by": "OpenAI",
-        "active": true,
-        "context_window": 448,
-        "public_apps": null,
-        "max_completion_tokens": 448,
-        "hugging_face_id": "openai/whisper-large-v3-turbo",
-        "name": "Whisper Large V3 Turbo",
-        "input_modalities": [
-          "audio"
-        ],
-        "output_modalities": [
-          "transcription"
-        ],
-        "context_length": 448,
-        "max_output_length": 448,
-        "rate_limits": {
-          "rpm": 20,
-          "rpd": 2000,
-          "tpm": null,
-          "tpd": null,
-          "ash": 7200,
-          "asd": 28800
-        },
-        "benchmarks": null,
-        "curated_benchmarks": null,
-        "swe_bench_score": null,
-        "swe_bench_tier": null,
-        "presence": "active",
-        "firstSeen": "2026-10-01T12:22:09.047123+00:00",
-        "lastSeen": "2026-12-09T10:58:30.958817+00:00",
-        "removedDate": null,
-        "status": null
-      },
-      "reviewedExclusion": {
-        "providerId": "groq",
-        "modelId": "whisper-large-v3-turbo",
-        "reason": "Audio transcription, not general text input/output.",
-        "evidence": "https://api.groq.com/openai/v1/models declares input_modalities=[audio] and output_modalities=[transcription]."
-      }
-    },
-    {
-      "providerId": "groq",
       "modelId": "meta-llama/llama-prompt-guard-2-22m",
       "name": "Llama Prompt Guard 2 22M",
       "eligibility": "excluded",
       "eligibilityReason": "Prompt classifier, not general text generation.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:30.958817+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.567312+00:00",
       "providerMetadata": {
         "id": "meta-llama/llama-prompt-guard-2-22m",
         "object": "model",
@@ -77250,7 +76785,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:09.047123+00:00",
-        "lastSeen": "2026-12-09T10:58:30.958817+00:00",
+        "lastSeen": "2026-12-10T14:12:04.567312+00:00",
         "removedDate": null,
         "status": null
       },
@@ -77268,7 +76803,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Speech output, not general text generation.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:30.958817+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.567312+00:00",
       "providerMetadata": {
         "id": "canopylabs/orpheus-v1-english",
         "object": "model",
@@ -77307,7 +76842,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:09.047123+00:00",
-        "lastSeen": "2026-12-09T10:58:30.958817+00:00",
+        "lastSeen": "2026-12-10T14:12:04.567312+00:00",
         "removedDate": null,
         "status": null
       },
@@ -77320,12 +76855,117 @@
     },
     {
       "providerId": "groq",
+      "modelId": "whisper-large-v3",
+      "name": "Whisper",
+      "eligibility": "excluded",
+      "eligibilityReason": "Audio transcription, not general text input/output.",
+      "providerStatus": "success",
+      "providerUpdatedAt": "2026-12-10T14:12:04.567312+00:00",
+      "providerMetadata": {
+        "model_card": "https://huggingface.co/openai/whisper-large-v3",
+        "id": "whisper-large-v3",
+        "object": "model",
+        "created": 1693721698,
+        "owned_by": "OpenAI",
+        "active": true,
+        "context_window": 448,
+        "public_apps": null,
+        "max_completion_tokens": 448,
+        "hugging_face_id": "openai/whisper-large-v3",
+        "name": "Whisper",
+        "input_modalities": [
+          "audio"
+        ],
+        "output_modalities": [
+          "transcription"
+        ],
+        "context_length": 448,
+        "max_output_length": 448,
+        "rate_limits": {
+          "rpm": 20,
+          "rpd": 2000,
+          "tpm": null,
+          "tpd": null,
+          "ash": 7200,
+          "asd": 28800
+        },
+        "benchmarks": null,
+        "curated_benchmarks": null,
+        "swe_bench_score": null,
+        "swe_bench_tier": null,
+        "presence": "active",
+        "firstSeen": "2026-10-01T12:22:09.047123+00:00",
+        "lastSeen": "2026-12-10T14:12:04.567312+00:00",
+        "removedDate": null,
+        "status": null
+      },
+      "reviewedExclusion": {
+        "providerId": "groq",
+        "modelId": "whisper-large-v3",
+        "reason": "Audio transcription, not general text input/output.",
+        "evidence": "https://api.groq.com/openai/v1/models declares input_modalities=[audio] and output_modalities=[transcription]."
+      }
+    },
+    {
+      "providerId": "groq",
+      "modelId": "whisper-large-v3-turbo",
+      "name": "Whisper Large V3 Turbo",
+      "eligibility": "excluded",
+      "eligibilityReason": "Audio transcription, not general text input/output.",
+      "providerStatus": "success",
+      "providerUpdatedAt": "2026-12-10T14:12:04.567312+00:00",
+      "providerMetadata": {
+        "id": "whisper-large-v3-turbo",
+        "object": "model",
+        "created": 1728413088,
+        "owned_by": "OpenAI",
+        "active": true,
+        "context_window": 448,
+        "public_apps": null,
+        "max_completion_tokens": 448,
+        "hugging_face_id": "openai/whisper-large-v3-turbo",
+        "name": "Whisper Large V3 Turbo",
+        "input_modalities": [
+          "audio"
+        ],
+        "output_modalities": [
+          "transcription"
+        ],
+        "context_length": 448,
+        "max_output_length": 448,
+        "rate_limits": {
+          "rpm": 20,
+          "rpd": 2000,
+          "tpm": null,
+          "tpd": null,
+          "ash": 7200,
+          "asd": 28800
+        },
+        "benchmarks": null,
+        "curated_benchmarks": null,
+        "swe_bench_score": null,
+        "swe_bench_tier": null,
+        "presence": "active",
+        "firstSeen": "2026-10-01T12:22:09.047123+00:00",
+        "lastSeen": "2026-12-10T14:12:04.567312+00:00",
+        "removedDate": null,
+        "status": null
+      },
+      "reviewedExclusion": {
+        "providerId": "groq",
+        "modelId": "whisper-large-v3-turbo",
+        "reason": "Audio transcription, not general text input/output.",
+        "evidence": "https://api.groq.com/openai/v1/models declares input_modalities=[audio] and output_modalities=[transcription]."
+      }
+    },
+    {
+      "providerId": "groq",
       "modelId": "canopylabs/orpheus-arabic-saudi",
       "name": "Canopy Labs Orpheus Arabic Saudi",
       "eligibility": "excluded",
       "eligibilityReason": "Speech output, not general text generation.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:30.958817+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:04.567312+00:00",
       "providerMetadata": {
         "id": "canopylabs/orpheus-arabic-saudi",
         "object": "model",
@@ -77364,7 +77004,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:09.047123+00:00",
-        "lastSeen": "2026-12-09T10:58:30.958817+00:00",
+        "lastSeen": "2026-12-10T14:12:04.567312+00:00",
         "removedDate": null,
         "status": null
       },
@@ -77382,7 +77022,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Text embeddings, not general text generation.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "eed32bc1-8775-4985-89ce-dd1405508ad8",
         "source": 1,
@@ -77417,7 +77057,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -77435,7 +77075,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Text classification, not general text generation.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "eaf31752-a074-441f-8b70-d593255d2811",
         "source": 1,
@@ -77470,7 +77110,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -77488,7 +77128,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Image generation, not general text output.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "e580c765-810c-4da3-936c-a2808892f14c",
         "source": 1,
@@ -77517,7 +77157,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -77535,7 +77175,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Content safety classifier, despite generic Text Generation task metadata.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "cc80437b-9a8d-4f1a-9c77-9aaf0d226922",
         "source": 1,
@@ -77584,7 +77224,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -77602,7 +77242,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Text embeddings, not general text generation.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "cb254e3b-372b-4d4e-8526-ada79940427a",
         "source": 1,
@@ -77637,7 +77277,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -77655,7 +77295,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Speech generation, not general text output.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "c5255b94-2161-4779-bd25-54f061829a2a",
         "source": 1,
@@ -77702,7 +77342,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -77720,7 +77360,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Audio transcription, not general text input/output.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "c1c12ce4-c36a-4aa6-8da4-f63ba4b8984d",
         "source": 1,
@@ -77745,7 +77385,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -77763,7 +77403,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Text embeddings, not general text generation.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "bc2b61f6-7eb3-4cdf-94f5-ffc128bd6aa4",
         "source": 1,
@@ -77794,7 +77434,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -77812,7 +77452,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Audio transcription, not general text input/output.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "a2a2afba-b609-4325-8c41-5791ce962239",
         "source": 1,
@@ -77855,7 +77495,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -77873,7 +77513,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Audio transcription, not general text input/output.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "a226909f-eef8-4265-a3a0-90db0422762e",
         "source": 1,
@@ -77925,7 +77565,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -77943,7 +77583,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Image generation, not general text output.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "9e087485-23dc-47fa-997d-f5bfafc0c7cc",
         "source": 1,
@@ -77968,7 +77608,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -77986,7 +77626,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Image classification, not general text generation.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "7f9a76e1-d120-48dd-a565-101d328bbb02",
         "source": 1,
@@ -78021,7 +77661,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -78039,7 +77679,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Image generation, not general text output.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "724608fa-983e-495d-b95c-340d6b7e78be",
         "source": 1,
@@ -78083,7 +77723,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -78101,7 +77741,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Translation specialist, not general text generation.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "617e7ec3-bf8d-4088-a863-4f89582d91b5",
         "source": 1,
@@ -78153,7 +77793,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -78171,7 +77811,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Translation specialist, not general text generation.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "60920ed4-cf72-449a-a0f3-a38456b78262",
         "source": 1,
@@ -78207,7 +77847,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -78225,7 +77865,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Image generation, not general text output.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "5cdffa8e-1b1e-48e8-85f1-ab9b943cdd32",
         "source": 1,
@@ -78254,7 +77894,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -78272,7 +77912,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Text embeddings, not general text generation.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "57fbd08a-a4c4-411c-910d-b9459ff36c20",
         "source": 1,
@@ -78319,7 +77959,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -78337,7 +77977,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Text embeddings, not general text generation.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "429b9e8b-d99e-44de-91ad-706cf8183658",
         "source": 1,
@@ -78388,7 +78028,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -78406,7 +78046,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Image generation, not general text output.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "3ae8936e-593e-4fb2-85ee-95dd8a057588",
         "source": 1,
@@ -78435,7 +78075,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -78453,7 +78093,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Audio transcription, not general text input/output.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "200f0812-148c-48c1-915d-fb3277a94a08",
         "source": 1,
@@ -78488,7 +78128,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -78506,7 +78146,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Speech generation, not general text output.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "1f55679f-009e-4456-aa4f-049a62b4b6a0",
         "source": 1,
@@ -78553,7 +78193,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -78571,7 +78211,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Text classification, not general text generation.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "145337e7-cec3-4ebb-8e78-16ddfc75e580",
         "source": 1,
@@ -78591,7 +78231,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -78609,7 +78249,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Image generation, not general text output.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "0e372c11-8720-46c9-a02d-666188a22dae",
         "source": 1,
@@ -78653,7 +78293,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -78671,7 +78311,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Text embeddings, not general text generation.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "01bc2fb0-4bca-4598-b985-d2584a3f46c0",
         "source": 1,
@@ -78718,7 +78358,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -78736,7 +78376,7 @@
       "eligibility": "excluded",
       "eligibilityReason": "Speech generation, not general text output.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:32.172834+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:05.454269+00:00",
       "providerMetadata": {
         "id": "01564c52-8717-47dc-8efd-907a2ca18301",
         "source": 1,
@@ -78783,7 +78423,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-        "lastSeen": "2026-12-09T10:58:32.172834+00:00",
+        "lastSeen": "2026-12-10T14:12:05.454269+00:00",
         "removedDate": null,
         "status": null
       },
@@ -78801,11 +78441,11 @@
       "eligibility": "excluded",
       "eligibilityReason": "No chat or FIM completion capability.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.888766+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.438211+00:00",
       "providerMetadata": {
         "id": "codestral-embed",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "mistralai",
         "capabilities": {
           "completion_chat": false,
@@ -78847,7 +78487,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.064646+00:00",
-        "lastSeen": "2026-12-09T10:58:33.888766+00:00",
+        "lastSeen": "2026-12-10T14:12:07.438211+00:00",
         "removedDate": null,
         "status": null
       },
@@ -78865,11 +78505,11 @@
       "eligibility": "excluded",
       "eligibilityReason": "No chat or FIM completion capability.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.888766+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.438211+00:00",
       "providerMetadata": {
         "id": "mistral-embed-2312",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "mistralai",
         "capabilities": {
           "completion_chat": false,
@@ -78911,7 +78551,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.064646+00:00",
-        "lastSeen": "2026-12-09T10:58:33.888766+00:00",
+        "lastSeen": "2026-12-10T14:12:07.438211+00:00",
         "removedDate": null,
         "status": null
       },
@@ -78929,11 +78569,11 @@
       "eligibility": "excluded",
       "eligibilityReason": "Explicit classification/moderation task.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.888766+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.438211+00:00",
       "providerMetadata": {
         "id": "mistral-moderation-2603",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "mistralai",
         "capabilities": {
           "completion_chat": false,
@@ -78973,7 +78613,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.064646+00:00",
-        "lastSeen": "2026-12-09T10:58:33.888766+00:00",
+        "lastSeen": "2026-12-10T14:12:07.438211+00:00",
         "removedDate": null,
         "status": null
       },
@@ -78991,11 +78631,11 @@
       "eligibility": "excluded",
       "eligibilityReason": "Audio transcription without general chat completion.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.888766+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.438211+00:00",
       "providerMetadata": {
         "id": "voxtral-mini-2602",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "mistralai",
         "capabilities": {
           "completion_chat": false,
@@ -79020,8 +78660,8 @@
         "aliases": [
           "voxtral-mini-latest"
         ],
-        "deprecation": null,
-        "deprecation_replacement_model": null,
+        "deprecation": "2027-02-28T12:00:00Z",
+        "deprecation_replacement_model": "voxtral-mini-transcribe-3",
         "default_model_temperature": 0.0,
         "billing_model_name": "voxtral-mini-2602",
         "type": "base",
@@ -79065,7 +78705,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.064646+00:00",
-        "lastSeen": "2026-12-09T10:58:33.888766+00:00",
+        "lastSeen": "2026-12-10T14:12:07.438211+00:00",
         "removedDate": null,
         "status": null
       },
@@ -79083,11 +78723,11 @@
       "eligibility": "excluded",
       "eligibilityReason": "Realtime audio transcription without general chat completion.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.888766+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.438211+00:00",
       "providerMetadata": {
         "id": "voxtral-mini-transcribe-realtime-2602",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "mistralai",
         "capabilities": {
           "completion_chat": false,
@@ -79113,8 +78753,8 @@
           "voxtral-mini-realtime-2602",
           "voxtral-mini-realtime-latest"
         ],
-        "deprecation": null,
-        "deprecation_replacement_model": null,
+        "deprecation": "2027-02-28T12:00:00Z",
+        "deprecation_replacement_model": "voxtral-mini-transcribe-realtime-3",
         "default_model_temperature": 0.0,
         "billing_model_name": "voxtral-mini-realtime-2602",
         "type": "base",
@@ -79150,7 +78790,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.064646+00:00",
-        "lastSeen": "2026-12-09T10:58:33.888766+00:00",
+        "lastSeen": "2026-12-10T14:12:07.438211+00:00",
         "removedDate": null,
         "status": null
       },
@@ -79168,11 +78808,11 @@
       "eligibility": "excluded",
       "eligibilityReason": "Speech generation without general chat completion.",
       "providerStatus": "success",
-      "providerUpdatedAt": "2026-12-09T10:58:33.888766+00:00",
+      "providerUpdatedAt": "2026-12-10T14:12:07.438211+00:00",
       "providerMetadata": {
         "id": "voxtral-mini-tts-2603",
         "object": "model",
-        "created": 1796813913,
+        "created": 1796911927,
         "owned_by": "mistralai",
         "capabilities": {
           "completion_chat": false,
@@ -79197,8 +78837,8 @@
         "aliases": [
           "voxtral-mini-tts-latest"
         ],
-        "deprecation": null,
-        "deprecation_replacement_model": null,
+        "deprecation": "2027-02-28T12:00:00Z",
+        "deprecation_replacement_model": "voxtral-mini-tts-3",
         "default_model_temperature": 0.3,
         "billing_model_name": "voxtral-mini-tts-2603",
         "type": "base",
@@ -79227,7 +78867,7 @@
         "swe_bench_tier": null,
         "presence": "active",
         "firstSeen": "2026-10-01T12:22:12.064646+00:00",
-        "lastSeen": "2026-12-09T10:58:33.888766+00:00",
+        "lastSeen": "2026-12-10T14:12:07.438211+00:00",
         "removedDate": null,
         "status": null
       },
@@ -80168,6 +79808,11 @@
       "code": "retained_failed_provider"
     },
     {
+      "scope": "provider",
+      "providerId": "nvidia",
+      "code": "retained_failed_provider"
+    },
+    {
       "scope": "provider-model",
       "providerId": "groq",
       "modelId": "openai/gpt-oss-safeguard-20b",
@@ -80181,14 +79826,14 @@
   ],
   "coverage": {
     "denominator": "available active eligible and uncertain offerings; unavailable provider totals are unknown",
-    "availableOfferings": 160,
-    "canonicalModels": 146,
+    "availableOfferings": 157,
+    "canonicalModels": 143,
     "offeringsWithGenerationEvidence": 14,
     "offeringsWithEditingEvidence": 12,
     "canonicalModelsWithGenerationEvidence": 8,
     "canonicalModelsWithEditingEvidence": 6,
-    "offeringsWithoutEvidence": 146,
-    "canonicalModelsWithoutEvidence": 138,
+    "offeringsWithoutEvidence": 143,
+    "canonicalModelsWithoutEvidence": 135,
     "unavailableProviders": 0,
     "completeCurrentProviderCoverage": false
   },
@@ -80217,7 +79862,7 @@
       "benchmark": "LiveBench",
       "status": "failed",
       "updatedAt": "2026-12-08T10:44:09.619045+00:00",
-      "lastFailedAt": "2026-12-09T10:58:37.287144+00:00",
+      "lastFailedAt": "2026-12-10T14:12:09.713879+00:00",
       "lastFailedMessage": "HTTPError: HTTP Error 403: rate limit exceeded",
       "cachePath": "/home/runner/work/_temp/model-output/benchmarks/sources/livebench.json",
       "persisted": true,
@@ -80230,7 +79875,7 @@
       "benchmark": "EvalPlus",
       "status": "failed",
       "updatedAt": "2026-12-08T10:44:08.972395+00:00",
-      "lastFailedAt": "2026-12-09T10:58:37.286804+00:00",
+      "lastFailedAt": "2026-12-10T14:12:09.713490+00:00",
       "lastFailedMessage": "HTTPError: HTTP Error 403: rate limit exceeded",
       "cachePath": "/home/runner/work/_temp/model-output/benchmarks/sources/evalplus.json",
       "persisted": true,
@@ -80243,7 +79888,7 @@
       "benchmark": "Aider",
       "status": "failed",
       "updatedAt": "2026-12-08T10:44:08.849238+00:00",
-      "lastFailedAt": "2026-12-09T10:58:37.278104+00:00",
+      "lastFailedAt": "2026-12-10T14:12:09.709547+00:00",
       "lastFailedMessage": "HTTPError: HTTP Error 403: rate limit exceeded",
       "cachePath": "/home/runner/work/_temp/model-output/benchmarks/sources/aider_polyglot.json",
       "persisted": true,
@@ -80255,7 +79900,7 @@
       "sourceId": "bigcodebench",
       "benchmark": "BigCodeBench",
       "status": "success",
-      "updatedAt": "2026-12-09T10:58:37.904090+00:00",
+      "updatedAt": "2026-12-10T14:12:10.222489+00:00",
       "lastFailedAt": "2026-11-09T02:26:13.948387+00:00",
       "lastFailedMessage": "HTTPError: HTTP Error 502: Bad Gateway",
       "cachePath": "/home/runner/work/_temp/model-output/benchmarks/sources/bigcodebench.json",
@@ -80269,7 +79914,7 @@
       "benchmark": "Aider",
       "status": "failed",
       "updatedAt": "2026-12-08T10:44:08.960070+00:00",
-      "lastFailedAt": "2026-12-09T10:58:37.395854+00:00",
+      "lastFailedAt": "2026-12-10T14:12:09.759097+00:00",
       "lastFailedMessage": "HTTPError: HTTP Error 403: rate limit exceeded",
       "cachePath": "/home/runner/work/_temp/model-output/benchmarks/sources/aider_python.json",
       "persisted": true,
