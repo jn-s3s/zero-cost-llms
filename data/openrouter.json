@@ -1,7 +1,7 @@
 {
   "status": "success",
   "count": 11,
-  "updatedAt": "2026-12-10T14:12:03.809791+00:00",
+  "updatedAt": "2026-12-11T14:47:39.523783+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
@@ -85,7 +85,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-09T10:58:29.257070+00:00",
-      "lastSeen": "2026-12-10T14:12:03.809791+00:00",
+      "lastSeen": "2026-12-11T14:47:39.523783+00:00",
       "removedDate": null,
       "status": null
     },
@@ -158,7 +158,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-04T00:51:54.261553+00:00",
-      "lastSeen": "2026-12-10T14:12:03.809791+00:00",
+      "lastSeen": "2026-12-11T14:47:39.523783+00:00",
       "removedDate": null,
       "status": null
     },
@@ -227,7 +227,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-04T00:51:54.261553+00:00",
-      "lastSeen": "2026-12-10T14:12:03.809791+00:00",
+      "lastSeen": "2026-12-11T14:47:39.523783+00:00",
       "removedDate": null,
       "status": null
     },
@@ -284,7 +284,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-01T15:44:44.178258+00:00",
-      "lastSeen": "2026-12-10T14:12:03.809791+00:00",
+      "lastSeen": "2026-12-11T14:47:39.523783+00:00",
       "removedDate": null,
       "status": null
     },
@@ -382,7 +382,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-07T05:42:39.442982+00:00",
-      "lastSeen": "2026-12-10T14:12:03.809791+00:00",
+      "lastSeen": "2026-12-11T14:47:39.523783+00:00",
       "removedDate": null,
       "status": null
     },
@@ -448,29 +448,29 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 905,
-            "win_rate": 20.7,
+            "elo": 903,
+            "win_rate": 20.6,
             "rank": 36
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1092,
-            "win_rate": 36.1,
+            "elo": 1088,
+            "win_rate": 36,
             "rank": 46
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1064,
-            "win_rate": 25.6,
+            "elo": 1065,
+            "win_rate": 25.8,
             "rank": 101
           },
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1187,
-            "win_rate": 31.3,
+            "elo": 1188,
+            "win_rate": 31.4,
             "rank": 96
           },
           {
@@ -483,29 +483,29 @@
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1060,
-            "win_rate": 26.3,
-            "rank": 108
+            "elo": 1062,
+            "win_rate": 26.4,
+            "rank": 107
           },
           {
             "arena": "models",
             "category": "svg",
             "elo": 1115,
-            "win_rate": 25.8,
-            "rank": 79
+            "win_rate": 25.7,
+            "rank": 80
           },
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1128,
-            "win_rate": 31.2,
-            "rank": 90
+            "elo": 1131,
+            "win_rate": 31.7,
+            "rank": 89
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1202,
-            "win_rate": 34.1,
+            "elo": 1204,
+            "win_rate": 34.2,
             "rank": 97
           }
         ],
@@ -533,7 +533,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-16T04:15:42.260496+00:00",
-      "lastSeen": "2026-12-10T14:12:03.809791+00:00",
+      "lastSeen": "2026-12-11T14:47:39.523783+00:00",
       "removedDate": null,
       "status": null
     },
@@ -616,7 +616,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-10T14:12:03.809791+00:00",
+      "lastSeen": "2026-12-11T14:47:39.523783+00:00",
       "removedDate": null,
       "status": null
     },
@@ -687,34 +687,34 @@
             "arena": "agents",
             "category": "pdf",
             "elo": 1120,
-            "win_rate": 38,
+            "win_rate": 38.3,
             "rank": 42
           },
           {
             "arena": "agents",
             "category": "spreadsheet",
-            "elo": 1154,
-            "win_rate": 47.6,
-            "rank": 23
+            "elo": 1140,
+            "win_rate": 45.5,
+            "rank": 27
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1081,
+            "elo": 1080,
             "win_rate": 36.8,
             "rank": 98
           },
           {
             "arena": "models",
             "category": "asciiart",
-            "elo": 1085,
+            "elo": 1082,
             "win_rate": 39.2,
             "rank": 65
           },
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1183,
+            "elo": 1182,
             "win_rate": 34.9,
             "rank": 101
           },
@@ -728,8 +728,8 @@
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1097,
-            "win_rate": 34.4,
+            "elo": 1096,
+            "win_rate": 34.3,
             "rank": 95
           },
           {
@@ -737,19 +737,19 @@
             "category": "svg",
             "elo": 1113,
             "win_rate": 32,
-            "rank": 81
+            "rank": 82
           },
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1118,
+            "elo": 1117,
             "win_rate": 35.3,
-            "rank": 98
+            "rank": 99
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1180,
+            "elo": 1181,
             "win_rate": 34.5,
             "rank": 104
           }
@@ -786,7 +786,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-10T14:12:03.809791+00:00",
+      "lastSeen": "2026-12-11T14:47:39.523783+00:00",
       "removedDate": null,
       "status": null
     },
@@ -881,7 +881,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-10T14:12:03.809791+00:00",
+      "lastSeen": "2026-12-11T14:47:39.523783+00:00",
       "removedDate": null,
       "status": null
     },
@@ -972,7 +972,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-10T14:12:03.809791+00:00",
+      "lastSeen": "2026-12-11T14:47:39.523783+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1066,7 +1066,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:07.404025+00:00",
-      "lastSeen": "2026-12-10T14:12:03.809791+00:00",
+      "lastSeen": "2026-12-11T14:47:39.523783+00:00",
       "removedDate": null,
       "status": null
     },

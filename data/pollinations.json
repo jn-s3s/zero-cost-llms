@@ -1,10 +1,265 @@
 {
   "status": "success",
-  "count": 2,
-  "updatedAt": "2026-12-10T14:12:07.161812+00:00",
+  "count": 4,
+  "updatedAt": "2026-12-11T14:47:45.682822+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
+    {
+      "id": "community/scriptsnsenses-sys/converse-1.4:free",
+      "object": "model",
+      "created": 1796739354,
+      "owned_by": "dgAI",
+      "aliases": [
+        "scriptsnsenses-sys/converse-1.4:free"
+      ],
+      "category": "text",
+      "community": true,
+      "tags": [
+        {
+          "name": "text"
+        },
+        {
+          "name": "community"
+        }
+      ],
+      "title": "Converse 1.4 (FREE)",
+      "description": "Converse 1.4 is the successor of Converse 1.3 by dgAI. Model aims to achieve natural conversations with users without exceeding budgets of the providers.\n\nZDR (Zero Data Retention) policy is applied from our side. No training on your data.",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "required_safety": [],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/text",
+        "/text/{prompt}",
+        "/v1/responses",
+        "/v1/messages"
+      ],
+      "paid_only": false,
+      "pricing": {
+        "currency": "pollen"
+      },
+      "top_provider": {
+        "max_completion_tokens": null
+      },
+      "capabilities": [],
+      "alpha": true,
+      "per_user_rpm": 60,
+      "health": {
+        "status": "degraded",
+        "success_rate": 94,
+        "requests": 50,
+        "listed": true
+      },
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-12-09T10:58:33.141454+00:00",
+      "lastSeen": "2026-12-11T14:47:45.682822+00:00",
+      "removedDate": null,
+      "status": null
+    },
+    {
+      "id": "community/scriptsnsenses-sys/converse-1.3:free",
+      "object": "model",
+      "created": 1796305949,
+      "owned_by": "dgAI",
+      "aliases": [
+        "scriptsnsenses-sys/converse-1.3:free"
+      ],
+      "category": "text",
+      "community": true,
+      "tags": [
+        {
+          "name": "text"
+        },
+        {
+          "name": "community"
+        }
+      ],
+      "title": "Converse 1.3 (FREE)",
+      "description": "Converse 1.3 is a conversational language model developed by dgAI, built to deliver helpful, natural, and engaging AI interactions. Designed for everyday conversations, instruction following, knowledge-based questions and text generation. Converse 1.3 is the first model in the Converse family to be publicly released.\n\nZero Data Retention Policy.",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "required_safety": [],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/text",
+        "/text/{prompt}",
+        "/v1/responses",
+        "/v1/messages"
+      ],
+      "paid_only": false,
+      "pricing": {
+        "currency": "pollen"
+      },
+      "top_provider": {
+        "max_completion_tokens": null
+      },
+      "capabilities": [
+        "tool_calling"
+      ],
+      "tools": true,
+      "alpha": true,
+      "context_length": 32768,
+      "per_user_rpm": 50,
+      "health": {
+        "status": "healthy",
+        "success_rate": 100,
+        "requests": 50,
+        "listed": true
+      },
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-12-04T00:51:58.539161+00:00",
+      "lastSeen": "2026-12-11T14:47:45.682822+00:00",
+      "removedDate": null,
+      "status": null
+    },
+    {
+      "id": "community/scriptsnsenses-sys/gpt-6-luna:free",
+      "object": "model",
+      "created": 1794933665,
+      "owned_by": "dgAI",
+      "aliases": [
+        "scriptsnsenses-sys/gpt-6-luna:free"
+      ],
+      "category": "text",
+      "community": true,
+      "tags": [
+        {
+          "name": "text"
+        },
+        {
+          "name": "community"
+        }
+      ],
+      "title": "GPT 6 Luna (FREE)",
+      "description": "GPT 6 Luna for free.",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "required_safety": [],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/text",
+        "/text/{prompt}",
+        "/v1/responses",
+        "/v1/messages"
+      ],
+      "paid_only": false,
+      "pricing": {
+        "currency": "pollen"
+      },
+      "top_provider": {
+        "max_completion_tokens": null
+      },
+      "capabilities": [
+        "tool_calling",
+        "reasoning"
+      ],
+      "tools": true,
+      "reasoning": true,
+      "alpha": true,
+      "per_user_rpm": 6,
+      "health": {
+        "status": "degraded",
+        "success_rate": 88,
+        "requests": 50,
+        "listed": true
+      },
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-11-18T07:03:58.229466+00:00",
+      "lastSeen": "2026-12-11T14:47:45.682822+00:00",
+      "removedDate": null,
+      "status": null
+    },
+    {
+      "id": "community/YoannDev90/vercel-nemotron-3.5-lightning:free",
+      "object": "model",
+      "created": 1792503218,
+      "owned_by": "Awesome Free AI API",
+      "aliases": [
+        "YoannDev90/vercel-nemotron-3.5-lightning:free"
+      ],
+      "category": "text",
+      "community": true,
+      "tags": [
+        {
+          "name": "text"
+        },
+        {
+          "name": "community"
+        }
+      ],
+      "title": "Nemotron 3.5 Lightning",
+      "description": "Open-weight reasoning and chat model for long-running agents, sub-agent work, chatbots, and RAG systems.",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "required_safety": [],
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/text",
+        "/text/{prompt}",
+        "/v1/responses",
+        "/v1/messages"
+      ],
+      "paid_only": false,
+      "pricing": {
+        "currency": "pollen"
+      },
+      "top_provider": {
+        "max_completion_tokens": null
+      },
+      "capabilities": [
+        "tool_calling",
+        "reasoning"
+      ],
+      "tools": true,
+      "reasoning": true,
+      "alpha": true,
+      "context_length": 1000000,
+      "per_user_rpm": null,
+      "health": {
+        "status": "healthy",
+        "success_rate": 96,
+        "requests": 50,
+        "listed": true
+      },
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-10-21T04:25:43.047041+00:00",
+      "lastSeen": "2026-12-11T14:47:45.682822+00:00",
+      "removedDate": null,
+      "status": null
+    },
     {
       "id": "community/Catniti/sensenova-6.8-flash-lite:free",
       "object": "model",
@@ -66,197 +321,10 @@
       "curated_benchmarks": null,
       "swe_bench_score": null,
       "swe_bench_tier": null,
-      "presence": "active",
+      "presence": "removed",
       "firstSeen": "2026-11-09T05:56:06.506182+00:00",
       "lastSeen": "2026-12-10T14:12:07.161812+00:00",
-      "removedDate": null,
-      "status": null
-    },
-    {
-      "id": "community/YoannDev90/vercel-nemotron-3.5-lightning:free",
-      "object": "model",
-      "created": 1792503218,
-      "owned_by": "Awesome Free AI API",
-      "aliases": [
-        "YoannDev90/vercel-nemotron-3.5-lightning:free"
-      ],
-      "category": "text",
-      "community": true,
-      "tags": [
-        {
-          "name": "text"
-        },
-        {
-          "name": "community"
-        }
-      ],
-      "title": "Nemotron 3.5 Lightning",
-      "description": "Open-weight reasoning and chat model for long-running agents, sub-agent work, chatbots, and RAG systems.",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "required_safety": [],
-      "supported_endpoints": [
-        "/v1/chat/completions",
-        "/text",
-        "/text/{prompt}",
-        "/v1/responses",
-        "/v1/messages"
-      ],
-      "paid_only": false,
-      "pricing": {
-        "currency": "pollen"
-      },
-      "top_provider": {
-        "max_completion_tokens": null
-      },
-      "capabilities": [
-        "tool_calling",
-        "reasoning"
-      ],
-      "tools": true,
-      "reasoning": true,
-      "alpha": true,
-      "context_length": 1000000,
-      "per_user_rpm": null,
-      "health": {
-        "status": "healthy",
-        "success_rate": 98,
-        "requests": 50
-      },
-      "benchmarks": null,
-      "curated_benchmarks": null,
-      "swe_bench_score": null,
-      "swe_bench_tier": null,
-      "presence": "active",
-      "firstSeen": "2026-10-21T04:25:43.047041+00:00",
-      "lastSeen": "2026-12-10T14:12:07.161812+00:00",
-      "removedDate": null,
-      "status": null
-    },
-    {
-      "id": "community/scriptsnsenses-sys/converse-1.4:free",
-      "object": "model",
-      "created": 1796739354,
-      "owned_by": "dgAI",
-      "aliases": [
-        "scriptsnsenses-sys/converse-1.4:free"
-      ],
-      "category": "text",
-      "community": true,
-      "tags": [
-        {
-          "name": "text"
-        },
-        {
-          "name": "community"
-        }
-      ],
-      "title": "Converse 1.4 (FREE)",
-      "description": "Converse 1.4 is the successor of Converse 1.3 by dgAI. Model aims to achieve natural conversations with users without exceeding budgets of the providers.\n\nZDR (Zero Data Retention) policy is applied from our side. No training on your data.",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "required_safety": [],
-      "supported_endpoints": [
-        "/v1/chat/completions",
-        "/text",
-        "/text/{prompt}",
-        "/v1/responses",
-        "/v1/messages"
-      ],
-      "paid_only": false,
-      "pricing": {
-        "currency": "pollen"
-      },
-      "top_provider": {
-        "max_completion_tokens": null
-      },
-      "capabilities": [],
-      "alpha": true,
-      "per_user_rpm": 60,
-      "health": {
-        "status": "degraded",
-        "success_rate": 94,
-        "requests": 50
-      },
-      "benchmarks": null,
-      "curated_benchmarks": null,
-      "swe_bench_score": null,
-      "swe_bench_tier": null,
-      "presence": "removed",
-      "firstSeen": "2026-12-09T10:58:33.141454+00:00",
-      "lastSeen": "2026-12-09T10:58:33.141454+00:00",
-      "removedDate": "2026-12-10T14:12:07.161812+00:00",
-      "status": null
-    },
-    {
-      "id": "community/scriptsnsenses-sys/converse-1.3:free",
-      "object": "model",
-      "created": 1796305949,
-      "owned_by": "dgAI",
-      "aliases": [
-        "scriptsnsenses-sys/converse-1.3:free"
-      ],
-      "category": "text",
-      "community": true,
-      "tags": [
-        {
-          "name": "text"
-        },
-        {
-          "name": "community"
-        }
-      ],
-      "title": "Converse 1.3 (FREE)",
-      "description": "Converse 1.3 is a conversational language model developed by dgAI, built to deliver helpful, natural, and engaging AI interactions. Designed for everyday conversations, instruction following, knowledge-based questions and text generation. Converse 1.3 is the first model in the Converse family to be publicly released.\n\nZero Data Retention Policy.",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "required_safety": [],
-      "supported_endpoints": [
-        "/v1/chat/completions",
-        "/text",
-        "/text/{prompt}",
-        "/v1/responses",
-        "/v1/messages"
-      ],
-      "paid_only": false,
-      "pricing": {
-        "currency": "pollen"
-      },
-      "top_provider": {
-        "max_completion_tokens": null
-      },
-      "capabilities": [
-        "tool_calling"
-      ],
-      "tools": true,
-      "alpha": true,
-      "context_length": 32768,
-      "per_user_rpm": 50,
-      "health": {
-        "status": "degraded",
-        "success_rate": 94,
-        "requests": 50
-      },
-      "benchmarks": null,
-      "curated_benchmarks": null,
-      "swe_bench_score": null,
-      "swe_bench_tier": null,
-      "presence": "removed",
-      "firstSeen": "2026-12-04T00:51:58.539161+00:00",
-      "lastSeen": "2026-12-09T10:58:33.141454+00:00",
-      "removedDate": "2026-12-10T14:12:07.161812+00:00",
+      "removedDate": "2026-12-11T14:47:45.682822+00:00",
       "status": null
     },
     {
@@ -323,73 +391,6 @@
       "firstSeen": "2026-11-08T05:46:07.554146+00:00",
       "lastSeen": "2026-12-07T07:44:33.633011+00:00",
       "removedDate": "2026-12-08T10:44:05.008006+00:00",
-      "status": null
-    },
-    {
-      "id": "community/scriptsnsenses-sys/gpt-6-luna:free",
-      "object": "model",
-      "created": 1794933665,
-      "owned_by": "dgAI",
-      "aliases": [
-        "scriptsnsenses-sys/gpt-6-luna:free"
-      ],
-      "category": "text",
-      "community": true,
-      "tags": [
-        {
-          "name": "text"
-        },
-        {
-          "name": "community"
-        }
-      ],
-      "title": "GPT 6 Luna (FREE)",
-      "description": "GPT 6 Luna for free.",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "required_safety": [
-        "privacy",
-        "secrets"
-      ],
-      "supported_endpoints": [
-        "/v1/chat/completions",
-        "/text",
-        "/text/{prompt}",
-        "/v1/responses",
-        "/v1/messages"
-      ],
-      "paid_only": false,
-      "pricing": {
-        "currency": "pollen"
-      },
-      "top_provider": {
-        "max_completion_tokens": null
-      },
-      "capabilities": [
-        "tool_calling",
-        "reasoning"
-      ],
-      "tools": true,
-      "reasoning": true,
-      "alpha": true,
-      "per_user_rpm": 6,
-      "health": {
-        "status": "healthy",
-        "success_rate": 100,
-        "requests": 50
-      },
-      "benchmarks": null,
-      "curated_benchmarks": null,
-      "swe_bench_score": null,
-      "swe_bench_tier": null,
-      "presence": "removed",
-      "firstSeen": "2026-11-18T07:03:58.229466+00:00",
-      "lastSeen": "2026-12-05T07:21:41.735986+00:00",
-      "removedDate": "2026-12-06T07:08:29.221858+00:00",
       "status": null
     },
     {

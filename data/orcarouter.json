@@ -1,7 +1,7 @@
 {
   "status": "success",
   "count": 6,
-  "updatedAt": "2026-12-10T14:12:06.269009+00:00",
+  "updatedAt": "2026-12-11T14:47:43.588187+00:00",
   "lastFailedAt": "2026-10-12T05:41:45.812325+00:00",
   "lastFailedMessage": "URLError: <urlopen error timed out>",
   "data": [
@@ -25,7 +25,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:11.042004+00:00",
-      "lastSeen": "2026-12-10T14:12:06.269009+00:00",
+      "lastSeen": "2026-12-11T14:47:43.588187+00:00",
       "removedDate": null,
       "status": null
     },
@@ -51,7 +51,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:11.042004+00:00",
-      "lastSeen": "2026-12-10T14:12:06.269009+00:00",
+      "lastSeen": "2026-12-11T14:47:43.588187+00:00",
       "removedDate": null,
       "status": null
     },
@@ -80,7 +80,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-18T04:13:46.849072+00:00",
-      "lastSeen": "2026-12-10T14:12:06.269009+00:00",
+      "lastSeen": "2026-12-11T14:47:43.588187+00:00",
       "removedDate": null,
       "status": null
     },
@@ -101,7 +101,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:11.042004+00:00",
-      "lastSeen": "2026-12-10T14:12:06.269009+00:00",
+      "lastSeen": "2026-12-11T14:47:43.588187+00:00",
       "removedDate": null,
       "status": null
     },
@@ -122,7 +122,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:11.042004+00:00",
-      "lastSeen": "2026-12-10T14:12:06.269009+00:00",
+      "lastSeen": "2026-12-11T14:47:43.588187+00:00",
       "removedDate": null,
       "status": null
     },
@@ -150,7 +150,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:11.042004+00:00",
-      "lastSeen": "2026-12-10T14:12:06.269009+00:00",
+      "lastSeen": "2026-12-11T14:47:43.588187+00:00",
       "removedDate": null,
       "status": null
     },

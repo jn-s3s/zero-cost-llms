@@ -1,14 +1,14 @@
 {
   "status": "success",
   "count": 11,
-  "updatedAt": "2026-12-10T14:12:07.206754+00:00",
+  "updatedAt": "2026-12-11T14:47:45.816461+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
     {
       "id": "mimo-v2.6-flash-free",
       "object": "model",
-      "created": 1796911927,
+      "created": 1797000465,
       "owned_by": "opencode",
       "name": "MiMo-V2.6-Flash Free",
       "canonical_id": "xiaomi/mimo-v2.6-flash",
@@ -86,7 +86,8 @@
               "choice": [
                 "auto"
               ],
-              "updates": []
+              "updates": [],
+              "async": false
             }
           }
         }
@@ -98,14 +99,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:11.756466+00:00",
-      "lastSeen": "2026-12-10T14:12:07.206754+00:00",
+      "lastSeen": "2026-12-11T14:47:45.816461+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "deepseek-v4.1-flash-free",
       "object": "model",
-      "created": 1796911927,
+      "created": 1797000465,
       "owned_by": "opencode",
       "name": "DeepSeek V4.1 Flash Free",
       "canonical_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -183,7 +184,8 @@
                 "required",
                 "tool"
               ],
-              "updates": []
+              "updates": [],
+              "async": false
             }
           }
         }
@@ -195,14 +197,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-16T04:15:49.866960+00:00",
-      "lastSeen": "2026-12-10T14:12:07.206754+00:00",
+      "lastSeen": "2026-12-11T14:47:45.816461+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "iceman-free",
       "object": "model",
-      "created": 1796911927,
+      "created": 1797000465,
       "owned_by": "opencode",
       "name": "Iceman Free",
       "type": "chat",
@@ -254,7 +256,8 @@
           },
           "capabilities": {
             "tools": {
-              "updates": []
+              "updates": [],
+              "async": false
             }
           }
         }
@@ -266,14 +269,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-07T05:42:44.562202+00:00",
-      "lastSeen": "2026-12-10T14:12:07.206754+00:00",
+      "lastSeen": "2026-12-11T14:47:45.816461+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "nemotron-3.5-super-vl-free",
       "object": "model",
-      "created": 1796911927,
+      "created": 1797000465,
       "owned_by": "opencode",
       "name": "Nemotron 3.5 Super VL Free",
       "canonical_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
@@ -344,7 +347,8 @@
           },
           "capabilities": {
             "tools": {
-              "updates": []
+              "updates": [],
+              "async": false
             }
           }
         }
@@ -356,14 +360,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-16T04:15:49.866960+00:00",
-      "lastSeen": "2026-12-10T14:12:07.206754+00:00",
+      "lastSeen": "2026-12-11T14:47:45.816461+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "jev-1.13-free",
       "object": "model",
-      "created": 1796911927,
+      "created": 1797000465,
       "owned_by": "opencode",
       "name": "Jev 1.13 Free",
       "type": "decision",
@@ -426,14 +430,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:11.756466+00:00",
-      "lastSeen": "2026-12-10T14:12:07.206754+00:00",
+      "lastSeen": "2026-12-11T14:47:45.816461+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "nemotron-3.5-lightning-free",
       "object": "model",
-      "created": 1796911927,
+      "created": 1797000465,
       "owned_by": "opencode",
       "name": "Nemotron 3.5 Lightning Free",
       "canonical_id": "nvidia/nemotron-3.5-lightning",
@@ -495,7 +499,8 @@
           },
           "capabilities": {
             "tools": {
-              "updates": []
+              "updates": [],
+              "async": false
             }
           }
         }
@@ -507,14 +512,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:11.756466+00:00",
-      "lastSeen": "2026-12-10T14:12:07.206754+00:00",
+      "lastSeen": "2026-12-11T14:47:45.816461+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "hy4-flash-free",
       "object": "model",
-      "created": 1796911927,
+      "created": 1797000465,
       "owned_by": "opencode",
       "name": "Hy4 flash Free",
       "canonical_id": "tencent/hy4-flash",
@@ -580,7 +585,8 @@
           },
           "capabilities": {
             "tools": {
-              "updates": []
+              "updates": [],
+              "async": false
             }
           }
         }
@@ -592,14 +598,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-17T07:40:43.805517+00:00",
-      "lastSeen": "2026-12-10T14:12:07.206754+00:00",
+      "lastSeen": "2026-12-11T14:47:45.816461+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "seaglass-alpha-free",
       "object": "model",
-      "created": 1796911927,
+      "created": 1797000465,
       "owned_by": "opencode",
       "name": "Seaglass Alpha Free",
       "type": "chat",
@@ -663,7 +669,8 @@
           },
           "capabilities": {
             "tools": {
-              "updates": []
+              "updates": [],
+              "async": false
             }
           }
         }
@@ -675,14 +682,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-26T07:58:03.461695+00:00",
-      "lastSeen": "2026-12-10T14:12:07.206754+00:00",
+      "lastSeen": "2026-12-11T14:47:45.816461+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "subq-savant-1.4-free",
       "object": "model",
-      "created": 1796911927,
+      "created": 1797000465,
       "owned_by": "opencode",
       "name": "SubQ Savant 1.4 Free",
       "canonical_id": "subquadratic/subq-savant-1.4",
@@ -761,7 +768,8 @@
                 "auto",
                 "none"
               ],
-              "updates": []
+              "updates": [],
+              "async": false
             }
           }
         }
@@ -773,13 +781,13 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-05T07:21:41.913171+00:00",
-      "lastSeen": "2026-12-10T14:12:07.206754+00:00",
+      "lastSeen": "2026-12-11T14:47:45.816461+00:00",
       "removedDate": null
     },
     {
       "id": "muse-ember-1.1-free",
       "object": "model",
-      "created": 1796911927,
+      "created": 1797000465,
       "owned_by": "opencode",
       "name": "Muse Ember 1.1 Free",
       "canonical_id": "meta/muse-ember-1.1",
@@ -851,7 +859,8 @@
           },
           "capabilities": {
             "tools": {
-              "updates": []
+              "updates": [],
+              "async": false
             }
           }
         }
@@ -863,14 +872,14 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-09T10:58:33.612945+00:00",
-      "lastSeen": "2026-12-10T14:12:07.206754+00:00",
+      "lastSeen": "2026-12-11T14:47:45.816461+00:00",
       "removedDate": null,
       "status": null
     },
     {
       "id": "flint-v1.1-free",
       "object": "model",
-      "created": 1796911927,
+      "created": 1797000465,
       "owned_by": "opencode",
       "name": "Flint 1.1 Free",
       "canonical_id": "recursive/flint-v1.1",
@@ -937,7 +946,8 @@
                 "required",
                 "tool"
               ],
-              "updates": []
+              "updates": [],
+              "async": false
             }
           }
         }
@@ -949,7 +959,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-10T14:12:07.206754+00:00",
-      "lastSeen": "2026-12-10T14:12:07.206754+00:00",
+      "lastSeen": "2026-12-11T14:47:45.816461+00:00",
       "removedDate": null,
       "status": null
     },

@@ -1,22 +1,22 @@
 {
   "schemaVersion": 3,
   "status": "success",
-  "updatedAt": "2026-12-10T14:12:09.636222+00:00",
+  "updatedAt": "2026-12-11T14:47:49.583659+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
-  "generationId": "b47fb69f45914fcd87a809432870dc98",
+  "generationId": "ebc3adf82e4b4b4ea9b7109c20677a0c",
   "policyVersion": "coding-recommendation-v1",
   "tierInterpretation": "Provisional source-relative recommendation, not calibrated coding ability or task-success percentage",
   "summary": {
-    "activeOfferings": 200,
+    "activeOfferings": 203,
     "eligibleOfferings": 72,
     "excludedOfferings": 43,
-    "uncertainOfferings": 85,
-    "models": 143,
+    "uncertainOfferings": 88,
+    "models": 145,
     "modelsWithGenerationEvidence": 8,
     "modelsWithEditingEvidence": 6,
     "ratedModels": 7,
-    "unratedModels": 136,
+    "unratedModels": 138,
     "tierCounts": {
       "S+": 0,
       "S": 0,
@@ -26,51 +26,51 @@
       "B+": 3,
       "B": 0,
       "C": 3,
-      "Unrated": 136
+      "Unrated": 138
     }
   },
   "sourceStates": [
     {
       "sourceId": "livebench",
       "benchmark": "LiveBench",
-      "status": "failed",
-      "updatedAt": "2026-12-08T10:44:09.619045+00:00",
+      "status": "success",
+      "updatedAt": "2026-12-11T14:47:51.132636+00:00",
       "lastFailedAt": "2026-12-10T14:12:09.713879+00:00",
       "hasSnapshot": true,
       "revision": "19e766a5de4de07d672ed5bf9f0a69ceed1d39bf",
       "origin": "cache",
-      "refreshStatus": "failed",
+      "refreshStatus": "success",
       "refreshPersisted": true
     },
     {
       "sourceId": "evalplus",
       "benchmark": "EvalPlus",
-      "status": "failed",
-      "updatedAt": "2026-12-08T10:44:08.972395+00:00",
+      "status": "success",
+      "updatedAt": "2026-12-11T14:47:50.212380+00:00",
       "lastFailedAt": "2026-12-10T14:12:09.713490+00:00",
       "hasSnapshot": true,
       "revision": "87418456d3a8c2bc6265f24ff91d2dd0e7993f4b",
       "origin": "cache",
-      "refreshStatus": "failed",
+      "refreshStatus": "success",
       "refreshPersisted": true
     },
     {
       "sourceId": "aider_polyglot",
       "benchmark": "Aider",
-      "status": "failed",
-      "updatedAt": "2026-12-08T10:44:08.849238+00:00",
+      "status": "success",
+      "updatedAt": "2026-12-11T14:47:49.960543+00:00",
       "lastFailedAt": "2026-12-10T14:12:09.709547+00:00",
       "hasSnapshot": true,
       "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
       "origin": "cache",
-      "refreshStatus": "failed",
+      "refreshStatus": "success",
       "refreshPersisted": true
     },
     {
       "sourceId": "bigcodebench",
       "benchmark": "BigCodeBench",
       "status": "success",
-      "updatedAt": "2026-12-10T14:12:10.222489+00:00",
+      "updatedAt": "2026-12-11T14:47:50.447119+00:00",
       "lastFailedAt": "2026-11-09T02:26:13.948387+00:00",
       "hasSnapshot": true,
       "revision": "08ceb6b15ecd9c0f7c82932e4e248208ffeeb9b4",
@@ -81,13 +81,13 @@
     {
       "sourceId": "aider_python",
       "benchmark": "Aider",
-      "status": "failed",
-      "updatedAt": "2026-12-08T10:44:08.960070+00:00",
+      "status": "success",
+      "updatedAt": "2026-12-11T14:47:50.166514+00:00",
       "lastFailedAt": "2026-12-10T14:12:09.759097+00:00",
       "hasSnapshot": true,
       "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
       "origin": "cache",
-      "refreshStatus": "failed",
+      "refreshStatus": "success",
       "refreshPersisted": true
     }
   ],
@@ -281,7 +281,7 @@
       "tier": "A-",
       "index": 56.4,
       "basis": "both_workloads",
-      "confidence": "limited",
+      "confidence": "moderate",
       "provisional": true
     },
     {
@@ -508,7 +508,7 @@
       "identityStatus": "established",
       "providers": [
         {
-          "providerId": "kilo",
+          "providerId": "cline",
           "modelId": "google/gemma-4-31b-it:free"
         },
         {
@@ -691,7 +691,7 @@
       "tier": "C",
       "index": 22.5,
       "basis": "both_workloads",
-      "confidence": "limited",
+      "confidence": "moderate",
       "provisional": true
     },
     {
@@ -1525,6 +1525,10 @@
       "identityStatus": "established",
       "providers": [
         {
+          "providerId": "cline",
+          "modelId": "google/gemma-4-26b-a4b-it:free"
+        },
+        {
           "providerId": "cloudflare",
           "modelId": "328adb49-4a7d-43e3-a2d5-802ae8100fe7"
         },
@@ -2169,25 +2173,6 @@
       "provisional": false
     },
     {
-      "modelId": "offering:kilo:liquid/lfm-3-1.7b:free",
-      "name": "LiquidAI: LFM3-1.7B (free)",
-      "eligibility": "eligible",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "kilo",
-          "modelId": "liquid/lfm-3-1.7b:free"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
       "modelId": "offering:kilo:meta/muse-ember-1.1:free",
       "name": "Meta: Muse Ember 1.1 (free)",
       "eligibility": "eligible",
@@ -2815,6 +2800,25 @@
       "provisional": false
     },
     {
+      "modelId": "offering:nvidia:thinkingmachines/inkling-2-mini",
+      "name": "thinkingmachines/inkling-2-mini",
+      "eligibility": "uncertain",
+      "identityStatus": "unresolved",
+      "providers": [
+        {
+          "providerId": "nvidia",
+          "modelId": "thinkingmachines/inkling-2-mini"
+        }
+      ],
+      "generationDebugging": [],
+      "repositoryEditing": [],
+      "tier": "Unrated",
+      "index": null,
+      "basis": "no_usable_scoring_evidence",
+      "confidence": "none",
+      "provisional": false
+    },
+    {
       "modelId": "offering:nvidia:thinkingmachines/inkling-2-small",
       "name": "thinkingmachines/inkling-2-small",
       "eligibility": "uncertain",
@@ -3309,14 +3313,14 @@
       "provisional": false
     },
     {
-      "modelId": "offering:pollinations:community/Catniti/sensenova-6.8-flash-lite:free",
-      "name": "community/Catniti/sensenova-6.8-flash-lite:free",
+      "modelId": "offering:pollinations:community/YoannDev90/vercel-nemotron-3.5-lightning:free",
+      "name": "community/YoannDev90/vercel-nemotron-3.5-lightning:free",
       "eligibility": "eligible",
       "identityStatus": "unresolved",
       "providers": [
         {
           "providerId": "pollinations",
-          "modelId": "community/Catniti/sensenova-6.8-flash-lite:free"
+          "modelId": "community/YoannDev90/vercel-nemotron-3.5-lightning:free"
         }
       ],
       "generationDebugging": [],
@@ -3328,14 +3332,52 @@
       "provisional": false
     },
     {
-      "modelId": "offering:pollinations:community/YoannDev90/vercel-nemotron-3.5-lightning:free",
-      "name": "community/YoannDev90/vercel-nemotron-3.5-lightning:free",
+      "modelId": "offering:pollinations:community/scriptsnsenses-sys/converse-1.3:free",
+      "name": "community/scriptsnsenses-sys/converse-1.3:free",
       "eligibility": "eligible",
       "identityStatus": "unresolved",
       "providers": [
         {
           "providerId": "pollinations",
-          "modelId": "community/YoannDev90/vercel-nemotron-3.5-lightning:free"
+          "modelId": "community/scriptsnsenses-sys/converse-1.3:free"
+        }
+      ],
+      "generationDebugging": [],
+      "repositoryEditing": [],
+      "tier": "Unrated",
+      "index": null,
+      "basis": "no_usable_scoring_evidence",
+      "confidence": "none",
+      "provisional": false
+    },
+    {
+      "modelId": "offering:pollinations:community/scriptsnsenses-sys/converse-1.4:free",
+      "name": "community/scriptsnsenses-sys/converse-1.4:free",
+      "eligibility": "eligible",
+      "identityStatus": "unresolved",
+      "providers": [
+        {
+          "providerId": "pollinations",
+          "modelId": "community/scriptsnsenses-sys/converse-1.4:free"
+        }
+      ],
+      "generationDebugging": [],
+      "repositoryEditing": [],
+      "tier": "Unrated",
+      "index": null,
+      "basis": "no_usable_scoring_evidence",
+      "confidence": "none",
+      "provisional": false
+    },
+    {
+      "modelId": "offering:pollinations:community/scriptsnsenses-sys/gpt-6-luna:free",
+      "name": "community/scriptsnsenses-sys/gpt-6-luna:free",
+      "eligibility": "eligible",
+      "identityStatus": "unresolved",
+      "providers": [
+        {
+          "providerId": "pollinations",
+          "modelId": "community/scriptsnsenses-sys/gpt-6-luna:free"
         }
       ],
       "generationDebugging": [],
@@ -3425,6 +3467,6 @@
   ],
   "auditRef": {
     "path": "coding-audit.json",
-    "generationId": "b47fb69f45914fcd87a809432870dc98"
+    "generationId": "ebc3adf82e4b4b4ea9b7109c20677a0c"
   }
 }

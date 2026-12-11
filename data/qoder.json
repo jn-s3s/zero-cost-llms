@@ -2,7 +2,7 @@
   "status": "failed",
   "count": 1,
   "updatedAt": "2026-11-06T06:16:31.646642+00:00",
-  "lastFailedAt": "2026-12-10T14:12:09.335811+00:00",
+  "lastFailedAt": "2026-12-11T14:47:48.916381+00:00",
   "lastFailedMessage": "EmptyFetchError: fetched no free models",
   "data": [
     {
