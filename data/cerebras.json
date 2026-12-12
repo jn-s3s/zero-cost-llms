@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 2,
-  "updatedAt": "2026-12-11T14:47:49.446603+00:00",
+  "count": 3,
+  "updatedAt": "2026-12-12T14:36:02.297884+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
@@ -23,7 +23,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:15.136455+00:00",
-      "lastSeen": "2026-12-11T14:47:49.446603+00:00",
+      "lastSeen": "2026-12-12T14:36:02.297884+00:00",
       "removedDate": null,
       "status": null
     },
@@ -51,7 +51,29 @@
       "swe_bench_tier": "B",
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:15.136455+00:00",
-      "lastSeen": "2026-12-11T14:47:49.446603+00:00",
+      "lastSeen": "2026-12-12T14:36:02.297884+00:00",
+      "removedDate": null,
+      "status": null
+    },
+    {
+      "id": "inkling-2-small",
+      "object": "model",
+      "created": 0,
+      "owned_by": "Cerebras",
+      "rate_limits": {
+        "rpm": 15,
+        "uncached_tpm": 30000,
+        "total_tpm": 150000,
+        "tph": 1000000,
+        "tpd": 1000000
+      },
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-12-12T14:36:02.297884+00:00",
+      "lastSeen": "2026-12-12T14:36:02.297884+00:00",
       "removedDate": null,
       "status": null
     }

@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 49,
-  "updatedAt": "2026-12-11T14:47:42.745801+00:00",
+  "count": 50,
+  "updatedAt": "2026-12-12T14:35:57.796086+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
@@ -43,7 +43,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -117,7 +117,7 @@
       "swe_bench_tier": "B",
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -155,7 +155,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -193,7 +193,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -225,7 +225,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -267,7 +267,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-19T07:04:08.738264+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -319,7 +319,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -357,7 +357,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -389,7 +389,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -439,7 +439,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -467,7 +467,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -503,7 +503,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -537,7 +537,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -583,7 +583,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -638,7 +638,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -666,7 +666,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -716,7 +716,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-02T03:35:33.068300+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -774,7 +774,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -812,7 +812,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -867,7 +867,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -899,7 +899,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -946,7 +946,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -988,7 +988,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-20T04:33:28.532117+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1043,7 +1043,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1082,7 +1082,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1114,7 +1114,57 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
+      "removedDate": null,
+      "status": null
+    },
+    {
+      "id": "5a1e6633-81b3-49f1-b795-aef5161f679c",
+      "source": 1,
+      "name": "@cf/cloudflare/clef-2",
+      "description": "Clef 2 is Cloudflare's most accurate multimodal decision model. It turns a state and a schema of typed questions into decisions. It reads the state as text, JSON, or up to 32 images, and returns a probability for every allowed option of every question.",
+      "task": {
+        "id": "c329a1f9-323d-4e91-b2aa-582dd4188d34",
+        "name": "Text Generation",
+        "description": "Family of generative text models, such as large language models (LLM), that can be adapted for a variety of natural language tasks."
+      },
+      "created_at": "2026-12-10 04:18:17.741",
+      "tags": [],
+      "properties": [
+        {
+          "property_id": "context_window",
+          "value": "65536"
+        },
+        {
+          "property_id": "price",
+          "value": [
+            {
+              "unit": "per M input tokens",
+              "price": 0.24,
+              "currency": "USD"
+            }
+          ]
+        },
+        {
+          "property_id": "info",
+          "value": "https://huggingface.co/Cloudflare/clef-2"
+        },
+        {
+          "property_id": "terms",
+          "value": "https://huggingface.co/Cloudflare/clef-2/blob/main/LICENSE"
+        },
+        {
+          "property_id": "vision",
+          "value": "true"
+        }
+      ],
+      "benchmarks": null,
+      "curated_benchmarks": null,
+      "swe_bench_score": null,
+      "swe_bench_tier": null,
+      "presence": "active",
+      "firstSeen": "2026-12-12T14:35:57.796086+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1164,7 +1214,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1200,7 +1250,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1242,7 +1292,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-10T05:34:18.663795+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1289,7 +1339,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1343,7 +1393,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1386,7 +1436,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1418,7 +1468,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1493,7 +1543,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1544,7 +1594,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1599,7 +1649,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1631,7 +1681,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-16T04:15:46.868795+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1712,7 +1762,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1750,7 +1800,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1800,7 +1850,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1868,7 +1918,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1891,7 +1941,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1938,7 +1988,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -1985,7 +2035,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -2044,7 +2094,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -2094,7 +2144,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-02T03:35:33.068300+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -2117,7 +2167,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-13T06:19:50.136189+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -2167,7 +2217,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },
@@ -2217,7 +2267,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-01T12:22:10.042945+00:00",
-      "lastSeen": "2026-12-11T14:47:42.745801+00:00",
+      "lastSeen": "2026-12-12T14:35:57.796086+00:00",
       "removedDate": null,
       "status": null
     },

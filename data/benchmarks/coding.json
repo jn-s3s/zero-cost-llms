@@ -1,22 +1,22 @@
 {
   "schemaVersion": 3,
   "status": "success",
-  "updatedAt": "2026-12-11T14:47:49.583659+00:00",
+  "updatedAt": "2026-12-12T14:36:02.469025+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
-  "generationId": "ebc3adf82e4b4b4ea9b7109c20677a0c",
+  "generationId": "662e2a2373374a59b2fdbee921c710fc",
   "policyVersion": "coding-recommendation-v1",
   "tierInterpretation": "Provisional source-relative recommendation, not calibrated coding ability or task-success percentage",
   "summary": {
-    "activeOfferings": 203,
+    "activeOfferings": 205,
     "eligibleOfferings": 72,
     "excludedOfferings": 43,
-    "uncertainOfferings": 88,
-    "models": 145,
-    "modelsWithGenerationEvidence": 8,
-    "modelsWithEditingEvidence": 6,
-    "ratedModels": 7,
-    "unratedModels": 138,
+    "uncertainOfferings": 90,
+    "models": 147,
+    "modelsWithGenerationEvidence": 9,
+    "modelsWithEditingEvidence": 7,
+    "ratedModels": 8,
+    "unratedModels": 139,
     "tierCounts": {
       "S+": 0,
       "S": 0,
@@ -24,9 +24,9 @@
       "A": 0,
       "A-": 1,
       "B+": 3,
-      "B": 0,
+      "B": 1,
       "C": 3,
-      "Unrated": 138
+      "Unrated": 139
     }
   },
   "sourceStates": [
@@ -34,7 +34,7 @@
       "sourceId": "livebench",
       "benchmark": "LiveBench",
       "status": "success",
-      "updatedAt": "2026-12-11T14:47:51.132636+00:00",
+      "updatedAt": "2026-12-12T14:36:05.005451+00:00",
       "lastFailedAt": "2026-12-10T14:12:09.713879+00:00",
       "hasSnapshot": true,
       "revision": "19e766a5de4de07d672ed5bf9f0a69ceed1d39bf",
@@ -46,7 +46,7 @@
       "sourceId": "evalplus",
       "benchmark": "EvalPlus",
       "status": "success",
-      "updatedAt": "2026-12-11T14:47:50.212380+00:00",
+      "updatedAt": "2026-12-12T14:36:03.283741+00:00",
       "lastFailedAt": "2026-12-10T14:12:09.713490+00:00",
       "hasSnapshot": true,
       "revision": "87418456d3a8c2bc6265f24ff91d2dd0e7993f4b",
@@ -58,7 +58,7 @@
       "sourceId": "aider_polyglot",
       "benchmark": "Aider",
       "status": "success",
-      "updatedAt": "2026-12-11T14:47:49.960543+00:00",
+      "updatedAt": "2026-12-12T14:36:02.958366+00:00",
       "lastFailedAt": "2026-12-10T14:12:09.709547+00:00",
       "hasSnapshot": true,
       "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
@@ -70,7 +70,7 @@
       "sourceId": "bigcodebench",
       "benchmark": "BigCodeBench",
       "status": "success",
-      "updatedAt": "2026-12-11T14:47:50.447119+00:00",
+      "updatedAt": "2026-12-12T14:36:03.334064+00:00",
       "lastFailedAt": "2026-11-09T02:26:13.948387+00:00",
       "hasSnapshot": true,
       "revision": "08ceb6b15ecd9c0f7c82932e4e248208ffeeb9b4",
@@ -82,7 +82,7 @@
       "sourceId": "aider_python",
       "benchmark": "Aider",
       "status": "success",
-      "updatedAt": "2026-12-11T14:47:50.166514+00:00",
+      "updatedAt": "2026-12-12T14:36:03.250922+00:00",
       "lastFailedAt": "2026-12-10T14:12:09.759097+00:00",
       "hasSnapshot": true,
       "revision": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
@@ -497,6 +497,64 @@
       ],
       "tier": "B+",
       "index": 44.3,
+      "basis": "both_workloads",
+      "confidence": "limited",
+      "provisional": true
+    },
+    {
+      "modelId": "checkpoint:minimax-m2.7",
+      "name": "MiniMax M2.7",
+      "eligibility": "uncertain",
+      "identityStatus": "established",
+      "providers": [
+        {
+          "providerId": "llm7",
+          "modelId": "minimax-m2.7"
+        }
+      ],
+      "generationDebugging": [
+        {
+          "benchmark": "LiveBench",
+          "evaluatedModelId": "minimax-m2.7",
+          "cohort": "livebench:2026-01-08:coding",
+          "metric": "category_mean",
+          "score": 54.899,
+          "unit": "score_0_100",
+          "configuration": {
+            "category": "Coding",
+            "taskColumns": [
+              "code_generation",
+              "code_completion"
+            ]
+          },
+          "evidenceId": "evidence:377d7163a68b4e93ad541834",
+          "applicability": "checkpoint_evidence_endpoint_unverified",
+          "configurationStatus": "published"
+        }
+      ],
+      "repositoryEditing": [
+        {
+          "benchmark": "LiveBench",
+          "evaluatedModelId": "minimax-m2.7",
+          "cohort": "livebench:2026-01-08:agentic_coding",
+          "metric": "category_mean",
+          "score": 50.0,
+          "unit": "score_0_100",
+          "configuration": {
+            "category": "Agentic Coding",
+            "taskColumns": [
+              "javascript",
+              "typescript",
+              "python"
+            ]
+          },
+          "evidenceId": "evidence:4ba8e5a89c81e316d195d819",
+          "applicability": "checkpoint_evidence_endpoint_unverified",
+          "configurationStatus": "published"
+        }
+      ],
+      "tier": "B",
+      "index": 31.3,
       "basis": "both_workloads",
       "confidence": "limited",
       "provisional": true
@@ -1660,6 +1718,25 @@
       "provisional": false
     },
     {
+      "modelId": "offering:cerebras:inkling-2-small",
+      "name": "inkling-2-small",
+      "eligibility": "uncertain",
+      "identityStatus": "unresolved",
+      "providers": [
+        {
+          "providerId": "cerebras",
+          "modelId": "inkling-2-small"
+        }
+      ],
+      "generationDebugging": [],
+      "repositoryEditing": [],
+      "tier": "Unrated",
+      "index": null,
+      "basis": "no_usable_scoring_evidence",
+      "confidence": "none",
+      "provisional": false
+    },
+    {
       "modelId": "offering:cerebras:qwen-3.8-27b",
       "name": "qwen-3.8-27b",
       "eligibility": "uncertain",
@@ -1782,6 +1859,25 @@
         {
           "providerId": "cloudflare",
           "modelId": "543fea3d-dcff-4c3b-af79-b83f601aa1cb"
+        }
+      ],
+      "generationDebugging": [],
+      "repositoryEditing": [],
+      "tier": "Unrated",
+      "index": null,
+      "basis": "no_usable_scoring_evidence",
+      "confidence": "none",
+      "provisional": false
+    },
+    {
+      "modelId": "offering:cloudflare:5a1e6633-81b3-49f1-b795-aef5161f679c",
+      "name": "@cf/cloudflare/clef-2",
+      "eligibility": "eligible",
+      "identityStatus": "unresolved",
+      "providers": [
+        {
+          "providerId": "cloudflare",
+          "modelId": "5a1e6633-81b3-49f1-b795-aef5161f679c"
         }
       ],
       "generationDebugging": [],
@@ -3123,25 +3219,6 @@
       "provisional": false
     },
     {
-      "modelId": "offering:opencode-zen:seaglass-alpha-free",
-      "name": "Seaglass Alpha Free",
-      "eligibility": "eligible",
-      "identityStatus": "unresolved",
-      "providers": [
-        {
-          "providerId": "opencode-zen",
-          "modelId": "seaglass-alpha-free"
-        }
-      ],
-      "generationDebugging": [],
-      "repositoryEditing": [],
-      "tier": "Unrated",
-      "index": null,
-      "basis": "no_usable_scoring_evidence",
-      "confidence": "none",
-      "provisional": false
-    },
-    {
       "modelId": "offering:opencode-zen:subq-savant-1.4-free",
       "name": "SubQ Savant 1.4 Free",
       "eligibility": "eligible",
@@ -3467,6 +3544,6 @@
   ],
   "auditRef": {
     "path": "coding-audit.json",
-    "generationId": "ebc3adf82e4b4b4ea9b7109c20677a0c"
+    "generationId": "662e2a2373374a59b2fdbee921c710fc"
   }
 }

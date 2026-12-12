@@ -1,7 +1,7 @@
 {
   "status": "success",
   "count": 4,
-  "updatedAt": "2026-12-11T14:47:45.682822+00:00",
+  "updatedAt": "2026-12-12T14:35:58.695106+00:00",
   "lastFailedAt": null,
   "lastFailedMessage": null,
   "data": [
@@ -50,8 +50,8 @@
       "alpha": true,
       "per_user_rpm": 60,
       "health": {
-        "status": "degraded",
-        "success_rate": 94,
+        "status": "healthy",
+        "success_rate": 98,
         "requests": 50,
         "listed": true
       },
@@ -61,7 +61,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-09T10:58:33.141454+00:00",
-      "lastSeen": "2026-12-11T14:47:45.682822+00:00",
+      "lastSeen": "2026-12-12T14:35:58.695106+00:00",
       "removedDate": null,
       "status": null
     },
@@ -115,7 +115,7 @@
       "per_user_rpm": 50,
       "health": {
         "status": "healthy",
-        "success_rate": 100,
+        "success_rate": 96,
         "requests": 50,
         "listed": true
       },
@@ -125,7 +125,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-12-04T00:51:58.539161+00:00",
-      "lastSeen": "2026-12-11T14:47:45.682822+00:00",
+      "lastSeen": "2026-12-12T14:35:58.695106+00:00",
       "removedDate": null,
       "status": null
     },
@@ -179,8 +179,8 @@
       "alpha": true,
       "per_user_rpm": 6,
       "health": {
-        "status": "degraded",
-        "success_rate": 88,
+        "status": "healthy",
+        "success_rate": 98,
         "requests": 50,
         "listed": true
       },
@@ -190,7 +190,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-11-18T07:03:58.229466+00:00",
-      "lastSeen": "2026-12-11T14:47:45.682822+00:00",
+      "lastSeen": "2026-12-12T14:35:58.695106+00:00",
       "removedDate": null,
       "status": null
     },
@@ -246,7 +246,7 @@
       "per_user_rpm": null,
       "health": {
         "status": "healthy",
-        "success_rate": 96,
+        "success_rate": 98,
         "requests": 50,
         "listed": true
       },
@@ -256,7 +256,7 @@
       "swe_bench_tier": null,
       "presence": "active",
       "firstSeen": "2026-10-21T04:25:43.047041+00:00",
-      "lastSeen": "2026-12-11T14:47:45.682822+00:00",
+      "lastSeen": "2026-12-12T14:35:58.695106+00:00",
       "removedDate": null,
       "status": null
     },
